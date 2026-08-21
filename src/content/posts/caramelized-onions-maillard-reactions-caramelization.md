@@ -1,0 +1,26 @@
+---
+title: "Surely, caramelization can't be the onion one for you?"
+date: "2016-02-02"
+subtitle: "Sucrose. Proteins. Heat. And what no one tells you about caramelized vegetables and fruits."
+tags: ["amino acids","banans","caramelization","carrots","French onion soup","fructose","glucose","Maillard reactions","onions","protein","sucrose","sugars"]
+categories: ["Brain Food"]
+excerpt: "Sucrose. Proteins. Heat. And what no one tells you about caramelized vegetables and fruits."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/caramelized-onions-maillard-reactions-caramelization/"
+heroImage: "/images/wp/2015/08/caramelized-onions-jpg-Screen-Shot-2015-08-05-at-7.37.43-am.jpg"
+heroAlt: "caramelized onions"
+---
+<p><img src="/images/wp/2015/08/caramelized-onions-jpg-Screen-Shot-2015-08-05-at-7.37.43-am.jpg" class="alignleft wp-image-2549 size-full" alt="caramelized onions" width="2120" height="1596" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>Ah, yummy caramelized onions! You can use them as a topping in burgers and sandwiches, mix them into salads, and even put them in a soup such as French onion soup.</p>
+<p><img src="/images/wp/2015/08/caramelized-onions-Depositphotos_36482309_original-e1438727187635-1024x576.jpg" class="alignleft wp-image-2536 size-large" alt="caramelized onions in A cup of French Onion soup with toast and gruyere cheese" width="900" height="506" loading="lazy" decoding="async"><br>
+<a href="https://en.wikipedia.org/wiki/Caramelization" target="_blank">Caramelized</a> onions are the result of caramelization where <a href="https://simple.wikipedia.org/wiki/Sucrose" target="_blank">sucrose</a> is broken down by heat into its simple sugars <a href="https://simple.wikipedia.org/wiki/Fructose" target="_blank">fructose</a> and <a href="https://simple.wikipedia.org/wiki/Glucose" target="_blank">glucose</a>. Volatile chemicals are released and sugar molecules combine to form new compounds and <a href="https://simple.wikipedia.org/wiki/Polymer" target="_blank">polymers</a>. These give new flavors, colors, and aromas (<a href="/caramelization-burn-sugar-baby-burn/" target="_blank">read all about it in the 1 Minute NomNom  "Burn (sugar) baby burn"</a>).</p>
+<p>Try identifying all the flavors and aromas in caramelized onions though, and you begin to suspect that the science of caramelization can't be the only one giving us that complex range of tastes and smells.</p>
+<p><img src="/images/wp/2015/08/caramelized-onions-Depositphotos_64110047_original-e1438732018596-1024x567.jpg" class="aligncenter wp-image-2552 size-large" alt="Caramelized Onions" width="900" height="498" loading="lazy" decoding="async"></p>
+<p>And you are right. <a href="https://en.wikipedia.org/wiki/Browning_(food_process)" target="_blank">Maillard reactions</a> are also taking place. Even though an onion has natural sucrose, which can be broken down by caramelization, it also has protein. According to the <a href="https://www.google.com.sg/webhp?sourceid=chrome-instant&amp;ion=1&amp;espv=2&amp;ie=UTF-8#q=protein%20content%20onion" target="_blank">USDA</a>, there are 1.1 grams of protein for every 100 grams of onion.</p>
+<p>This seemingly small amount of protein has a big impact. <a href="https://en.wikipedia.org/wiki/Browning_(food_process)" target="_blank">Maillard reactions</a> only take place when <a href="https://simple.wikipedia.org/wiki/Amino_acid" target="_blank">amino acids</a> in the proteins react with the sugars under heat. They form new flavor compounds that react with more <a href="https://simple.wikipedia.org/wiki/Amino_acid" target="_blank">amino acids</a> to form larger molecules, giving us the golden brown caramel and also the brown crusts we see on meats, breads, pastries, and donuts (<a href="/maillard-reaction-how-now-brown-cow/" target="_blank">read all about it in the "How now, brown cow?" 1-Minute NomNom</a>).</p>
+<p><img src="/images/wp/2015/08/caramelized-bananas-Depositphotos_11666795_original-1-e1438731124116-1024x867.jpg" class="alignleft wp-image-2541 size-large" alt="Caramelized banana crepes with strawberries and kiwi fruit." width="900" height="762" loading="lazy" decoding="async"></p>
+<p>Hence, <a href="/butter-me-up-ill-be-your-sweet-caramel/" target="_blank">just as caramel, despite sounding like the root word of caramelization, involves Maillard reactions as well as caramelization</a>,  so it is with the word "caramelized". "Caramelized" anything, be it onions bananas, carrots, lemons etc could very well be misnomers. As long there is some protein content in the vegetables or fruits (bananas for example also have 1.1 grams of protein for every 100 grams), when we heat them up to sufficiently high temperatures, we will get both caramelization and Maillard reactions.</p>
+<p>Which is not to say that is a bad thing. It's good in fact, because we get food that is more flavorful, more aromatic, and more complex. Which simply means the food is yummier. No misnomers about that!</p>
+<p><img src="/images/wp/2015/08/caramelized-carrots-smaller-Depositphotos_74570425_original-1024x683.jpg" class="alignleft wp-image-2544 size-large" alt="Caramelized carrots on black table. Shallow DOF" width="900" height="600" loading="lazy" decoding="async"></p>
+<p><span style="color: #ffffff;">.</span></p>

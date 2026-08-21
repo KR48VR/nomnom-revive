@@ -1,0 +1,51 @@
+---
+import { formatDate } from '../lib/format';
+
+interface Props {
+  slug: string;
+  title: string;
+  subtitle?: string;
+  date: string | Date;
+  hero?: string | null;
+  heroAlt?: string;
+  eager?: boolean;
+}
+
+const { slug, title, subtitle = '', date, hero = null, heroAlt = '', eager = false } = Astro.props;
+---
+
+<article
+  class="bg-card border border-line rounded-lg overflow-hidden hover:shadow-[0_2px_10px_rgba(122,106,85,0.15)] transition-shadow"
+>
+  <a href={`/${slug}/`} class="flex flex-col sm:flex-row no-underline !text-ink group">
+    {
+      hero ? (
+        <div class="sm:w-44 shrink-0 aspect-[3/2] sm:aspect-auto sm:self-stretch overflow-hidden bg-chip">
+          <img
+            src={hero}
+            alt={heroAlt}
+            width="352"
+            height="264"
+            loading={eager ? 'eager' : 'lazy'}
+            decoding="async"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      ) : (
+        <div
+          class="sm:w-44 shrink-0 aspect-[3/2] sm:aspect-auto sm:self-stretch bg-callout flex items-center justify-center"
+          aria-hidden="true"
+        >
+          <span class="logo-script text-3xl text-brand/60">nom</span>
+        </div>
+      )
+    }
+    <div class="p-4 sm:p-5">
+      <h2 class="text-[1.2rem] leading-snug font-bold group-hover:text-brand transition-colors">
+        {title}
+      </h2>
+      {subtitle && <p class="text-muted italic text-[0.95rem] mt-1 leading-normal">{subtitle}</p>}
+      <p class="text-muted text-[0.8rem] mt-2">{formatDate(date)}</p>
+    </div>
+  </a>
+</article>

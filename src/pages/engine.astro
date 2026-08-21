@@ -1,0 +1,295 @@
+---
+import Base from '../layouts/Base.astro';
+
+const presets = [
+  { food: 'popcorn', concept: 'sound' },
+  { food: 'honey', concept: 'time' },
+  { food: 'ice cream', concept: 'friction' },
+  { food: 'sourdough', concept: 'ecosystems' },
+  { food: 'noodles', concept: 'gravity' },
+  { food: 'chocolate', concept: 'crystals' },
+];
+---
+
+<Base
+  title="The Phenomenon Engine — NomNomenon"
+  description="Type any food and any idea — the Phenomenon Engine cooks up a fresh NomNomenon-style mini-post connecting the two."
+>
+  <h1 class="text-[26px] font-bold mb-1">The Phenomenon Engine</h1>
+  <p class="text-muted italic">
+    A decade of NomNomenon taught this machine the house voice. Feed it any food and any idea, and
+    it cooks up a brand-new nom-nomenon. You pick the pun — authorship stays with you.
+  </p>
+
+  <form id="engine-form" class="bg-card border border-line rounded-lg p-5 mt-6">
+    <div class="grid sm:grid-cols-2 gap-4">
+      <label class="block">
+        <span class="text-[0.85rem] text-muted">A food…</span>
+        <input
+          id="food"
+          type="text"
+          maxlength="60"
+          placeholder="popcorn"
+          autocomplete="off"
+          required
+          class="mt-1 w-full border border-line rounded-md px-3 py-2 bg-cream focus:outline-none focus:border-brand"
+        />
+      </label>
+      <label class="block">
+        <span class="text-[0.85rem] text-muted">…and any idea</span>
+        <input
+          id="concept"
+          type="text"
+          maxlength="60"
+          placeholder="sound"
+          autocomplete="off"
+          required
+          class="mt-1 w-full border border-line rounded-md px-3 py-2 bg-cream focus:outline-none focus:border-brand"
+        />
+      </label>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mt-4" aria-label="Preset combinations">
+      {
+        presets.map((p) => (
+          <button
+            type="button"
+            class="preset bg-chip text-chip-ink text-[0.82rem] px-3 py-1 rounded-full hover:bg-callout-line cursor-pointer"
+            data-food={p.food}
+            data-concept={p.concept}
+          >
+            {p.food} × {p.concept}
+          </button>
+        ))
+      }
+      <button
+        type="button"
+        id="surprise"
+        class="text-[0.82rem] px-3 py-1 rounded-full border border-dashed border-brand text-brand hover:bg-callout cursor-pointer"
+      >
+        Surprise me
+      </button>
+    </div>
+
+    <div class="flex items-center gap-4 mt-5">
+      <button
+        type="submit"
+        id="generate"
+        class="bg-brand text-white px-5 py-2.5 rounded-lg hover:bg-brand-dark transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-wait"
+      >
+        Cook it up
+      </button>
+      <span id="quota" class="text-muted text-[0.82rem]"></span>
+    </div>
+  </form>
+
+  <p id="engine-status" class="text-muted italic mt-5" role="status" aria-live="polite"></p>
+
+  <section id="title-picker" class="hidden mt-6">
+    <h2 class="text-[1.05rem] font-bold">Pick your pun (or edit it after):</h2>
+    <div id="title-options" class="grid gap-3 mt-3"></div>
+  </section>
+
+  <article id="result" class="hidden mt-8 bg-card border border-line rounded-lg p-6">
+    <h2
+      id="result-title"
+      class="text-[24px] leading-tight font-bold outline-none focus:bg-callout rounded px-1 -mx-1"
+      contenteditable="true"
+      spellcheck="false"
+      title="Click to edit the title"
+    >
+    </h2>
+    <p id="result-subtitle" class="text-muted italic mt-2"></p>
+    <div id="result-body" class="mt-5 space-y-4 text-[1.02rem]"></div>
+    <aside id="result-try" class="bg-callout border border-callout-line rounded-lg px-5 py-4 mt-6">
+      <p class="font-bold text-brand mb-1">Feed Me!</p>
+      <p id="result-try-text" class="text-[0.95rem]"></p>
+    </aside>
+    <p class="text-muted text-[0.78rem] mt-4 italic">
+      Cooked by the Phenomenon Engine — AI-drafted in the NomNomenon voice, pun chosen by you.
+      Double-check surprising claims before serving to guests.
+    </p>
+    <div class="mt-4">
+      <button
+        id="copy-md"
+        class="text-[0.85rem] border border-line rounded-md px-3 py-1.5 hover:bg-cream cursor-pointer"
+        >Copy as Markdown</button
+      >
+    </div>
+  </article>
+
+  <section id="related" class="hidden mt-8">
+    <h2 class="text-[1.05rem] font-bold border-t border-line pt-5">
+      Already in the pantry — real posts on this flavour:
+    </h2>
+    <ul id="related-list" class="mt-3 space-y-3"></ul>
+  </section>
+
+  <script>
+    import { termsFrom, findRelated } from '../lib/matcher.js';
+
+    const $ = (id: string) => document.getElementById(id)!;
+    const form = $('engine-form') as HTMLFormElement;
+    const foodInput = $('food') as HTMLInputElement;
+    const conceptInput = $('concept') as HTMLInputElement;
+    const generateBtn = $('generate') as HTMLButtonElement;
+    const statusEl = $('engine-status');
+
+    const FOODS = ['popcorn', 'tofu', 'kimchi', 'pretzels', 'watermelon', 'espresso', 'dumplings', 'butter', 'seaweed', 'marshmallows', 'olives', 'ramen', 'cheddar', 'lychee', 'baguettes'];
+    const CONCEPTS = ['echoes', 'symmetry', 'momentum', 'camouflage', 'rust', 'constellations', 'typography', 'tides', 'magnetism', 'origami', 'jazz', 'fractals', 'shadows', 'maps', 'volcanoes'];
+
+    /* ---- free-tier counter (client-side mirror of the server limit) ---- */
+    const LIMIT = 5;
+    const today = new Date().toISOString().slice(0, 10);
+    function usage(): { day: string; used: number } {
+      try {
+        const raw = JSON.parse(localStorage.getItem('engine-usage') ?? 'null');
+        if (raw && raw.day === today) return raw;
+      } catch {}
+      return { day: today, used: 0 };
+    }
+    function renderQuota() {
+      const left = Math.max(0, LIMIT - usage().used);
+      $('quota').textContent = `${left} of ${LIMIT} free tastings left today`;
+    }
+    renderQuota();
+
+    /* ---- presets + surprise ---- */
+    document.querySelectorAll<HTMLButtonElement>('.preset').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        foodInput.value = btn.dataset.food!;
+        conceptInput.value = btn.dataset.concept!;
+        form.requestSubmit();
+      })
+    );
+    $('surprise').addEventListener('click', () => {
+      foodInput.value = FOODS[Math.floor(Math.random() * FOODS.length)];
+      conceptInput.value = CONCEPTS[Math.floor(Math.random() * CONCEPTS.length)];
+      form.requestSubmit();
+    });
+
+    /* ---- generation ---- */
+    let current: { titles: string[]; subtitle: string; body: string; tryThis: string } | null = null;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const food = foodInput.value.trim();
+      const concept = conceptInput.value.trim();
+      if (!food || !concept) return;
+
+      generateBtn.disabled = true;
+      statusEl.textContent = `Simmering “${food}” with “${concept}”…`;
+      ['title-picker', 'result', 'related'].forEach((id) => $(id).classList.add('hidden'));
+
+      try {
+        const res = await fetch('/api/generate', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ food, concept }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error ?? `HTTP ${res.status}`);
+
+        current = data;
+        const u = usage();
+        u.used += 1;
+        try {
+          localStorage.setItem('engine-usage', JSON.stringify(u));
+        } catch {}
+        renderQuota();
+
+        statusEl.textContent = '';
+        renderTitleOptions(data.titles);
+        showRelated(food, concept, data.titles[0] ?? '');
+      } catch (err: any) {
+        statusEl.textContent = `${err.message ?? 'Something boiled over.'} `;
+        const link = document.createElement('a');
+        link.href = '/archive/';
+        link.textContent = 'Browse the archive instead →';
+        statusEl.appendChild(link);
+      } finally {
+        generateBtn.disabled = false;
+      }
+    });
+
+    function renderTitleOptions(titles: string[]) {
+      const wrap = $('title-options');
+      wrap.innerHTML = '';
+      titles.forEach((title) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className =
+          'text-left bg-card border border-line rounded-lg px-4 py-3 font-bold text-[1.05rem] hover:border-brand hover:text-brand cursor-pointer transition-colors';
+        btn.textContent = title;
+        btn.addEventListener('click', () => choose(title));
+        wrap.appendChild(btn);
+      });
+      $('title-picker').classList.remove('hidden');
+    }
+
+    function choose(title: string) {
+      if (!current) return;
+      $('result-title').textContent = title;
+      $('result-subtitle').textContent = current.subtitle;
+      const bodyEl = $('result-body');
+      bodyEl.innerHTML = '';
+      current.body
+        .split(/\n\s*\n/)
+        .filter(Boolean)
+        .forEach((para) => {
+          const p = document.createElement('p');
+          p.textContent = para.trim();
+          bodyEl.appendChild(p);
+        });
+      $('result-try-text').textContent = current.tryThis;
+      $('result-try').classList.toggle('hidden', !current.tryThis);
+      $('result').classList.remove('hidden');
+      $('result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    /* ---- related archive posts (same matcher as the rest of the site) ---- */
+    let index: any[] | null = null;
+    async function showRelated(food: string, concept: string, title: string) {
+      try {
+        if (!index) index = await (await fetch('/search-index.json')).json();
+        const terms = termsFrom(food, concept, title);
+        const related = findRelated(terms, index!, { limit: 3, minScore: 2 });
+        const list = $('related-list');
+        list.innerHTML = '';
+        related.forEach((r) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = `/${r.slug}/`;
+          a.className = 'no-underline group block';
+          const strong = document.createElement('span');
+          strong.className = 'font-bold group-hover:underline underline-offset-4';
+          strong.textContent = r.title;
+          a.appendChild(strong);
+          if (r.subtitle) {
+            const sub = document.createElement('span');
+            sub.className = 'block text-muted italic text-[0.9rem]';
+            sub.textContent = r.subtitle;
+            a.appendChild(sub);
+          }
+          li.appendChild(a);
+          list.appendChild(li);
+        });
+        $('related').classList.toggle('hidden', related.length === 0);
+      } catch {
+        /* related posts are a garnish — never block the meal */
+      }
+    }
+
+    /* ---- copy as markdown ---- */
+    $('copy-md').addEventListener('click', async () => {
+      if (!current) return;
+      const title = $('result-title').textContent?.trim() ?? '';
+      const md = `# ${title}\n\n*${current.subtitle}*\n\n${current.body}\n\n**Feed Me!** ${current.tryThis}\n`;
+      try {
+        await navigator.clipboard.writeText(md);
+        ($('copy-md') as HTMLButtonElement).textContent = 'Copied!';
+        setTimeout(() => (($('copy-md') as HTMLButtonElement).textContent = 'Copy as Markdown'), 1500);
+      } catch {}
+    });
+  </script>
+</Base>

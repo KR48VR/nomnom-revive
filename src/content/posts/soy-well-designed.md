@@ -1,0 +1,27 @@
+---
+title: "Soy well-designed."
+date: "2017-01-11"
+subtitle: "Angles and shapes. Happiness and psychology. Materials and colors. And why the Kikkoman soy sauce bottle has become so popular."
+tags: ["angles","beauty","bottle","democratization","design","husk","Kenji Ekuan","Kikkoman","psychology","shapes","soy sauce","soy sauce bottle"]
+categories: ["Brain Food"]
+excerpt: "Angles and shapes. Happiness and psychology. Materials and colors. And why the Kikkoman soy sauce bottle has become so popular."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/soy-well-designed/"
+heroImage: "/images/wp/2015/10/kikkoman-soy-sauce-MoMA-jpg-IMG_2164-e1444777174343-1024x796.jpg"
+heroAlt: "Kikkoman soy sauce bottle is part of the collection at MoMA"
+---
+<p>For many of us, when we think of soy sauce, we think of the <a href="http://www.kikkoman.eu/consumer/world-of-kikkoman/interesting-facts-k/our-designer-bottle/" target="_blank">soy sauce bottle by Kikkoman</a>. The tear drop shape of this bottle has become synonymous with soy sauce and its use in Asian cuisines (read why soy sauce goes well with our food in the 1-Minute NomNom "<a href="https://www.nomnomenon.com/once-you-meat-me-you-will-be-soy-turned-on/" target="_blank">Once you meat me, you will be soy turned on</a>").</p>
+<figure class="wp-caption"><img src="/images/wp/2015/10/kikkoman-soy-sauce-MoMA-jpg-IMG_2164-e1444777174343-1024x796.jpg" class="wp-image-4708 size-large" alt="Kikkoman soy sauce bottle is part of the collection at MoMA" width="900" height="700" loading="eager" fetchpriority="high" decoding="async"><figcaption>The Kikkoman soy sauce bottle is part of the collection at MoMA</figcaption></figure>
+<p>It is even included in the collections of New York City's <a href="http://www.moma.org/collection/works/90106" target="_blank">Museum of Modern Art (MoMA)</a>, and the <a href="http://en.red-dot.org/design-zentrum.html" target="_blank">Design Zentrum Nordrhein-Westfalen</a> (in Essen, Germany, and considered one of the "oldest and most highly reputed design institutions worldwide").</p>
+<p>Since 1961 when it was first designed, three hundred million of these bottles have been sold worldwide. But that is not the reason it is a design classic. The soy sauce bottle is a design classic because of the following touches:</p>
+<p><img src="/images/wp/2015/10/Depositphotos_41559201_original-1024x683.jpg" class="aligncenter wp-image-4709 size-large" alt="Soy sauce bottle - easy to hold and easy to control pouring" width="900" height="600" loading="lazy" decoding="async">1) It has a broader bottom that tapers at the neck, giving it the size and shape <a href="http://www.moma.org/collection/works/90106" target="_blank">comfortable to hold</a></p>
+<p>2) The small spout means pouring can be controlled, even by the drop</p>
+<p>3) It is made of transparent glass, which makes it easy for anyone to <a href="http://www.moma.org/collection/works/90106" target="_blank">see how much soy sauce is left</a> (read all about why glass is transparent in the 1-Minute NomNom "<a href="/why-glass-transparent/" target="_blank">The glass light-hows</a>.")</p>
+<p>4) Its minimalist aesthetic (just a simple tear drop shape), and imperial red cap makes it an elegant addition to the dining table</p>
+<p>5) The spout is based on an <a href="http://www.nytimes.com/2012/06/17/magazine/who-made-that-soy-sauce-dispenser.html?_r=0" target="_blank">inverted tea-spout</a> and has an "<a href="http://www.moma.org/collection/works/90106" target="_blank">inward angle on the tip</a>" to prevent dripping onto the table (as the soy sauce flows back into the spout when the bottle is set upright after pouring)</p>
+<p><img src="/images/wp/2015/10/soy-sauce-bottle-Depositphotos_1111718_original-e1444777546330-1024x797.jpg" class="aligncenter wp-image-4710" alt="soy sauce bottle spout designed to prevent dripping" width="600" height="467" loading="lazy" decoding="async">How did the soy sauce bottle come to have such qualities? The bottle's designer, Kenji Ekuan, "<a href="http://www.fastcodesign.com/3042230/the-5-best-designs-of-iconic-soy-sauce-bottle-creator-kenji-ekuan" target="_blank">devoted his life to crafting objects that would be lovingly used, not just coveted or gawked at</a>". He wanted to be a "<a href="http://www.dailymail.co.uk/news/article-2947710/Kikkoman-bottle-symbolizes-soy-sauce-world-man-created-bullet-train-dies-aged-85.html#ixzz3oRLdHVz5" target="_blank">maker of everyday things</a>" who would democratize "goods and beauty, to make them accessible for everyone".</p>
+<p><img src="/images/wp/2015/10/soy-sauce-bottle-design-jpg-Screen-Shot-2015-10-14-at-7.23.30-am-e1444778784409.jpg" class="aligncenter wp-image-4717 size-full" alt="soy sauce bottle designer's philosophy" width="1500" height="836" loading="lazy" decoding="async">He summed up his design:<br>
+<blockquote>"Design to me has always meant making people happy. Happy in the sense of creating items that provide comfort, convenience, function, aesthetics and ethics. I used to do a lot of research, fieldwork, wanting to understand the psychology of human needs and response.”</blockquote><br>
+<p style="text-align: left;"><span style="color: #ffffff;">.</span><br>
+With design sensibilities like these, it is no coincidence that the soy sauce bottle became what it is: a thoughtful blending of shapes, angles, materials, colors, function, human psychology and beauty.</p></p>

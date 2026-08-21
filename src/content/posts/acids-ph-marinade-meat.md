@@ -1,0 +1,22 @@
+---
+title: "It's not in de-nature to be juicy!"
+date: "2015-09-05"
+subtitle: "Proteins. pH. Electrical charges. And when acids make marinated meat leathery."
+tags: ["acid","denature","electrical charges","H+ ions","hydrogen bonds","marinade","meat","pH","proteins"]
+categories: ["Brain Food"]
+excerpt: "Proteins. pH. Electrical charges. And when acids make marinated meat leathery."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/acids-ph-marinade-meat/"
+heroImage: "/images/wp/2015/07/pH-juicy-meat-steak-jpg-Screen-Shot-2015-07-20-at-7.53.38-am-e1444564021449.jpg"
+heroAlt: "juicy steak and pH of marinade"
+---
+<p><img src="/images/wp/2015/07/pH-juicy-meat-steak-jpg-Screen-Shot-2015-07-20-at-7.53.38-am-e1444564021449.jpg" class="alignleft wp-image-2051 size-full" alt="juicy steak and pH of marinade" width="1500" height="1125" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>Marinating makes meat taste yummier when cooked. Many recipes call for the use of <a href="https://simple.wikipedia.org/wiki/Acid" target="_blank">acidic elements</a> such as lime and lemon, as these supposedly help to tenderize the meat.</p>
+<p>According to <a href="http://www.eater.com/2013/12/10/6316699/cooks-illustrated-at-harvard-the-accidental-chemist" target="_blank">Cook's Illustrated at Harvard</a>, we should be careful about not making the marinade too acidic. And if we do use an acidic marinade, minimize the time meat is exposed to it.</p>
+<p><img src="/images/wp/2015/07/protein-768x1024.jpg" class="aligncenter wp-image-2043" alt="protein structure" width="500" height="667" loading="lazy" decoding="async">The simple explanation has to do with <a href="https://simple.wikipedia.org/wiki/PH" target="_blank">pH</a> and <a href="https://simple.wikipedia.org/wiki/Electric_charge" target="_blank">electrical charges</a>. <a href="https://simple.wikipedia.org/wiki/Protein" target="_blank">Proteins</a> have a coiled structure with a mix of the latter. When there are either more positive or negative charges, the protein molecules repel one another. Space is thus created between the molecules, and fluid fills this space.</p>
+<p><img src="/images/wp/2015/07/pH-marinade-meat-lemon-acid-Depositphotos_4569891_original-1024x680.jpg" class="aligncenter wp-image-2046 size-large" alt="Marinating raw chicken breasts in lemon juice and herbs" width="900" height="598" loading="lazy" decoding="async"></p>
+<p>When a marinade is too acidic, the acids <a href="https://en.wikipedia.org/wiki/Denaturation_(food)" target="_blank">denature</a> the proteins, and the coiled structure unravels.  Typically, this is because the acids' <a href="https://en.wikipedia.org/wiki/Hydrogen_ion" target="_blank">H+ ions</a> break the <a href="https://simple.wikipedia.org/wiki/Hydrogen_bond" target="_blank">hydrogen bonds</a> in the proteins. When proteins denature like this, there may no longer be an excess of positive or negative electrical charges. There may be an equal number of both, and positive and negative charges cancel each other out.</p>
+<p>As a result, the protein molecules no longer repel one another but instead draw closer to one another. This squeezes out the fluid that was in between, and the meat becomes less juicy, turning tough and dry like a piece of leather.</p>
+<p><img src="/images/wp/2015/07/marinade-pH-Depositphotos_8132523_original-1024x536.jpg" class="aligncenter wp-image-2044" alt="Colored measure of the ph" width="600" height="314" loading="lazy" decoding="async">The pH at which all this happens is 5.2. It is also called the <a href="https://en.wikipedia.org/wiki/Isoelectric_point" target="_blank">isoelectric point</a>. That is why <a href="http://www.eater.com/2013/12/10/6316699/cooks-illustrated-at-harvard-the-accidental-chemist" target="_blank">Cook's Illustrated at Harvard</a> prefers marinades with salt, and when it comes to acid, they avoid exposing meat to too much of it or for too long.</p>
+<p class="post-credits"><span style="color: #999999;"><em>photos: in order - depositphotos/<a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-1020618.html">Kesu01</a>; <a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-2852841.html">rob3000</a>; <a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-1015060.html">elenathewise</a>; <a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-1140782.html">leporiniumberto</a></em></span></p>

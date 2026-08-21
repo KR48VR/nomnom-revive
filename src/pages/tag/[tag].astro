@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { tagSlug } from '../../lib/format';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
+  const byTag = new Map<string, { name: string; posts: typeof posts }>();
+  for (const post of posts) {
+    for (const tag of post.data.tags) {
+      const slug = tagSlug(tag);
+      if (!byTag.has(slug)) byTag.set(slug, { name: tag, posts: [] });
+      byTag.get(slug)!.posts.push(post);
+    }
+  }
+  return [...byTag.entries()].map(([slug, { name, posts }]) => ({
+    params: { tag: slug },
+    props: {
+      name,
+      posts: posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+    },
+  }));
+}
+
+const { name, posts } = Astro.props;
+---
+
+<Base
+  title={`Tagged “${name}” — NomNomenon`}
+  description={`NomNomenon posts tagged “${name}”.`}
+>
+  <h1 class="text-[26px] font-bold mb-1">Tagged “{name}”</h1>
+  <p class="text-muted italic mb-7">{posts.length} {posts.length === 1 ? 'post' : 'posts'}</p>
+  <div class="space-y-5">
+    {
+      posts.map((post) => (
+        <PostCard
+          slug={post.id}
+          title={post.data.title}
+          subtitle={post.data.subtitle}
+          date={post.data.date}
+          hero={post.data.heroImage}
+          heroAlt={post.data.heroAlt}
+        />
+      ))
+    }
+  </div>
+  <p class="mt-8"><a href="/archive/">&larr; Back to the archive</a></p>
+</Base>

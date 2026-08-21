@@ -1,0 +1,25 @@
+---
+import { formatDate, categorySlug } from '../lib/format';
+
+interface Props {
+  date: string | Date;
+  minutes?: number | null;
+  categories?: string[];
+}
+const { date, minutes = null, categories = [] } = Astro.props;
+---
+
+<p class="text-muted text-[0.85rem]">
+  <time datetime={new Date(date).toISOString().slice(0, 10)}>{formatDate(date)}</time>
+  {minutes && <span> · {minutes} min read</span>}
+  {
+    categories.map((cat) => (
+      <span>
+        {' · '}
+        <a href={`/category/${categorySlug(cat)}/`} class="!text-muted underline decoration-dotted underline-offset-4">
+          {cat}
+        </a>
+      </span>
+    ))
+  }
+</p>

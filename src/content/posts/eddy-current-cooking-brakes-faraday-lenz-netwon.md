@@ -1,0 +1,33 @@
+---
+title: "Roller coaster cooking science (in-depth)."
+date: "2015-10-29"
+subtitle: "Eddy currents. Roller coasters. High-speed trains. And how laws give us a brake (and an induction stove)."
+tags: ["alternating current","Conservation of energy","eddy current","eddy current brakes","electromagnetic induction","Faraday's law","heat","high speed trains","induction cooking","Lenz's law","magnetic field","Newton's Third Law","resistance","roller coaster"]
+categories: ["Brain Food"]
+excerpt: "Eddy currents. Roller coasters. High-speed trains. And how laws give us a brake (and an induction stove)."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/eddy-current-cooking-brakes-faraday-lenz-netwon/"
+heroImage: "/images/wp/2015/07/roller-coaster_8F133344-29B2-4477-B112-5AA64BD90865.gif"
+heroAlt: "roller coaster animated gif"
+---
+<p><img src="/images/wp/2015/07/roller-coaster_8F133344-29B2-4477-B112-5AA64BD90865.gif" class="alignleft wp-image-2168 size-full" alt="roller coaster animated gif" width="972" height="730" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>Induction cooking is possible because of <a href="https://simple.wikipedia.org/wiki/Electromagnetic_induction" target="_blank">electromagnetic induction</a>. An <a href="https://simple.wikipedia.org/wiki/Alternating_current">alternating current</a> runs in the coil below the cooktop. This creates a <a href="https://simple.wikipedia.org/wiki/Magnetic_field" target="_blank">magnetic field</a> that induces a current in the base of the pot. A substantial amount of heat is generated as a result. This heat cooks our food. (Interestingly, this same magnetic field can also be used to build brakes for roller coasters and high-speed trains, but more about that later.)</p>
+<p><img src="/images/wp/2015/07/eddy-current-induction-cooking-Depositphotos_17860059_original-e1437696438710-1024x552.jpg" class="aligncenter wp-image-2195" alt="induction stove" width="700" height="377" loading="lazy" decoding="async"></p>
+<p><img src="/images/wp/2015/07/induction-cooking-part-2-new-2-jpg-Screen-Shot-2015-07-22-at-10.23.35-pm-1024x603.jpg" class="alignleft wp-image-2133 size-large" alt="induction cooking - resistance, induced current, vibration, conduction" width="900" height="530" loading="lazy" decoding="async"></p>
+<p>The whole process is summarized in the graphic above. You can read more about the science -- simply explained -- in these two 1-Minute Marvels: <a href="/induction-cooking-say-goodbye-to-old-flame/" target="_blank">"Saying goodbye to the old flame"</a> and <a href="/induction-cooking-say-goodbye-to-old-flame/" target="_blank">"It's iron, man!"</a>.</p>
+<p><strong>Science in-depth</strong></p>
+<p>One of the reasons heat is produced in the pot base is the <a href="https://simple.wikipedia.org/wiki/Electrical_resistance" target="_blank">electrical resistance</a> of the pot base to the induced current (like any current flowing through a material).</p>
+<p><img src="/images/wp/2015/07/eddy-current-Screen-Shot-2015-07-24-at-7.42.00-am-e1437695079746-1024x556.png" class="aligncenter wp-image-2197 size-large" alt="eddy current" width="900" height="489" loading="lazy" decoding="async"></p>
+<p>Another reason is that the current induced in the pot base by the magnetic field swirls around in circles like a whirlpool (see the red circles in the diagram above). As each magnetic field line induces its own current, the many swirling currents induced cause the molecules in the pot base to vibrate and generate heat.</p>
+<p>Each swirling current is called an <a href="https://en.wikipedia.org/wiki/Eddy_current" target="_blank">eddy current</a>. The physical law describing how eddy currents are produced is called <a href="https://simple.wikipedia.org/wiki/Faraday%27s_law_of_induction" target="_blank">Faraday's law of induction</a>.</p>
+<figure class="wp-caption"><img src="/images/wp/2015/07/eddy-current-magentic-field-Screen-Shot-2015-07-24-at-7.42.28-am.png" class="wp-image-2199" alt="each eddy current induces its own magnetic field that opposes the direction of the original magnetic field" width="500" height="346" loading="lazy" decoding="async"><figcaption>Exploded view of one eddy current and the magnetic field created</figcaption></figure>
+<p>At the same time, each eddy current also creates a mini magnetic field of its own (see black circles above). According to <a href="https://simple.wikipedia.org/wiki/Lenz%27s_law" target="_blank">Lenz's law</a>, the magnetic field created will oppose the original magnetic field that created it.</p>
+<p>This is really electromagnetism's version of:<br>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/MUgFT1hRTE4?start=20" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><br>
+1) <a href="https://simple.wikipedia.org/wiki/Newton%27s_laws_of_motion#Third_law" target="_blank">Newton's Third Law</a> (for every action, there is an equal and opposite reaction)</p>
+<p>2) <a href="https://simple.wikipedia.org/wiki/Conservation_of_energy" target="_blank">Conservation of energy</a> (energy cannot be created or destroyed; it can only change from one form to another)</p>
+<p>The eddy current phenomenon is so useful that it is not only used in induction cooking. Scientists, engineers and designers have also used this phenomenon to create eddy current brakes.</p>
+<p><img src="/images/wp/2015/07/eddy-current-high-speed-train-brakes-Depositphotos_6360121_original-1024x680.jpg" class="aligncenter wp-image-2193 size-large" alt="High-speed train with motion blur outdoor" width="900" height="598" loading="lazy" decoding="async"></p>
+<p>The opposing magnetic field creates a drag force on the conductor in which it is created. If the conductor is in motion, this drag force slows down its motion. It acts like <a href="https://simple.wikipedia.org/wiki/Friction">friction</a> on it, except there is no physical contact. To give you a sense of how substantial this force is, eddy current brakes are used in high-speed trains and roller coasters to slow them down.</p>
+<p class="post-credits"><em><span style="color: #999999;">photos: in order - personal; depositphotos/<a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-1806334.html">lorakss</a>; <a id="username-after-avatar" style="color: #999999;" href="http://www.istockphoto.com/profile/zernliew">ZernLiew</a>; personal; <a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-1132629.html">yuran78</a></span></em></p>

@@ -1,0 +1,24 @@
+---
+title: "Steamy cover up."
+date: "2015-10-12"
+subtitle: "Absorption. Evaporation. Latent heat. And why the rice cooker has a lid."
+tags: ["absorption","condensation","design","evaporation","latent heat","lid","rice","rice cooker","starch","temperature","water"]
+categories: ["Brain Food"]
+excerpt: "Absorption. Evaporation. Latent heat. And why the rice cooker has a lid."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/steamy-cover-up/"
+heroImage: "/images/wp/2015/07/rice-cooker-lid-jpg-Screen-Shot-2015-07-25-at-7.22.32-pm.jpg"
+heroAlt: "rice cooker lid"
+---
+<h4><img src="/images/wp/2015/07/rice-cooker-lid-jpg-Screen-Shot-2015-07-25-at-7.22.32-pm.jpg" class="alignleft wp-image-2272 size-full" alt="rice cooker lid" width="2130" height="1594" loading="eager" fetchpriority="high" decoding="async"></h4>
+<p>Why does the rice cooker have a lid? After all, we do want the water to evaporate - that's how we get rice that is fluffy and not soggy, right?</p>
+<p>Only partly right.<img src="/images/wp/2015/07/plant-cell_-1024x631.jpg" class="aligncenter wp-image-2240" alt="starch granules - The scheme of structure of the plant cell (poster)" width="600" height="370" loading="lazy" decoding="async"></p>
+<p>Rice grains become fluffy when they <a href="https://simple.wikipedia.org/wiki/Absorption" target="_blank">absorb</a> water. <a href="/rice-grains-different-foods/" target="_blank">Different types of rice grains will absorb different amounts of water</a>, but they all need to do so for the <a href="http://www.els.net/WileyCDA/ElsArticle/refId-a0001294.html" target="_blank">starch granules</a> (see item 6 above - don't worry about the other terms) to swell into fluffy grains. Absorb too much though and the starch granules <a href="https://en.wikipedia.org/wiki/Starch_gelatinization" target="_blank">will burst, releasing all their starch</a> and creating a gooey gum.</p>
+<p>The trick is to get the right amount of evaporation. If too little water evaporates, the rice becomes soggy. But if all the water evaporates too quickly, the cooked rice grains will remain fairly hard because they have not absorbed enough water. In some cases, they might even burn before they become fluffy (while slightly harder cooked rice and burnt rice both have their uses in some recipes, soft and unburnt rice are typically preferred).</p>
+<p>Cooking rice is hence a delicate balance of water absorption and evaporation.</p>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube.com/embed/FirpdEmkCJ4" width="720" height="540" frameborder="0" allowfullscreen="allowfullscreen"></iframe></div>
+<p>The lid helps to maintain that right balance.  When the water first evaporates, it will rise as steam. Part of it will escape. But part of it will condense on the lid, and subsequently back into the cooking vessel. This prevents water from evaporating too soon.</p>
+<p>The lid also plays another important function. During the time it helps to maintain the balance between evaporation and absorption, it also ensures that the temperature will not rise and burn the rice. This is because of <a href="http://dictionary.kids.net.au/word/latent_heat" target="_blank">latent heat</a>: all the heat energy is used to change the water into steam. As long as there is water present, the temperature stays constant at the boiling point of 100ºC/212ºF.</p>
+<p>The combined effect is that just the right amount of time is given, for just enough evaporation, for just enough of the water to be eventually absorbed by the rice grains. In fact, it is these scientific phenomena that <a href="/the-temperature-rices-rice-cookers-culture/" target="_blank">underpin the design of the rice cooker</a>.<img src="/images/wp/2015/05/rice-cooker-jpg_Screen-Shot-2015-05-17-at-12.51.43-pm-1024x765.jpg" class="aligncenter wp-image-1284 size-large" alt="Montage of different parts of rice cookers" width="900" height="672" loading="lazy" decoding="async"></p>
+<p class="post-credits"><em><span style="color: #808080;">photos: in order - depositphotos/<a style="color: #808080; text-decoration: underline;" href="http://depositphotos.com/portfolio-4534985.html" target="_blank">jakerbreaker</a>; <a class="blue-link" style="color: #808080; text-decoration: underline;" href="http://depositphotos.com/portfolio-1003995.html">Ansonde</a>; <a class="blue-link" style="color: #808080; text-decoration: underline;" href="http://depositphotos.com/portfolio-1164636.html">Maryna_Melnyk</a>; <a class="blue-link" style="color: #808080; text-decoration: underline;" href="http://depositphotos.com/portfolio-1947489.html">FreerLaw</a>; <a style="color: #808080; text-decoration: underline;" href="http://depositphotos.com/portfolio-1030478.html">keerati</a> and <a style="color: #808080; text-decoration: underline;" href="http://depositphotos.com/portfolio-1899403.html">mayakova</a></span></em></p>

@@ -1,0 +1,46 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import Pagination from '../../components/Pagination.astro';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+    (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+  );
+  return paginate(posts, { pageSize: 24 });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<Base
+  title={`Archive${page.currentPage > 1 ? ` — page ${page.currentPage}` : ''} — NomNomenon`}
+  description="Every NomNomenon post, from 2012 to today."
+>
+  <h1 class="text-[26px] font-bold mb-1">The Archive</h1>
+  <p class="text-muted italic mb-7">
+    {page.total} nom-nomena and counting — newest first.
+  </p>
+  <div class="space-y-5">
+    {
+      page.data.map((post) => (
+        <PostCard
+          slug={post.id}
+          title={post.data.title}
+          subtitle={post.data.subtitle}
+          date={post.data.date}
+          hero={post.data.heroImage}
+          heroAlt={post.data.heroAlt}
+        />
+      ))
+    }
+  </div>
+  <Pagination
+    prevUrl={page.url.prev}
+    nextUrl={page.url.next}
+    current={page.currentPage}
+    total={page.lastPage}
+  />
+</Base>

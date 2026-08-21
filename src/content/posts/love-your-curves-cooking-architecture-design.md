@@ -1,0 +1,29 @@
+---
+title: "Love your curves! Have we met before?"
+date: "2017-01-11"
+subtitle: "Buildings. Pans. Woks. And what no one tells you about the link between cooking and architecture."
+tags: ["architecture","building","computer modeling","cucumber","curves","design","gherkin","heat","london","pan","shapes","wind","wok"]
+categories: ["Brain Food"]
+excerpt: "Buildings. Pans. Woks. And what no one tells you about the link between cooking and architecture."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/love-your-curves-cooking-architecture-design/"
+heroImage: "/images/wp/2015/09/curves-gherkin-wok-jpg-Screen-Shot-2015-09-14-at-8.44.26-am-e1442191601625.jpg"
+heroAlt: "curves on woks and buildings"
+---
+<p><a href="www.nomnomenon.com/2015/09/love-your-curves-cooking-architecture-design/"><img src="/images/wp/2015/09/curves-gherkin-wok-jpg-Screen-Shot-2015-09-14-at-8.44.26-am-e1442191601625.jpg" class="alignleft wp-image-3676 size-full" alt="curves on woks and buildings" width="1500" height="1125" loading="eager" fetchpriority="high" decoding="async"></a></p>
+<p><strong>1-Minute NomNoms</strong></p>
+<p>Pop quiz: does architecture have more in common with a pan or a wok?</p>
+<p>Chinese food is often stir-fried in a wok under extremely high heat. The high heat imparts a unique flavor known as <em>wok hei</em>, a Cantonese phrase loosely translated as  "breath of the wok".</p>
+<figure class="wp-caption"><a href="/images/wp/2015/09/wok-tilt-shape-Depositphotos_16962495_original1.jpg"><img src="/images/wp/2015/09/wok-tilt-shape-Depositphotos_16962495_original1-1024x683.jpg" class="wp-image-3670 size-large" alt="curves on a wok - high heat rushes past it" width="900" height="600" loading="lazy" decoding="async"></a><figcaption>Look! It's the runaway pea again!</figcaption></figure>
+<p>The chefs cooking with a wok can withstand this high heat because the wok curves from the bottom into a <a href="https://en.wikipedia.org/wiki/Convex" target="_blank">convex</a> shape. These sloping sides forces the hot air from the flame to flow quickly up the sides of the wok. Heat, steam and smoke are thus quickly dispersed away from the chef (read all about the design of woks and how they protect the chefs and foods from high heat in the 1-Minute NomNoms "<a href="https://www.nomnomenon.com/2015/03/wok-hei-what-makes-the-wok-special/" target="_blank">Hei, wok's up?</a>" and "<a href="/get-zone-wok/" target="_blank">Get in the zone at wok</a>".)</p>
+<p><a href="/images/wp/2015/09/curves-wok-gherkin-salmon-pan-friend-Depositphotos_71174751_original.jpg"><img src="/images/wp/2015/09/curves-wok-gherkin-salmon-pan-friend-Depositphotos_71174751_original-1024x683.jpg" class="aligncenter wp-image-3668 size-large" alt="pan fried - Delicious salmon steak and vegetables on the grill, macro. horizontal" width="900" height="600" loading="lazy" decoding="async"></a></p>
+<p>Compare and contrast this with a flat-bottomed pan. No curves here. The food, such as a piece of salmon, is laid flat and allowed to cook evenly as the flat bottom <a href="https://www.nomnomenon.com/2015/08/pleased-to-heat-you-heat-transfer/" target="_blank">conducts heat</a> evenly to the food. Here the heat or flame used has to be of a much lower temperature than for a wok. The tastes and flavors are different too, which accounts for the different terms we often use: <a href="http://www.cookinglight.com/cooking-101/techniques/stir-frying-vs-sauteeing" target="_blank">"pan-fried" and "stir-fried"</a> respectively.</p>
+<p>One can draw simple analogy of the above to the shapes of buildings found in cities. High winds tend to slam into flat buildings and are forced downwards by the flat facades towards the ground. When this happens, it can create a significant swirling winds at the street level, and making it unpleasant for the pedestrians.</p>
+<p><a href="/images/wp/2015/09/curves-gherkin-buildings-wok-Depositphotos_19083427_original.jpg"><img src="/images/wp/2015/09/curves-gherkin-buildings-wok-Depositphotos_19083427_original-1024x678.jpg" class="aligncenter wp-image-3669 size-large" alt="curves on buildings" width="900" height="596" loading="lazy" decoding="async"></a></p>
+<p>Recent innovations in architecture and engineering have however made it possible to incorporate more curves into building design. Take for example the rightmost building in the photo above. Found in London, it is <a href="https://en.wikipedia.org/wiki/30_St_Mary_Axe" target="_blank">known informally as "The Gherkin"</a> in London, as it resembles a <a href="https://en.wikipedia.org/wiki/Pickled_cucumber#Gherkin" target="_blank">type of cucumber called a gherkin</a>.</p>
+<p>Because of the curves of the building, strong winds rush around the curves instead of slamming straight into the facade, thus reducing the impact at the street level. According to <a href="http://www.mathsinthecity.com/sites/%E2%80%98gherkin%E2%80%99-london" target="_blank">Maths in the City</a>,<br>
+<blockquote>"The designers of the Gherkin were able to experiment with the curved shapes and test them in computer simulations of wind movement to find a shape that reduced the turbulence on the ground."</blockquote><br>
+Makes one wonder: if we could use computer models to build the ideal pan or wok, what would they look like?</p>
+<figure class="wp-caption"><a href="/images/wp/2015/09/curves-wok-gherkin-building-cucumber-Depositphotos_44076595_original-e1442190492290.jpg"><img src="/images/wp/2015/09/curves-wok-gherkin-building-cucumber-Depositphotos_44076595_original-e1442190485155-1024x723.jpg" class="wp-image-3672" alt="fresh cucumber isolated on white background" width="600" height="424" loading="lazy" decoding="async"></a><figcaption>What a gherkin cucumber looks like.</figcaption></figure>
+<p><em>(P.S. And the answer to the pop quiz above - A wok, especially when it comes to curves! Did you get it right? :))</em></p>

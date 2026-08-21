@@ -1,0 +1,27 @@
+---
+title: "See stars and the Sun in your kitchen."
+date: "2015-12-03"
+subtitle: "Cooking temperature. Wavelengths. Electromagnetic spectrum. And what the colors of space tell us."
+tags: ["astronomers","colors","electric coils","electromagnetic spectrum","heat","Hubble","infra red","NASA","space","stars","Sun","temperature","ultra-violet","visible spectrum"]
+categories: ["Brain Food"]
+excerpt: "Cooking temperature. Wavelengths. Electromagnetic spectrum. And what the colors of space tell us."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/see-stars-and-sun-in-kitchen-electromagnetic-spectrum/"
+heroImage: "/images/wp/2015/08/electromagentic-spectrum-stars-sun-heating-coils-jpg-Screen-Shot-2015-08-25-at-8.42.55-am.jpg"
+heroAlt: "electromagnetic spectrum in the kitchen and in the skies"
+---
+<p><img src="/images/wp/2015/08/electromagentic-spectrum-stars-sun-heating-coils-jpg-Screen-Shot-2015-08-25-at-8.42.55-am.jpg" class="alignleft wp-image-3091 size-full" alt="electromagnetic spectrum in the kitchen and in the skies" width="2132" height="1590" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>Look at the stars and the Sun. Do you see a kitchen? No, I am not joking. Let me tell you why.</p>
+<p>First look into a toaster when it is cold. What is the color of the heating element? Or look at the heating coils of an electric stove? What is the color? Chances are they are all black.</p>
+<figure class="wp-caption"><img src="/images/wp/2015/08/electromagnetic-spectrum-electric-heating-coils-Depositphotos_7693740_original-e1440461099766-1024x486.jpg" class="wp-image-3081 size-large" alt="Four electric elements on a stove with one turned on" width="900" height="427" loading="lazy" decoding="async"><figcaption>Color differences between a cold and hot electric coil</figcaption></figure>
+<p>Once you switch them on and heat them up, they turn fiery reddish-yellow-orange. They look like the colors of fire, but if they run on electricity, there is no fire to begin with.</p>
+<p>It has to do with the relationship between color, temperature and wavelength. When the heating elements or coils are first heated, the electrons in them vibrate at a certain <a href="https://simple.wikipedia.org/wiki/Frequency">frequency</a>, emitting <a href="https://simple.wikipedia.org/wiki/Infrared">infra-red radiation</a> of a certain <a href="https://simple.wikipedia.org/wiki/Wavelength">wavelength</a>. These wavelengths, however, are not in the visible range of the <a href="https://simple.wikipedia.org/wiki/Electromagnetic_spectrum">electromagnetic spectrum</a>. So we cannot see them.</p>
+<p><img src="/images/wp/2015/08/ElectromagneticSpectrum2-e1440461253293-1024x534.jpg" class="aligncenter wp-image-3083 size-large" alt="electromagnetic spectrum" width="900" height="469" loading="lazy" decoding="async"></p>
+<p>As the heating element heats up, the electrons vibrate more vigorously. Their frequencies go up, which also means the wavelengths start to get shorter (frequency and wavelengths are inversely related -- as one goes up, the other goes down). Eventually the wavelengths are as short as those of red visible light in the electromagnetic spectrum. That is when we see the red of the heating coils. According to the <a href="http://www.amazon.com/Modernist-Cuisine-The-Science-Cooking/dp/0982761007">Modernist Cuisine</a>, that is how we got the term "red hot".</p>
+<p>Heat them to higher temperatures, and the vibration frequencies increase further. The wavelengths become even shorter, and the color we see moves into the orange, and then the yellow ranges. At even higher temperatures, they can even turn blue, and then "invisible" as it moves its way across the electromagnetic spectrum into <a href="https://simple.wikipedia.org/wiki/Ultraviolet">ultra-violet radiation</a> (which cannot be seen with the naked eye).</p>
+<p><img src="/images/wp/2015/08/electromagnetic-spectrum-stars-sun-Depositphotos_4358784_original-e1440461679235-1024x507.jpg" class="aligncenter wp-image-3084 size-large" alt="properties of color and temperature in the electromagnetic spectrum can help determine the temperature of the stars and sun" width="900" height="446" loading="lazy" decoding="async"></p>
+<p>These amazing properties found in the kitchen are also how astronomers determined the temperature of the stars and the Sun. The <a href="http://hubblesite.org/reference_desk/faq/answer.php.cat=light&amp;id=75">NASA Hubble website explains that</a>:<br>
+<blockquote>Stars hotter than the Sun (over 6,000 degrees C) put out most of their light in the blue and ultraviolet regions of the spectrum. Stars cooler than the Sun (below 5,000 degrees C) put out most of their light in the red and infrared regions of the spectrum. Solid objects heated to 1,000 degrees C appear red but are putting out far more (invisible) infrared light than red light.</blockquote><br>
+I bet you will never look an electric heating coil or element in the same way again. Or maybe when you now look at the stars and the Sun, you will see an entire astronomical kitchen! Which is strangely beautiful, methinks.</p>
+<p><img src="/images/wp/2015/08/efficiency-heat-loss-Depositphotos_9973044_original-e1440462100331-1024x566.jpg" class="aligncenter wp-image-3087 size-large" alt="electric coils and electromagnetic spectrum" width="900" height="497" loading="lazy" decoding="async"></p>

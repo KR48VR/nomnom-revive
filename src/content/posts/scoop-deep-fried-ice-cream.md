@@ -1,0 +1,25 @@
+---
+title: "The scoop on deep fried ice cream."
+date: "2015-10-05"
+subtitle: "Evaporation. Conduction. Browning. And the science of deep frying."
+tags: ["browning","caramelization","conduction","deep fried ice cream","deep frying","evaporation","ice cream","Maillard reactions","non-enzymatic browning","steam","temperature"]
+categories: ["Brain Food"]
+excerpt: "Evaporation. Conduction. Browning. And the science of deep frying."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/scoop-deep-fried-ice-cream/"
+heroImage: "/images/wp/2015/07/deep-fried-ice-cream-jpg_Screen-Shot-2015-07-19-at-7.48.08-am-e1444540260916.jpg"
+heroAlt: "deep fried ice cream"
+---
+<p><img src="/images/wp/2015/07/deep-fried-ice-cream-jpg_Screen-Shot-2015-07-19-at-7.48.08-am-e1444540260916.jpg" class="alignleft wp-image-2013 size-full" alt="deep fried ice cream" width="1500" height="1119" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>Sizzling hot on the outside but freezing-cold ice cream on the inside! These extremes of deep fried ice cream are a great example of the science of deep frying.</p>
+<p>Deep fried ice cream recipes usually call for scoops of frozen ice cream to be coated with egg white, and any combination of corn flakes, cookie crumbs, cereal or batter of some form. The coated ice cream is then frozen again. It is then deep fried briefly and taken out once the external coating turns into a golden brown crust. See the video below for a quick guide on this process.</p>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube.com/embed/FD3JXlyBGoE" width="853" height="480" frameborder="0" allowfullscreen="allowfullscreen"></iframe></div>
+<p>The most surprising food-nomenon is how the ice cream remains cold -- in fact almost frozen -- despite the sizzling hot oil and crust. There are three reasons for this:</p>
+<p>1) <strong>Evaporation</strong>: Once the coated ice cream comes into contact with the hot oil, any water found in it (e.g. the egg white, batter) evaporates and escapes from the surface of the food as steam. Steam pushes against the hot oil, preventing any of it from pushing into the food.</p>
+<p>2) <strong>Conduction</strong>: As a result, the hot oil never touches the ice cream inside, and the only way the ice cream can be cooked is via heat conduction (read about heat conduction in the 1-Minute NomNom "<a href="/pleased-to-heat-you-heat-transfer/" target="_blank">Pleased to heat you!</a>") from the coating. This takes time, and because we are deep frying it briefly, the inside never reaches anywhere close to the high temperatures outside.</p>
+<p>3) <strong>Browning</strong>: Once all the water has evaporated, the temperature begins to rise. The amino acids, protein and sugars in the coating undergo the <a href="https://www.nomnomenon.com/tag/maillard-reactions/" target="_blank">Maillard reaction</a> and <a href="https://en.wikipedia.org/wiki/Caramelization" target="_blank">caramelization</a>. These are called <a href="https://en.wikipedia.org/wiki/Browning_(food_process)" target="_blank">non-enzymatic browning</a>, and they seal the crust, further preventing any penetration of the oil, and leaving <a href="/pleased-to-heat-you-heat-transfer/" target="_blank">conduction as the only heat transfer mechanism</a>. This is a slow process, so if we eat the deep fried ice cream soon after, the insides will still be ice cream-cold.</p>
+<p><img src="/images/wp/2015/07/deep-fried-ice-cream-Depositphotos_21931979_original-1024x683.jpg" class="aligncenter wp-image-2011 size-large" alt="Frying french fries in deep fryer, closeup" width="900" height="600" loading="lazy" decoding="async"></p>
+<p>In many ways, deep fried ice cream perfectly illustrates the science of deep frying. It is the same process for other types of deep fried foods such as (click on the links for the 1-Minute NomNoms) <a href="/fish-goes-batter-with-beer/" target="_blank">beer-battered fish and chips</a>, <a href="/batter-to-control-your-tempura/" target="_blank">tempura, chicken/buffalo wings</a>, <a href="/do-nut-know-much-about-donuts-now-you-do/" target="_blank">donuts</a> and french fries. The only main differences are what's in the batter and the amount of time we leave it in the hot frying oil, which then determines the amount of browning on the outside and how much the insides are cooked.</p>
+<p><img src="/images/wp/2015/07/beer-battered-fish-Depositphotos_8638382_original-e1444540203436-1024x800.jpg" class="aligncenter wp-image-1965 size-large" alt="moist and tender insides of beer battered fish and chips" width="900" height="703" loading="lazy" decoding="async"></p>
+<p class="post-credits"><span style="color: #999999;"><em>photos: in order - deposit photos/<a style="color: #999999;" href="http://depositphotos.com/portfolio-1170412.html" target="_blank">rakratchada</a>; <a style="color: #999999;" href="http://depositphotos.com/portfolio-1544362.html" target="_blank">saaaaa</a>; <a style="color: #999999;" href="http://depositphotos.com/portfolio-1186033.html" target="_blank">nupix</a></em></span></p>

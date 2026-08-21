@@ -1,0 +1,31 @@
+---
+interface RelatedItem {
+  slug: string;
+  title: string;
+  subtitle?: string;
+}
+interface Props {
+  items: RelatedItem[];
+}
+const { items } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <section class="mt-10" aria-label="Related posts">
+      <h2 class="text-[1.1rem] font-bold border-t border-line pt-6">More nom-nomena to explore</h2>
+      <ul class="mt-3 space-y-3">
+        {items.map((item) => (
+          <li>
+            <a href={`/${item.slug}/`} class="no-underline group">
+              <span class="group-hover:underline underline-offset-4 font-bold">{item.title}</span>
+              {item.subtitle && (
+                <span class="block text-muted italic text-[0.9rem]">{item.subtitle}</span>
+              )}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

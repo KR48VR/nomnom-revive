@@ -1,0 +1,33 @@
+---
+title: "The whole tooth and nothing but the tooth about fluorine."
+date: "2017-01-11"
+subtitle: "Fluoride. Ions. Electronic configuration. And how water and toothpaste can protect our teeth from decay."
+tags: ["acids","anion","electronic configuration","enamel","fluoride","fluorine","ionic bonding","ions","noble gases","octet rule","sodium fluoride","stability","toothpaste","valence shell","water"]
+categories: ["Brain Food"]
+excerpt: "Fluoride. Ions. Electronic configuration. And how water and toothpaste can protect our teeth from decay."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/whole-tooth-nothing-tooth-fluorine/"
+heroImage: "/images/wp/2015/10/fluoride-fluorine-water-tooth-decay-ions-ionic-bonding-Depositphotos_5498580_original-e1445778542909.jpg"
+heroAlt: "fluorine ion i.e. fluoride is added to water and toothpaste to protect our teeth"
+---
+<p><img src="/images/wp/2015/10/fluoride-fluorine-water-tooth-decay-ions-ionic-bonding-Depositphotos_5498580_original-e1445778542909.jpg" class="alignleft wp-image-5184 size-full" alt="fluorine ion i.e. fluoride is added to water and toothpaste to protect our teeth" width="1500" height="1000" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>This NomNom is about the tooth, the whole tooth, and nothing but the tooth about fluorine.</p>
+<p>Cities and companies sometimes choose to add fluoride into water and toothpaste. Fluoride, which is the <a href="http://dictionary.reference.com/browse/anion" target="_blank">anion</a> (i.e. negatively charged ion) of fluorine and has the symbol F<sup>−</sup>, helps to protect teeth from decay.</p>
+<p><img src="/images/wp/2015/10/fluorine-fluoride-ion-water-toothpaste-ionic-bonding-Depositphotos_41895213_original-1024x683.jpg" class="aligncenter wp-image-5177 size-large" alt="fluoride - anion of fluorine - is often added to toothpaste" width="900" height="600" loading="lazy" decoding="async">But how does the fluoride do it? Does it not get quickly washed down our throats or rinsed out of our mouths, along with the water we drink or the toothpaste after we have brushed our teeth?</p>
+<p>The whole truth lies in the reactivity of fluorine. Fluorine is one of the most reactive elements known to us: it "<a href="http://www.bbc.co.uk/education/guides/z3vwxnb/revision/3" target="_blank">reacts with almost anything instantly</a>". When the fluorine ions, in the form of fluoride, meet even briefly with the calcium and phosphate compounds in our tooth's enamel, they form <a href="https://en.wikipedia.org/wiki/Fluorapatite" target="_blank">calcium fluorophosphate - also known as fluorapatite</a>:<br>
+<span style="color: #ffffff;">.</span><br>
+<p style="text-align: center;">Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub> + 2F<sup>−</sup> → Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>F<sub>2</sub> + 2OH<sup>−</sup></p><br>
+<p style="text-align: center;"><span style="color: #999999;"><em>[calcium apatite + fluoride → calcium fluorophosphate (fluorapatite) + OH ions]</em></span></p><br>
+<p style="text-align: left;"><span style="color: #ffffff;">.</span><br>
+which is readily "<a href="https://en.wikipedia.org/wiki/Fluoride_therapy" target="_blank">incorporated into the dental enamel</a>".</p><br>
+<img src="/images/wp/2015/10/6250-e1445783575662-1024x407.jpg" class="aligncenter wp-image-5186 size-large" alt="fluoride - fluorine ion - protects the enamel in our teeth" width="900" height="358" loading="lazy" decoding="async">Tooth decay occurs when the bacteria, bits of food, sugar and saliva in our mouths combine to form plaque. Plaque is a <a href="http://www.nhs.uk/Conditions/Dental-decay/Pages/Causes.aspx" target="_blank">sticky acidic film</a> that can dissolve the hard outer coating of enamel on our tooth, eventually causing <a href="http://www.webmd.com/oral-health/tc/tooth-decay-topic-overview" target="_blank">cavities that damage the tooth</a>. Fluorapatite is not dissolved by these acids, and thus forms a coating that protects the enamel and tooth from further damage.</p>
+<p><strong><span style="color: #ffffff;">.</span><br>
+A Little More Science</strong></p>
+<p><img src="/images/wp/2015/10/fluoridation-sodium-fluoride-animated-gif-ionic-bond-NaF.gif" class="aligncenter size-full wp-image-5167" alt="fluoridation using sodium fluoride which is an example of ionic bonding" width="560" height="245" loading="lazy" decoding="async"><a href="http://www.compoundchem.com/2014/07/22/fluoride/">One of the ways cities add fluoride to water is to use sodium fluoride</a>. Sodium fluoride (NaF) is a great example of <a href="http://www.bbc.co.uk/schools/gcsebitesize/science/add_gateway_pre_2011/periodictable/ionicbondingrev1.shtml" target="_blank">ionic bonding</a>, where elements combine by accepting or giving up electrons, thus becoming ions, and in this case giving us Na<sup>+ </sup>and the F<sup>− </sup> needed for the phenomenon above.<br>
+<span style="color: #ffffff;">.</span></p>
+<p><img src="/images/wp/2015/10/periodic-table-blank-white-v01-e1445781029831.jpg" class="aligncenter wp-image-5181 size-full" alt="periodic table" width="1485" height="633" loading="lazy" decoding="async"><span style="color: #ffffff;">.</span><br>
+Why do the elements do this? They do this to achieve a stable <a href="https://en.wikipedia.org/wiki/Electron_configuration" target="_blank">electronic configuration</a>. This stability follows a chemical rule of thumb called the <a href="https://en.wikipedia.org/wiki/Octet_rule" target="_blank">octet rule</a>, where atoms in the first two horizontal periods of the Periodic Table tend to combine such that each atom has eight electrons in its outermost shells (see the animated diagram of NaF again). Each atom thus has the same electronic configuration as a <a title="Noble gas" href="http://global.britannica.com/science/noble-gas" target="_blank">noble gas</a> (the first six elements in the last group 18 of the periodic table), which has low reactivity and is stable.</p>
+<p><img src="/images/wp/2015/10/fluorine-fluoride-water-ionic-bonds-Depositphotos_38850681_original-e1445778290181-1024x551.jpg" class="aligncenter wp-image-5183 size-large" alt="fluoride - fluorine ion - is added to water to protect our teeth" width="900" height="484" loading="lazy" decoding="async"></p>
+<p>The fluoridation of water is considered by the United States Centres for Disease Control and Prevention as one of the "<a href="http://www.cdc.gov/about/history/tengpha.htm" target="_blank">Ten Great Public Health Achievements in the 20th Century</a>".  All it took was the simple fluorine ion, ionic bonding, and stable electronic configurations.</p>
+<p>And that is the whole tooth.</p>

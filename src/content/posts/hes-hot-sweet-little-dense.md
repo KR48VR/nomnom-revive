@@ -1,0 +1,29 @@
+---
+title: "\"He's hot and sweet, but a little dense.\""
+date: "2017-01-11"
+subtitle: "Density. Solubility. Temperature. And how being sweeter also means being more dense."
+tags: ["bonds","density","heat","hydrogen bonds","mass","molecular structure","polar molecules","sucrose","sugar","temperature","volume","water"]
+categories: ["Brain Food"]
+excerpt: "Density. Solubility. Temperature. And how being sweeter also means being more dense."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/hes-hot-sweet-little-dense/"
+heroImage: "/images/wp/2015/10/density-sucrose-water-temperature-jpg-Screen-Shot-2015-10-12-at-8.34.44-am-e1444610218203.jpg"
+heroAlt: "density - higher temperatures dissolve more, making the solution more dense"
+---
+<p><img src="/images/wp/2015/10/density-sucrose-water-temperature-jpg-Screen-Shot-2015-10-12-at-8.34.44-am-e1444610218203.jpg" class="aligncenter wp-image-4609 size-full" alt="density - higher temperatures dissolve more, making the solution more dense" width="1500" height="1121" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>The hotter it gets, the sweeter it can be. That is simply what happens when we dissolve sugar in hot water, for example when we make some sugar syrup or a cup of tea. When we dissolve more sugar in water, it also makes the solution denser.</p>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube.com/embed/H78Xd3ToxP4" width="853" height="480" frameborder="0" allowfullscreen="allowfullscreen"></iframe></div>
+<p>The difference in density between sugar solutions with different amounts of sucrose dissolved is not always apparent to us but it is clearly so in the video above.  Here, we see how sugar solutions of different densities can stack on top of each other. That is pretty amazing!</p>
+<p>Why does this happen?</p>
+<p><img src="/images/wp/2015/10/density-sucrose-water-boiling-Depositphotos_68038809_original1-e1444609462271-1024x678.jpg" class="aligncenter wp-image-4602 size-large" alt="density increases with temperature as more dissolves" width="900" height="596" loading="lazy" decoding="async">To begin with, sucrose (i.e. table sugar) is very soluble in water. This is partly because of water's fairly open molecular structure that accommodates the sugar particles. It is also because of the mutual attraction between the positively charged areas and negatively charged areas on both the sucrose and water molecules; this is strong enough to pull sucrose molecules away from each other (read all about the science in the 1-Minute NomNom "<a href="/sucrose-yet-so-far-hydrogen-bonding/" target="_blank">Sucrose yet so far</a>").</p>
+<figure class="wp-caption"><img src="/images/wp/2015/10/density-sucrose-water-Screen-Shot-2015-10-12-at-8.38.07-am-1024x291.png" class="wp-image-4610 size-large" alt="Water's molecular structure, hydrogen bonding, and sucrose molecules - find out more in the 1-Minute NomNom mentioned above" width="900" height="256" loading="lazy" decoding="async"><figcaption>Water's molecular structure, hydrogen bonding, and sucrose molecules - find out more in the 1-Minute NomNom mentioned above</figcaption></figure>
+<p>We can increase the amount of sucrose dissolved by heating the water. Heat has two effects.</p>
+<p>Turning up the temperature on water molecules increases their thermal energy and motion. As a result, they have energy to move further apart from each other. This make the <a href="http://www.sciencekids.co.nz/experiments/dissolvingsugar.html" target="_blank">gaps between them bigger</a> (i.e. the open structure is more "open") and makes it possible to accommodate even more sugar.</p>
+<p><img src="/images/wp/2015/10/density-sucrose-water-boiling-temperature-Depositphotos_41756107_original-1024x1024.jpg" class="aligncenter wp-image-4616 size-large" alt="density and temperature" width="900" height="900" loading="lazy" decoding="async">At the same time, turning up the heat on sucrose molecules makes them vibrate more vigorously. Together with the higher thermal energy of the water molecules, this increases the mutual attraction between the sucrose and water molecules because...<br>
+<blockquote>"... [w]hen faster-moving water molecules attach to sucrose molecules, a higher proportion of these sucrose-water interactions have enough energy to pull sucrose molecules away from other sucrose molecules, so the rate of dissolving increases." (Source: <a href="http://www.middleschoolchemistry.com/lessonplans/chapter5/lesson6" target="_blank">American Chemical Society</a>)</blockquote><br>
+<span style="color: #ffffff;">.</span><br>
+To give a sense of how big a difference it can be, at 0°C, about 180 grams of sucrose can dissolve in 100 ml of water. At 20°C, it is close to 200 grams. At 100°C, it more than doubles to 490 grams.</p>
+<p><img src="/images/wp/2015/10/density-sucrose-water-boiling-coffee-tea-Depositphotos_31363059_original-1-e1444609945859-1024x983.jpg" class="aligncenter wp-image-4604 size-large" alt="hot water, coffee, and tea dissolves more sugar i.e. they are more dense" width="900" height="864" loading="lazy" decoding="async"></p>
+<p>The more sugar that is dissolved in the water, the denser the sugar solution will be. Density is simply <a href="https://simple.wikipedia.org/wiki/Density" target="_blank">mass divided by volume</a>. When we add more sucrose, we are adding more mass. But the volume does not change by the same amount because the sucrose molecules "fill in" the spaces between the water molecules.</p>
+<p>When we are drinking our tea or coffee (or making sugar syrup), and we are adding more and more sugar, we <a href="http://www.amazon.com/How-Baking-Works-Exploring-Fundamentals/dp/0470392673" target="_blank">may not see and feel it</a> (other than the sweeter taste), but there is definitely an increase in mass and density!</p>

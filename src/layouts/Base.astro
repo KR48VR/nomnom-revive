@@ -1,0 +1,99 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string | null;
+  ogType?: string;
+}
+
+const {
+  title,
+  description = 'NomNomenon — Phenomenal Food-nomenon Explorer. Every post links something you eat with a bit of science, history, language, art, or culture.',
+  ogImage = null,
+  ogType = 'website',
+} = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImageUrl = ogImage ? new URL(ogImage, Astro.site).href : null;
+
+const nav = [
+  { href: '/archive/', label: 'Archive' },
+  { href: '/engine/', label: 'Phenomenon Engine' },
+  { href: '/about/', label: 'About' },
+  { href: '/search/', label: 'Search' },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="NomNomenon" href="/feed.xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="NomNomenon" />
+    {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+    <meta name="twitter:card" content={ogImageUrl ? 'summary_large_image' : 'summary'} />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-card focus:px-3 focus:py-2 focus:rounded"
+      >Skip to content</a
+    >
+    <header class="brand-rule">
+      <div class="mx-auto max-w-[760px] px-5 pt-8 pb-4 text-center">
+        <p class="logo-script text-[38px]">
+          <a href="/" class="!text-brand no-underline hover:!text-brand-dark">NomNomenon</a>
+        </p>
+        <p class="text-muted text-sm italic mt-1">Phenomenal Food-nomenon Explorer</p>
+        <nav aria-label="Main" class="mt-4">
+          <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-[15px]">
+            {
+              nav.map((item) => (
+                <li>
+                  <a
+                    href={item.href}
+                    class:list={[
+                      'no-underline hover:underline underline-offset-4',
+                      Astro.url.pathname.startsWith(item.href) ? 'font-bold' : '',
+                    ]}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-[760px] px-5 py-10 flex-1">
+      <slot />
+    </main>
+
+    <footer class="mt-8" style="border-top: 2px dashed var(--color-brand)">
+      <div class="mx-auto max-w-[760px] px-5 py-8 text-sm text-muted text-center space-y-2">
+        <p>
+          Exploring the world’s marvels through the phenomenon of food — a minute a day.
+        </p>
+        <p>
+          <a href="/archive/">Archive</a> · <a href="/engine/">Phenomenon Engine</a> ·
+          <a href="/feed.xml">RSS</a> · <a href="/about/">About</a>
+        </p>
+        <p>© 2012–{new Date().getFullYear()} NomNomenon. All puns intended.</p>
+      </div>
+    </footer>
+  </body>
+</html>

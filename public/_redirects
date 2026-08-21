@@ -1,0 +1,6 @@
+# WordPress-era URLs -> new equivalents (Cloudflare Pages redirects)
+/feed          /feed.xml   301
+/feed/         /feed.xml   301
+/comments/feed /feed.xml   301
+/sitemap.xml   /sitemap-index.xml 301
+/category/brain-food/feed /feed.xml 301

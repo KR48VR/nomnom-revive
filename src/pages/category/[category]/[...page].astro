@@ -1,0 +1,56 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import PostCard from '../../../components/PostCard.astro';
+import Pagination from '../../../components/Pagination.astro';
+import { categorySlug } from '../../../lib/format';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
+  const byCat = new Map<string, { name: string; posts: typeof posts }>();
+  for (const post of posts) {
+    for (const cat of post.data.categories) {
+      const slug = categorySlug(cat);
+      if (!byCat.has(slug)) byCat.set(slug, { name: cat, posts: [] });
+      byCat.get(slug)!.posts.push(post);
+    }
+  }
+  return [...byCat.entries()].flatMap(([slug, { name, posts }]) =>
+    paginate(
+      posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+      { params: { category: slug }, props: { name }, pageSize: 24 }
+    )
+  );
+}) satisfies GetStaticPaths;
+
+const { page, name } = Astro.props;
+---
+
+<Base
+  title={`${name}${page.currentPage > 1 ? ` — page ${page.currentPage}` : ''} — NomNomenon`}
+  description={`NomNomenon posts in the “${name}” category.`}
+>
+  <h1 class="text-[26px] font-bold mb-1">{name}</h1>
+  <p class="text-muted italic mb-7">{page.total} {page.total === 1 ? 'post' : 'posts'}</p>
+  <div class="space-y-5">
+    {
+      page.data.map((post) => (
+        <PostCard
+          slug={post.id}
+          title={post.data.title}
+          subtitle={post.data.subtitle}
+          date={post.data.date}
+          hero={post.data.heroImage}
+          heroAlt={post.data.heroAlt}
+        />
+      ))
+    }
+  </div>
+  <Pagination
+    prevUrl={page.url.prev}
+    nextUrl={page.url.next}
+    current={page.currentPage}
+    total={page.lastPage}
+  />
+</Base>

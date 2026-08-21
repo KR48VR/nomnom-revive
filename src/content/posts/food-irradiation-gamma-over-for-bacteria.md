@@ -1,0 +1,32 @@
+---
+title: "Gamma over."
+date: "2015-09-25"
+subtitle: "Isotopes. Food irradiation. DNA. And why gamma rays mean it's game over for bacteria."
+tags: ["bacteria","cobalt","cobalt-60","DNA","E.coli","food irradiation","food safety","gamma radiation","high pressure pascalization","ionizing radiation","irradiation","isotope","pasteurization","radiation","radioisotope","radiolysis","radura","salmonella","space food"]
+categories: ["Brain Food"]
+excerpt: "Isotopes. Food irradiation. DNA. And why gamma rays mean it's game over for bacteria."
+source: "WordPress import (2012-2023 era)"
+tryThis: null
+originalLink: "https://www.nomnomenon.com/food-irradiation-gamma-over-for-bacteria/"
+heroImage: "/images/wp/2015/08/food-irradiation-gamma-rays-game-over-jpg-Screen-Shot-2015-08-18-at-12.13.04-am.jpg"
+heroAlt: "food irradiation - gamma/game over for bacteria"
+---
+<p><img src="/images/wp/2015/08/food-irradiation-gamma-rays-game-over-jpg-Screen-Shot-2015-08-18-at-12.13.04-am.jpg" class="alignleft wp-image-2846 size-full" alt="food irradiation - gamma/game over for bacteria" width="2114" height="1548" loading="eager" fetchpriority="high" decoding="async"></p>
+<p>Keeping food safe is very important. Food safety technologies include <a href="https://simple.wikipedia.org/wiki/Pasteurization">pasteurization</a> (which uses heat), and <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice" target="_blank">cold-pressing</a> and <a href="https://en.wikipedia.org/wiki/Pascalization">high-pressure pascalization</a> (both of which use <a href="https://simple.wikipedia.org/wiki/Pressure">pressure</a> -- read all about it in the 1-Minute NomNom "<a href="/hard-pressed-to-give-more/" target="_blank">Hard pressed to give more</a>").</p>
+<p><img src="/images/wp/2015/08/food-irradiation-types-of-food-Depositphotos_6617483_original-e1439828698360-1024x444.jpg" class="alignleft wp-image-2848 size-large" alt="raw meat, spices, with fresh vegetables isolated on white background" width="900" height="390" loading="lazy" decoding="async"></p>
+<p>Another technology is <a href="https://en.wikipedia.org/wiki/Food_irradiation" target="_blank">food irraditation</a>. Food irradiation has been approved by the <a href="http://www.fda.gov/Food/ResourcesForYou/Consumers/ucm261680.htm">US Food and Drug Administration (FDA)</a> for use on foods such as beef, pork, poultry, crustaceans, fresh fruits and vegetables, eggs, spices and seasonings.</p>
+<p>Food irradiation uses high-energy waves and particles (i.e. <a href="https://en.wikipedia.org/wiki/Radiation">radiation</a>) on food. These break the bonds in the <a href="https://simple.wikipedia.org/wiki/DNA">DNA</a> of any food-borne bacteria that may be present such as <a href="http://www.mayoclinic.org/diseases-conditions/e-coli/basics/definition/con-20032105">E. coli O157:H7</a> and <a href="http://www.webmd.com/food-recipes/food-poisoning/salmonellosis-topic-overview">salmonella</a>. With their DNA damaged, the bacteria are neither able to repair nor reproduce themselves, and thus are eventually killed.</p>
+<p><img src="/images/wp/2015/08/food-irradiation-gamma-radiation-Depositphotos_37905385_original-e1439850505529-1024x617.jpg" class="aligncenter wp-image-2853" alt="Emission Of A Gamma Ray From An Atomic Nucleus" width="900" height="542" loading="lazy" decoding="async"></p>
+<p>The process of breaking chemical bonds is called <a href="https://en.wikipedia.org/wiki/Radiolysis">radiolysis</a>. There are several ways to generate the high-energy radiation needed for radiolysis. One of the most common, according to the <a href="http://www.epa.gov/radiation/sources/food_irrad.html">US Environmental Protection Agency</a>, is to use an <a href="https://simple.wikipedia.org/wiki/Isotope">isotope</a> of the element cobalt called cobalt-60 to generate <a href="https://simple.wikipedia.org/wiki/Gamma_ray">gamma radiation</a>.</p>
+<p><img src="/images/wp/2015/09/34_Q29iYWx0-e1444146821940-1024x580.jpg" class="aligncenter wp-image-4392 size-large" alt="cobalt in the periodic table" width="900" height="510" loading="lazy" decoding="async">Isotopes of a chemical element have the same number of protons as the element but a different number of neutrons. So while cobalt-59 (the one we usually see in a periodic table) has 27 protons and <span style="text-decoration: underline;">32</span> neutrons, the isotope cobalt-60 has 27 protons and <span style="text-decoration: underline;">33</span> neutrons.</p>
+<p><img src="/images/wp/2015/08/ElectromagneticSpectrum-e1439850593194-1024x500.jpg" class="aligncenter wp-image-2854" alt="food irradiation uses gamma rays, the shortest wavelengths in the electromagnetic spectrum" width="900" height="440" loading="lazy" decoding="async"></p>
+<p>But cobalt-60 is not just an isotope, it is a <a href="https://en.wikipedia.org/wiki/Radionuclide" target="_blank">radioisotope</a>. Radioistopes have excess energy and are unstable. In their quest for stability, they will find ways to lose this energy, moving from a higher energy state to a lower energy state.</p>
+<p>In food irradiation, this excess energy of cobalt-60 is emitted as <a href="https://simple.wikipedia.org/wiki/Gamma_ray">gamma radiation</a>, which has the shortest wavelength along the electromagnetic spectrum.</p>
+<p><img src="/images/wp/2015/08/radura-internation-symbol.png" class="alignright wp-image-2841" alt="radura - food irradiation international symbol" width="200" height="200" loading="lazy" decoding="async">We can identify food that has been irradiated by the "Radura" symbol. The symbol and use of irradiation has, however, not been widely adopted yet because there remains <a href="https://en.wikipedia.org/wiki/Radura#Perception">significant negative public perception</a> about them.</p>
+<p>On the other hand, according to the <a href="http://uw-food-irradiation.engr.wisc.edu/Facts.html">University of Wisconsin</a>, food irradiation has been studied for more than 40 years. The researchers conclude that:<br>
+<ul><br>
+	<li>Disease-causing microorganisms are reduced or eliminated</li><br>
+	<li>The nutritional value is essentially unchanged</li><br>
+	<li>The food does not become radioactive</li><br>
+</ul><br>
+The <a href="http://www.fda.gov/Food/ResourcesForYou/Consumers/ucm261680.htm">US Food and Drug Administration (FDA)</a> also points out that "National Aeronautics and Space Administration (NASA) astronauts eat meat that has been sterilized by irradiation to avoid getting foodborne illnesses when they fly in space".</p>
