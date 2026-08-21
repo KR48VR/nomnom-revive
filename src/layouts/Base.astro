@@ -11,7 +11,7 @@ interface Props {
 const {
   title,
   description = 'NomNomenon — Phenomenal Food-nomenon Explorer. Every post links something you eat with a bit of science, history, language, art, or culture.',
-  ogImage = null,
+  ogImage = '/images/brand/trio.png',
   ogType = 'website',
 } = Astro.props;
 
@@ -36,7 +36,7 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="alternate" type="application/rss+xml" title="NomNomenon" href="/feed.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:title" content={title} />
@@ -55,12 +55,23 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
       >Skip to content</a
     >
     <header class="brand-rule">
-      <div class="mx-auto max-w-[760px] px-5 pt-8 pb-4 text-center">
-        <LogoTag class="logo-script text-[38px] font-normal">
-          <a href="/" class="!text-brand no-underline hover:!text-brand-dark">NomNomenon</a>
+      <div class="mx-auto max-w-[760px] px-5 pt-7 pb-0 text-center">
+        <LogoTag class="font-normal">
+          <a href="/" class="block mx-auto max-w-[680px]">
+            <picture>
+              <source media="(max-width: 600px)" srcset="/images/brand/lockup.png" />
+              <img
+                src="/images/brand/masthead.png"
+                alt="NomNomenon — phenomenal food-nomenon explorer!"
+                width="1150"
+                height="120"
+                class="w-full h-auto"
+                fetchpriority="high"
+              />
+            </picture>
+          </a>
         </LogoTag>
-        <p class="text-muted text-sm italic mt-1">Phenomenal Food-nomenon Explorer</p>
-        <nav aria-label="Main" class="mt-4">
+        <nav aria-label="Main" class="mt-4 pb-4">
           <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-[15px]">
             {
               nav.map((item) => (
@@ -86,8 +97,18 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
       <slot />
     </main>
 
-    <footer class="mt-8" style="border-top: 2px dashed var(--color-brand)">
+    <footer class="relative mt-24" style="border-top: 2px dashed var(--color-brand)">
+      <!-- the explorers, peeking over the footer line -->
+      <div
+        class="absolute left-1/2 -translate-x-1/2 bottom-full flex items-end pointer-events-none select-none"
+        aria-hidden="true"
+      >
+        <img src="/images/brand/peek-smiley.png" alt="" width="93" height="60" loading="lazy" class="mascot-bob" style="margin-bottom:-4px" />
+        <img src="/images/brand/peek-oh.png" alt="" width="93" height="60" loading="lazy" class="mascot-bob -ml-3" style="margin-bottom:-2px; animation-delay: 0.4s" />
+        <img src="/images/brand/peek-grin.png" alt="" width="100" height="60" loading="lazy" class="mascot-bob -ml-3" style="margin-bottom:-5px; animation-delay: 0.8s" />
+      </div>
       <div class="mx-auto max-w-[760px] px-5 py-8 text-sm text-muted text-center space-y-2">
+        <p class="logo-script text-[26px] text-brand" aria-hidden="true">NomNomenon</p>
         <p>
           Exploring the world’s marvels through the phenomenon of food — a minute a day.
         </p>

@@ -14,6 +14,12 @@
   --color-chip: #f4e8d3;
   --color-chip-ink: #6e4517;
 
+  /* the fingerprint explorers' own colors */
+  --color-sun: #fdd006;
+  --color-sun-soft: #fdeea6;
+  --color-coral: #ee7a6e;
+  --color-khaki: #d9b978;
+
   --font-serif: Georgia, 'Times New Roman', 'Noto Serif', serif;
   --font-script: 'Yellowtail', 'Brush Script MT', 'Segoe Script', cursive;
 }
@@ -34,8 +40,30 @@ body {
 }
 
 ::selection {
-  background: var(--color-chip);
+  background: var(--color-sun-soft);
   color: var(--color-chip-ink);
+}
+
+/* mascots gently bob, like they're waiting for the next dig */
+@keyframes mascot-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+.mascot-bob {
+  animation: mascot-bob 3.2s ease-in-out infinite;
+}
+.mascot-tilt {
+  transform: rotate(-3deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascot-bob {
+    animation: none;
+  }
 }
 
 a {

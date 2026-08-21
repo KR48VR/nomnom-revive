@@ -21,7 +21,15 @@ const presets = [
     it cooks up a brand-new nom-nomenon. You pick the pun — authorship stays with you.
   </p>
 
-  <form id="engine-form" class="bg-card border border-line rounded-lg p-5 mt-6">
+  <form id="engine-form" class="relative bg-card border border-line rounded-lg p-5 mt-16">
+    <img
+      src="/images/brand/peek-grin.png"
+      alt=""
+      width="100"
+      height="60"
+      aria-hidden="true"
+      class="absolute right-6 bottom-full -mb-[3px] pointer-events-none select-none mascot-bob"
+    />
     <div class="grid sm:grid-cols-2 gap-4">
       <label class="block">
         <span class="text-[0.85rem] text-muted">A food…</span>
@@ -32,7 +40,7 @@ const presets = [
           placeholder="popcorn"
           autocomplete="off"
           required
-          class="mt-1 w-full border border-line rounded-md px-3 py-2 bg-cream focus:outline-none focus:border-brand"
+          class="mt-1 w-full border border-line rounded-md px-3 py-2 bg-cream focus:outline-none focus:border-coral"
         />
       </label>
       <label class="block">
@@ -44,7 +52,7 @@ const presets = [
           placeholder="sound"
           autocomplete="off"
           required
-          class="mt-1 w-full border border-line rounded-md px-3 py-2 bg-cream focus:outline-none focus:border-brand"
+          class="mt-1 w-full border border-line rounded-md px-3 py-2 bg-cream focus:outline-none focus:border-coral"
         />
       </label>
     </div>
@@ -54,7 +62,7 @@ const presets = [
         presets.map((p) => (
           <button
             type="button"
-            class="preset bg-chip text-chip-ink text-[0.82rem] px-3 py-1 rounded-full hover:bg-callout-line cursor-pointer"
+            class="preset bg-chip text-chip-ink text-[0.82rem] px-3 py-1 rounded-full hover:bg-sun-soft cursor-pointer"
             data-food={p.food}
             data-concept={p.concept}
           >
@@ -178,7 +186,7 @@ const presets = [
       if (!food || !concept) return;
 
       generateBtn.disabled = true;
-      statusEl.textContent = `Simmering “${food}” with “${concept}”…`;
+      statusEl.textContent = `The explorers are digging into “${food}” × “${concept}”…`;
       ['title-picker', 'result', 'related'].forEach((id) => $(id).classList.add('hidden'));
 
       try {

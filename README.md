@@ -62,6 +62,7 @@ archive/                  the canonical WordPress archive (source of truth)
   voice-samples-slim.json title+subtitle pairs that teach the engine the voice
   search-index.json       compact index for search + related posts
 scripts/
+  prepare-brand.mjs       recovers the original fingerprint-explorer mascot art
   extract-wxr.mjs         WXR export -> archive JSON (run twice: before/after mirror)
   mirror-images.mjs       downloads post images from the original site
   optimize-images.mjs     resizes + recompresses the mirrored images
@@ -73,6 +74,7 @@ src/
   components/             PostCard, TagChip, TryThis, RelatedPosts, …
   lib/matcher.js          the word-boundary scorer shared by search/related/engine
 functions/api/generate.js the Phenomenon Engine's Cloudflare Pages Function
+public/images/brand/      the mascots: masthead, lockup, trio, peeking singles, favicon
 public/images/wp/         mirrored WordPress images (self-contained — no old-site dependency)
 ```
 
