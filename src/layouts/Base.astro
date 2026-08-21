@@ -24,6 +24,9 @@ const nav = [
   { href: '/about/', label: 'About' },
   { href: '/search/', label: 'Search' },
 ];
+
+// The masthead is the h1 on the home page (the only page without its own).
+const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
 ---
 
 <html lang="en">
@@ -53,9 +56,9 @@ const nav = [
     >
     <header class="brand-rule">
       <div class="mx-auto max-w-[760px] px-5 pt-8 pb-4 text-center">
-        <p class="logo-script text-[38px]">
+        <LogoTag class="logo-script text-[38px] font-normal">
           <a href="/" class="!text-brand no-underline hover:!text-brand-dark">NomNomenon</a>
-        </p>
+        </LogoTag>
         <p class="text-muted text-sm italic mt-1">Phenomenal Food-nomenon Explorer</p>
         <nav aria-label="Main" class="mt-4">
           <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-[15px]">

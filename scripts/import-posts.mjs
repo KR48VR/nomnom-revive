@@ -61,7 +61,8 @@ for (const p of posts) {
     .filter((line) => line.trim() !== '')
     .join('\n');
   // The first image is almost always the LCP element on a post page.
-  body = body.replace('loading="lazy"', 'loading="eager" fetchpriority="high"');
+  // (Scoped to <img> so a leading video iframe never gets eager-loaded instead.)
+  body = body.replace(/<img([^>]*?)loading="lazy"/, '<img$1loading="eager" fetchpriority="high"');
 
   writeFileSync(join(outDir, `${p.slug}.md`), fm + body + '\n');
   written++;

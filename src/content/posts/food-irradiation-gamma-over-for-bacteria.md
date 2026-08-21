@@ -23,10 +23,11 @@ heroAlt: "food irradiation - gamma/game over for bacteria"
 <p>But cobalt-60 is not just an isotope, it is a <a href="https://en.wikipedia.org/wiki/Radionuclide" target="_blank">radioisotope</a>. Radioistopes have excess energy and are unstable. In their quest for stability, they will find ways to lose this energy, moving from a higher energy state to a lower energy state.</p>
 <p>In food irradiation, this excess energy of cobalt-60 is emitted as <a href="https://simple.wikipedia.org/wiki/Gamma_ray">gamma radiation</a>, which has the shortest wavelength along the electromagnetic spectrum.</p>
 <p><img src="/images/wp/2015/08/radura-internation-symbol.png" class="alignright wp-image-2841" alt="radura - food irradiation international symbol" width="200" height="200" loading="lazy" decoding="async">We can identify food that has been irradiated by the "Radura" symbol. The symbol and use of irradiation has, however, not been widely adopted yet because there remains <a href="https://en.wikipedia.org/wiki/Radura#Perception">significant negative public perception</a> about them.</p>
-<p>On the other hand, according to the <a href="http://uw-food-irradiation.engr.wisc.edu/Facts.html">University of Wisconsin</a>, food irradiation has been studied for more than 40 years. The researchers conclude that:<br>
-<ul><br>
-	<li>Disease-causing microorganisms are reduced or eliminated</li><br>
-	<li>The nutritional value is essentially unchanged</li><br>
-	<li>The food does not become radioactive</li><br>
-</ul><br>
-The <a href="http://www.fda.gov/Food/ResourcesForYou/Consumers/ucm261680.htm">US Food and Drug Administration (FDA)</a> also points out that "National Aeronautics and Space Administration (NASA) astronauts eat meat that has been sterilized by irradiation to avoid getting foodborne illnesses when they fly in space".</p>
+<p>On the other hand, according to the <a href="http://uw-food-irradiation.engr.wisc.edu/Facts.html">University of Wisconsin</a>, food irradiation has been studied for more than 40 years. The researchers conclude that:</p>
+<ul>
+<p><li>Disease-causing microorganisms are reduced or eliminated</li><br>
+<li>The nutritional value is essentially unchanged</li><br>
+<li>The food does not become radioactive</li></p>
+</ul>
+<p>The <a href="http://www.fda.gov/Food/ResourcesForYou/Consumers/ucm261680.htm">US Food and Drug Administration (FDA)</a> also points out that "National Aeronautics and Space Administration (NASA) astronauts eat meat that has been sterilized by irradiation to avoid getting foodborne illnesses when they fly in space".</p>
+<p class="post-credits"><span><em>photos: in order - depositphotos/<a class="blue-link" href="http://depositphotos.com/portfolio-1008458.html">speedfighter17</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1171117.html">yasonya</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1000417.html">mpavlov</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-3009505.html">generalfmv</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-2465573.html">Furian</a></em></span></p>

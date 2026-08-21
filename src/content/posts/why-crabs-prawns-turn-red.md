@@ -17,3 +17,4 @@ heroAlt: "Crabs, prawns, lobsters - cooked and red"
 <p>It is also red in color. This is why crabs, lobsters, shrimps and crayfish turn red when they are cooked, changing from their dark green tinge to beautiful reds on a serving platter.</p>
 <p><b><img src="/images/wp/2015/05/crab_soft-shell_Blue-crab_Depositphotos_20275227_m-1024x683.jpg" class="aligncenter wp-image-1424 size-large" alt="Raw blue crabs" width="900" height="600" loading="lazy" decoding="async"></b></p>
 <p>While crustaceans are mostly dark green when raw, many of us might have seen brown or even blue lobsters and crabs. When these are cooked, they turn red too, which indicates the same astaxanthin phenomenon is at work.</p>
+<p class="post-credits"><em><span>photos: in order - <a href="http://depositphotos.com/portfolio-1292552.html" target="_blank">oocoskun/depositphotos</a>; <a href="http://depositphotos.com/portfolio-1701086.html" target="_blank">panos33/depositphotos</a></span></em></p>

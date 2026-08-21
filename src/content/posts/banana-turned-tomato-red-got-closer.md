@@ -15,6 +15,7 @@ heroAlt: "Bananas can be used to turn green tomatoes red."
 <p>We now know that when some fruits (like a banana or tomato) ripen, they <a title="What happens when fruits ripen and why" href="/banana-ripens-ethylene-gas/" target="_blank">give off high levels of ethylene gas</a>. The ethylene prompts the fruits to change color, become softer and sweeter, and have a stronger aroma.</p>
 <p>If we have unripened fruits such as an unripe tomato, we can put them together with a banana. The ethylene from the banana will speed up the ripening process of the other fruits.</p>
 <p><a title="Video of a banana turning green unripe tomatoes red" href="https://www.youtube.com/watch?v=yhUk4IcFB-4" target="_blank">This video</a> below shows how a banana can turn a green and unripe tomato ripe and red in just a matter of days.</p>
-<div class="video-embed"><iframe loading="lazy" src="https://www.youtube.com/embed/yhUk4IcFB-4" width="420" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe></div>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/yhUk4IcFB-4" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <p>Neat, isn't it?</p>
-<p class="post-credits"><em><span style="color: #999999;">photo: patronestaff/depositphotos</span></em></p>
+<p><em></p>
+<p class="post-credits"><em><span>photo: patronestaff/depositphotos</span></em></p>

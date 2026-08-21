@@ -19,6 +19,7 @@ heroAlt: "Wagyu beef steak that was dry-aged"
 <p>During this time, the water in the meat evaporates. The beef loses up to 30% of its weight, and the flavors are stronger and more concentrated.</p>
 <p>At the same time, because it is exposed to air (and not vacuum-sealed), the microbes in the air also break down the meat. This gives it a unique taste.</p>
 <p>The combination of these phenomena is usually why aficionados and connoisseurs will vouch for dry-aged beef. You can watch this video about the difference between wet- and dry-aged meat.</p>
-<div class="video-embed"><iframe loading="lazy" src="https://www.youtube.com/embed/Pg-7ZRlW_uc?rel=0" width="900" height="506" frameborder="0" allowfullscreen="allowfullscreen"></iframe></div>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Pg-7ZRlW_uc" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <h2>Second Helpings</h2>
 <p>The meat we get in supermarkets is usually wet-aged. The beef that top restaurants serve is typically dry-aged. If you want to try dry-aged beef, the next time you pop into a butcher or a high-end restaurant, ask how their beef is aged. Or if you prefer, <a href="http://gizmodo.com/steaklocker-could-let-you-dry-age-delicious-beef-chunks-1591920463" target="_blank">explore doing your own dry-aged beef at home</a>!</p>
+<p class="post-credits"><em><span>photos: in order - <a href="http://depositphotos.com/portfolio-1354142.html" target="_blank">asimojet/depositphotos</a>; <a href="https://secure.istockphoto.com/portfolio/neiljlangan" target="_blank">neiljlangan/istockphoto</a></span></em></p>

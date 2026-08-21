@@ -18,5 +18,5 @@ heroAlt: "corkscrew with worm - examples"
 <p class="p1">1) Its sharp pointy end means that the force will be applied to a very small area; the resultant pressure (<a href="https://simple.wikipedia.org/wiki/Pressure" target="_blank">Pressure</a> = Force/Area, i.e. force per unit area) is high, making it easy for it to first penetrate the cork and then to twist deeper into the cork.</p>
 <p class="p1">2) Twisting the corkscrew means the worm will become embedded in the cork; there will be much greater friction when we subsequently attempt to pull the cork out.</p>
 <p class="p1">3) The curly-wurly shape results in more surface area in contact with the cork; this adds to the friction when we pull the corkscrew out, making it easier for the cork to be pulled out.</p>
-This is one instance where being called a worm is a compliment!
-<p class="post-credits"><em><span style="color: #999999;">photo: depositphotos/<a style="color: #999999;" href="http://depositphotos.com/portfolio-1083303.html">milosluz</a></span></em></p>
+<p>This is one instance where being called a worm is a compliment!</p>
+<p class="post-credits"><em><span>photo: depositphotos/<a href="http://depositphotos.com/portfolio-1083303.html">milosluz</a></span></em></p>

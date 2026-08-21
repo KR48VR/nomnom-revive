@@ -41,10 +41,9 @@ export function scoreEntry(terms, entry) {
   for (const term of terms) {
     const re = new RegExp(`\\b${escapeRe(term)}\\b`, 'i');
     if (tags.includes(term)) score += 4;
-    else if (tags.some((t) => re.test(t))) score += 2;
+    else if (tags.some((t) => t.includes(term))) score += 1;
     if (re.test(title)) score += 3;
     else if (re.test(subtitle)) score += 2;
-    if (!tags.includes(term) && tags.some((t) => t.includes(term) && !re.test(t))) score += 1;
   }
   return score;
 }

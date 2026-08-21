@@ -19,6 +19,6 @@ heroAlt: "Cute monster drinking soda "
 <p><img src="/images/wp/2015/07/soda-bottles-Depositphotos_9379122_original-1024x680.jpg" class="aligncenter wp-image-4795 size-large" alt="soda bottles - Closeup of several assorted flavors of soda pop. Orange, lemon lime, and strawberry soda bottles necks only over a white background." width="900" height="598" loading="lazy" decoding="async"><br>
 Our best bet may be glass bottles, which neither dissolve nor are permeable. But, of course, we don't see glass bottled soda as much anymore.</p>
 <h2>Second Helpings</h2>
-<p>Not all have it, but more and more brands of soda come with expiry dates. And now that you know why it matters, paying more attention to them guarantees you will always have fresh soda!<br>
-<p style="text-align: justify;"></p>
-<p class="post-credits"><em><span style="color: #999999;">photos: in order - <a style="color: #999999;" href="http://depositphotos.com/22554339/stock-illustration-animals-having-fun-no16.html" target="_blank">vook/depositphotos</a>; personal; depositphotos/<a style="color: #999999;" href="http://depositphotos.com/portfolio-1000128.html" target="_blank">scanrail</a>; <a class="blue-link" style="color: #999999;" href="http://depositphotos.com/portfolio-1006214.html">scukrov</a></span></em></p>
+<p>Not all have it, but more and more brands of soda come with expiry dates. And now that you know why it matters, paying more attention to them guarantees you will always have fresh soda!</p>
+<p style="text-align: justify;">
+<p class="post-credits"><em><span>photos: in order - <a href="http://depositphotos.com/22554339/stock-illustration-animals-having-fun-no16.html" target="_blank">vook/depositphotos</a>; personal; depositphotos/<a href="http://depositphotos.com/portfolio-1000128.html" target="_blank">scanrail</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1006214.html">scukrov</a></span></em></p>

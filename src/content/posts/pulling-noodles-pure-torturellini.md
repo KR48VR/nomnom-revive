@@ -6,12 +6,12 @@ tags: ["chef tomm","chemical bonds","cross-links","dough","ductile","elastic","f
 categories: ["Brain Food"]
 excerpt: "Hooke’s Law. Proteins. Chemical Bonds. And how to pull noodles like a master chef."
 source: "WordPress import (2012-2023 era)"
-tryThis: "Are there other videos about noodles that I should know about? Tell me in the comments below!"
+tryThis: "Are there other videos about noodles that I should know about? Tell me in the comments below!\n\n<em>"
 originalLink: "https://www.nomnomenon.com/pulling-noodles-pure-torturellini/"
 heroImage: null
 heroAlt: ""
 ---
-<div class="video-embed"><iframe loading="eager" fetchpriority="high" src="//www.youtube.com/embed/XRH56FNrgoU" width="1120" height="630" frameborder="0" allowfullscreen="allowfullscreen"></iframe></div>
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/XRH56FNrgoU" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <p>Making delicious noodles by hand is a fine art. It is also about fine science: <a title="Proteins. Chemical Bonds. Hooke's Law. And Why Hand Pulled Noodles Taste Better." href="/pulling-fast-one-on-mee-noodles/" target="_blank">it is about proteins, chemical bonds called cross-links, and Hooke's Law</a>. These all come together to make springy, elastic and fresh-tasting noodles.</p>
 <p>Even top chefs who are learning it for the first time may struggle, as you can see from the Gordon Ramsay video above.</p>
 <p>You can see how others do it:</p>

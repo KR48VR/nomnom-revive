@@ -30,6 +30,8 @@ Second Helpings
 
 Sound works for owls in another way. They can swoop on their prey and catch them by complete surprise because their flight is so silent. Just watch this video that uses ultra-sensititve microphones to track, trace and visualize the sound waves (i.e. the decibel wave forms) created by different birds as they fly.
 
+photos: in order - pixabay/Comfreak; pixabay/terii2000; pixabay/WikiImages
+
 ---
 
 # The art of plating: a point-by-point color guide.
@@ -47,17 +49,20 @@ One very useful idea is that of contrasting colors. Look at the photo above. See
 This idea is based on the theory behind the color wheel. It is...
 
 "... informed by the law of contrast as articulated in the writings of M.-E. Chevreul. A noted 19th-century color theorist, Chevreul observed that just as dark and light oppositions enhance each other, any color is likewise heightened when placed beside its “complement” - located on the opposite side of the color wheel [see above]." (Source: Art Institute of Chicago)
-
 .
 
 Contrasting colors is beautifully demonstrated by Georges Seurat's famous work A Sunday on La Grande Jatte (see first image). Taking inspiration from Chevreul, Georges Seurat co-invented (with Paul Signac) the technique of Pointillism, where...
 
 "... the painting is created using countless tiny dots of pure colour, placed in close proximity to each other. When viewed at a distance, the human eye is meant to fuse the individual dots together into areas of solid colour." (Source: National Gallery)
 .
+
 The effect is that
+
 "When the complements red and green are put side by side, for instance, the red will seem redder and the green, greener... Juxtaposing related shades of a color on a canvas (yellows and greens for example) will create a more vivid and luminous effect than if the colors had been blended on the palette." (Source: Art Institute of Chicago)
 .
+
 We have seen this before during art lessons in school. The different colors of paint simply looked more vibrant on their own and in contrast to each other, than when they were mixed.
+
 A Sunday on La Grade Jatte "immediately changed the course of vanguard painting, initiating a new direction that was baptized 'Neoimpressionism'". 
 
 In the same way, for food plating, we can cleverly use distinct and contrasting colors as found in the color wheel to immediately change the perception of our food and drinks. Just take a look at the montage of photos below!
@@ -65,6 +70,8 @@ In the same way, for food plating, we can cleverly use distinct and contrasting 
 Second Helpings
 
 You can learn more about Georges Seurat, La Grande Jatte, and pointillism in this short video below. And the amazing Artsy -- who have a wonderful mission make all the world’s art accessible to anyone -- have put together a fantastic page on Georges Seurat, where you can find his bio, more than 15 works, exclusive articles, up-to-date exhibition listings, and even related artists and categories, allowing you to discover art beyond Seurat (wait no more!).
+
+photos: in order - Wikimedia Commons; depositphotos/CandyBoxImages; Albachiaraa; Wikimedia Commons; depositphotos/photomaru; (clockwise from top left) Kesu01; bogdanwankowicz; ivanmateev; nito103; szefei
 
 ---
 
@@ -89,8 +96,9 @@ He took the mass production technologies of the Industrial Revolution, and creat
 In his book The Potter's Hand, AN Wilson describes the immense cultural impact as follows:
 
 "... within a decade of his production of creamware, there was hardware a respectable household... which did not eat its dinner off well-glazed, delicate plates..."
-
 Since then, the unassuming plate has come a long way. And as it did, it changed our dining culture from the Industrial Revolution through to the beautiful food plating of today. It has arguably made the dining experience more and more civilized and enjoyable.
+
+photos: in order - depositphotos/imagesetc; zhukovsky; istockphoto/duncan1890; depositphotos/cynoclub; lenyvavsha
 
 ---
 
@@ -113,7 +121,6 @@ Ketchup is the perfect example. 17th century Western traders and innovators may 
 According to Stanford professor of linguistics and computer science, Dan Jurafsky, this fish sauce was (see map below)...
 
 "... carried by Chinese sea traders from Vietnam or Cambodia up the southeastern coast of China, into Canton and Fujian provinces and the cities of Guanggong (Canton) [also known as Guangzhou], Chaozhou (Teochew), Xiamen (Amoy) and Fuzhou." (Source: Professor Jurafsky's blog)
-
 .
 
 ... to There... (Wider in Geography)
@@ -153,17 +160,20 @@ As a result, Stanford professor of linguistics and computer science, Dan Jurafsk
 These include sauces, salsa, salami, and sausages. For example
 
 "The word sauce in French and salsa in Spanish, Provencal, and Italian... come from popular Latin salsus/salsa, referring to the salty seasonings that made food delicious...
-
 .
 
 ... [and] it's there in the Italian salami and salumi, both formed from the root sal (salt).. And it's there in the word sausage, which we got from French, from late Latinsalsīcia, originally from the phrases salsa isicia... [which was a] dried salted preserved version of this sausage" (Source: The Language of Food)
 .
+
 These words and foods (and the salt in them) continue to be very much a part of our cuisines today (and many of our taste buds are pleased about that!).
+
 Moreover, while we no longer use salt as pervasively to preserve foods, salt plays other equally important roles in modern food and cooking. With salt, we can season our dishes, make roast chicken crispier, make vegetables look greener , and even make fruits taste sweeter (read all about these in these 1-Minute NomNoms!)!
 
 Second Helpings
 
 The Latin word for salt, sal, also gave birth to the word "salary", demonstrating further how pervasive salt was in language, but also how pervasive it was in the daily life in history. Find out more in the 1-Minute NomNom "Worth our weight in salt"!
+
+photos: in order - depositphotos/gbh007; frankix; timolina; Kesu01; belchonock
 
 ---
 
@@ -186,7 +196,6 @@ The pressurized CO2 occupies less volume than what would occupy at normal atmosp
 The secret then to fresh tasting beer is to have more bubbles that can form the thick and creamy head. We can create more bubbles by providing more nucleation sites. Nucleation is the
 
 "...process in which a change of state ... occurs in a substance around certain focal points... [such as] the appearance of gas bubbles in a liquid." (Source: Wisegeek)
-
 .
 
 These focal points are known as nucleation sites.
@@ -196,7 +205,6 @@ This is where the beer can widget comes in. The widget is filled with compressed
 When the can is popped open and the pressure drops, the
 
 "... compressed gas inside... quickly forces the beer out through the tiny hole into the can. As the beer rushes through the tiny hole, [it provides more nucleation sites and] this agitation causes the CO2 that is dissolved in the beer to form tiny bubbles [see video above]..." (Source: How Stuff Works and Guinness Youtube)
-
 .
 
 The sharper ones amongst you might in turn ask "how did the nitrogen and beer get into the widget in the first place?". Watch the start of the above video again: the widget is filled with nitrogen to begin with and dropped into the can. In addition, nitrogen is also introduced into the beer as "a small shot of liquid nitrogen [which] evaporates during the rest of the canning process".
@@ -232,7 +240,6 @@ Ca10(PO4)6(OH)2 + 2F− → Ca10(PO4)6F2 + 2OH−
 [calcium apatite + fluoride → calcium fluorophosphate (fluorapatite) + OH ions]
 
 .
-
 which is readily "incorporated into the dental enamel".
 
 Tooth decay occurs when the bacteria, bits of food, sugar and saliva in our mouths combine to form plaque. Plaque is a sticky acidic film that can dissolve the hard outer coating of enamel on our tooth, eventually causing cavities that damage the tooth. Fluorapatite is not dissolved by these acids, and thus forms a coating that protects the enamel and tooth from further damage.
@@ -252,6 +259,10 @@ Why do the elements do this? They do this to achieve a stable electronic configu
 The fluoridation of water is considered by the United States Centres for Disease Control and Prevention as one of the "Ten Great Public Health Achievements in the 20th Century". All it took was the simple fluorine ion, ionic bonding, and stable electronic configurations.
 
 And that is the whole tooth.
+
+ 
+
+photos: in order - depositphotos/lunamarina; dteurope; kninwong; By Wdcf (Own work) [CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0) or GFDL (http://www.gnu.org/copyleft/fdl.html)], via Wikimedia Commons; conceptw; dedukh
 
 ---
 
@@ -279,6 +290,8 @@ The effect of light scattering and color is even more pronounced when the amount
 
 So now fortified with the knowledge of light effects, you can get moo-ving to choose your next milk!
 
+photos: in order - depositphotos/Sveta615; edesignua; emprise; Pixelchaos; kung_mangkorn
+
 ---
 
 # Take my breath away.
@@ -290,6 +303,22 @@ So now fortified with the knowledge of light effects, you can get moo-ving to ch
 Alcohol has been featured several times on this site. While we don’t expect many of you to get drunk on these, the design of breathalyzers is an excellent example of how the same science can be applied from food and cooking into other fields.
 
 From chemistry and biology…
+
+Alcohol, chemically known as ethanol, is easily absorbed by the bloodstream and membranes because it is fat and water soluble (which is also why cooking with alcohol tastes so good - read all about it in the 1-Minute NomNom "Water you mean I’m fat too?"). 
+
+The alcohol then makes its way to our lungs and because it is volatile (which is also why cooking with alcohol smells so good - read all about it in the 1-Minute NomNom "Water you mean I smell?"), it is expelled when we breathe. 
+
+… to chemistry and physics!
+
+The amount of ethanol expelled is proportional to how much alcohol we have consumed and is now in body. When we breathe into the breathalyzers, the ethanol reacts with the platinum inside to produce acetic acid (also commonly known as vinegar), two free electrons and two free protons. 
+
+The more ethanol in your breath, the more free electrons. And since "an electric current is a flow of electric charge... often carried by moving electrons", the more free electrons, the higher the current. When this current is measured, it is an estimate of the alcohol level we have consumed and is now in our bodies.
+
+Breathalyzers demonstrate how what we learn in one field can be applied to understand something. It also demonstrates how design often connects different disciplines, in this case biology, chemistry and physics. Once we understand the fundamental principles, we can do wonders that take people's breath away!
+
+.
+
+photos: in order - depositphotos/aijohn784; Kasza; Greatstock; zstockphotos
 
 ---
 
@@ -310,11 +339,9 @@ This fermented fish sauce was called 鲑汁. Today it is pronounced as gui zhi i
 Subsequently, the word "ketchup" mades its way to the West when ...
 
 "In the 17th century, English and Dutch sailors and traders traveled to Asia... and they brought home barrels of this Chinese fish sauce... The sailors, probably hoping to perk up their hardtack, quickly adopted the fishy ketchup, and merchants saw the opportunity to sell an expensive and exotic sauce from Asia to Europeans...By the 19th century, the British were making their own ketchup, adding tomatoes but still relying on anchovies for flavor... Eventually, tastes changed and the anchovies were out... And so in England, ketchup lost the fish and acquired tomatoes, and much later on, the Americans added sugar..." (Source: NPR)
-
 .
 
 ... giving us the tomato ketchup that we are all familiar with today.
-
 Second Helpings
 
 In that respect, (tomato) ketchup and the Portuguese egg tart share something in common. They are both examples of how food and language spread from one part of the world to the rest of the world through global trade.
@@ -366,7 +393,6 @@ Professor Jurafsky asserts that this "greater differentiation of negative smells
 Why do we have this "negativity bias"? According to Psychology Today:
 
 "Our capacity to weigh negative input so heavily most likely evolved for a good reason—to keep us out of harm's way. From the dawn of human history, our very survival depended on our skill at dodging danger. The brain developed systems that would make it unavoidable for us not to notice danger and thus, hopefully, respond to it."
-
 .
 
 Negativity bias thus keeps us safe. And having more negative bad smell words keeps us safe. Just like how our keen sense of smell has evolved to keep us safe.
@@ -412,12 +438,13 @@ This high sugar concentration is also the sweet secret to why sweetened condense
 With so much sugar and water bonded to each other, the water
 
 "... in unavailable to the micro-organisms [that might spoil the milk]. Just as sailors at sea cannot quench their thirst with seawater, micro-organisms cannot easily quench their thirst with sugar syrup. Their cells shrivel and they cannot function." (Source: How Baking Works)
-
 .
 
 With the loss of function, the micro-organisms cannot survive and die, effectively killed by the high sugar concentration in sweetened condensed milk!Why do the cells shrivel? Without water, the "water activity is lowered". At the same time, water cannot flow into the cells via osmosis because the milk is so concentrated; in fact, water might flow out which is what causes the cells to shrivel.
 
 With water activity lowered, and the osmotic pressure at such a disadvantage to the micro-organisms' cells, it is no wonder the micro-organisms can no longer function. It is also no wonder then that we can keep cans of sweetened condensed milk at room temperature for months, even up to a year, and when we do use it, it's still "fresh"!
+
+photos: in order - depositphotos/tempakul; tempakul; belchonock; akulamatiau; edesignua; kung_mangkorn
 
 ---
 
@@ -438,7 +465,6 @@ Of course if we had liquid nitrogen, the crystals would be the smallest (read wh
 Fortunately, ice cream recipes call for the use of sugar, which can contribute to a scientific phenomenon known as freezing point depression. Freezing point depression lowers the freezing point to below 0°C/32°F. This happens when we dissolve a solute in a solvent because...
 
 "As soon as you add a substance (or solute) that dissolves in the liquid portion (or solvent) of the food, the solute physically interrupts the structure and changes the freezing point." (Source: Exploratorium)
-
 .
 
 In the case of ice cream, the solute is the sugar that dissolves in the water (i.e. solvent) in the ice cream mix. Different concentrations of sugar will depress the freezing points to different degrees (pun intended).
@@ -452,6 +478,10 @@ Why not use the same scientific phenomenon again?
 We can mix salt with water, freeze them, and use that to freeze our ice cream. Freezing point depression is even more pronounced with salt as the solute. At just 9 grams of salt in 100 ml of water, the freezing point is lowered to -5°C/23°F.
 
 Perfect for making yummy ice cream.
+
+ 
+
+photos: in order - depositphotos/pitrs10; By Cawang (Own work) [CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0)], via Wikimedia Commons; depositphotos/aluha123; BarbaraNeveu; h/t Ice Cream Nation; depositphotos/smuayc
 
 ---
 
@@ -476,7 +506,6 @@ Molecular structure...
 The distance between water molecules is about 0.30 nanometer. It might seem they are so close to each other but yet they are fairly far apart. When we look at its molecular structure...
 
 "... at the submicroscipic level, water isn't a densely packed pile of molecules. It's a somewhat open latticework, with the molecules connected to one another in tangled strings. The holes in this latticework can accommodate a surprising number of dissolved particles." (Source: What Einstein Told His Cook)
-
 .
 
 ... and Hydrogen Bonding, Polar Molecules and Mutual AttractionAt the same time, in a water molecule (see above), hydrogen atoms are partially positively charged (∂+) while the oxygen atoms are partially negatively charged (∂-).
@@ -484,6 +513,8 @@ The distance between water molecules is about 0.30 nanometer. It might seem they
 Coincidentally, the sucrose molecules also have O-H bonds, where there is a partially positive charged hydrogen atom and a partially negatively charged oxygen atom (see above).This means both water and sucrose are polar molecules, where different ends of the molecules have different charges. As a result, the positively and negatively charged areas on sucrose will attract the negatively and positively charged areas on water respectively, and vice-versa (see the black dots/lines above). These are strong enough to pull sucrose molecules away from the attraction they have for each other.
 
 It is thus this mutual attraction, also known as hydrogen bonding between the polar sucrose molecules and polar water molecules, and the "holes" in water's structure that makes it possible for so much sugar to dissolve in water.
+
+photos: in order - depositphotos/Yotka; coprid; sciencepics; logos2012; bernjuer; logos2012; stock@photographyfirm.co.uk
 
 ---
 
@@ -506,7 +537,6 @@ Principle #2: Serving People's Needs
 To turn his idea into reality, Mr Ando knew that it had to serve the working class which was suffering from poor nutrition after the war. That meant the noodles had to be "cheap [and] decent". He was guided by his philosophy of life:
 
 Peace will come when people have food.
-
 Eating wisely will enhance beauty and health.
 
 The creation of food will serve society.
@@ -514,7 +544,6 @@ The creation of food will serve society.
 Mr Ando also considered other cultures. He chose to use chicken soup, instead of soup or stock from other types of meat because
 
 "By using chicken soup, instant ramen managed to circumvent religious taboos when it was introduced in different countries.. Hindus may not eat beef and Muslims may not eat pork, but there is not a single culture, religion or country that forbids the eating of chicken." (Source: New York Times)
-
 .
 
 Principle #3: Prototyping and Adapting 
@@ -528,7 +557,6 @@ Principle #4: Repeating
 Despite the phenomenal sales, Mr Ando did not stop there. Once again using his powers of observation, he noticed the Americans "breaking [the noodles] in half, placing them in a cup and dousing them in hot water". He thus...
 
 "...realised that a Styrofoam pot that narrowed at the bottom was the best vessel for holding the noodles and keeping them warm. Consuming them was as easy as opening the lid, adding water and waiting a bit. The simplicity, efficiency and low price of Cup Noodles transformed Nissin's [Ando's company] fortunes... [and] helped spark the popularity of instant noodles overseas." (Source: Financial Times)
-
 .
 
 Principle #5: Making an Impact 
@@ -536,12 +564,15 @@ Principle #5: Making an Impact
 Today, instant noodles can be found in every corner of the world and
 
 "Over the past half-century, it has fed everyone from starving students to hikers, cops, firefighters, soccer moms and office workers too busy for anything except a quick bite at their desks. Homeless people camping out on heater grates eat the stuff, while the privileged can find it offered as a snack in first class on jets crossing the Pacific." (Source: Paul Saffo)
-
 .
 
 No wonder then that instant noodles have been voted by the Japanese as the top invention of the 20th century!
 
 .
+
+ 
+
+photos: in order - depositphotos/seagamess; vannphotography;szefei; monkeybusiness; fotofermer; jirkaejc
 
 ---
 
@@ -564,12 +595,15 @@ The lecithin molecule in the egg yolk has one end likes water and another end th
 Egg yolks are just one type of emulsifiers. Others could include...
 
 "... some diary products, seaweed extracts (such as carrageenan), lecithin, xanthan gum, cellulose gum, and various types of glycerides." (Source: Lucky Peach)
-
 .
 
 The use of emulsifiers to create an emulsion is fairly common in food and science in general. For example, mayonnaise and Hollandaise sauces are both emulsions, formed - again - by egg yolks as emulsifiers.
 
 And soap is an emulsifier that creates an emulsion of water and grease to that makes it possible to clean dishes, clothes and our bodies! You can read all about them in the 1-Minute NomNoms "Feeling negative?  Mayo control your emulsions", "Cooking gold", and "Soap opera".
+
+ 
+
+photos: in order - depositphotos/elenathewise; nupix;fullempty; magone; magone; yelenayemchuk; ivonnewierink
 
 ---
 
@@ -588,7 +622,6 @@ He reached this conclusion after conducting several experiments. One such experi
 Take a guess... (drum roll....)... Turns out:
 
 "People using normal soup bowls ate about nine ounces [~250 ml]. The typical bottomless soup bowl diner ate 15 ounces [~440 ml]. Some of those ate more than a quart [~960 mil], and didn’t stop until the 20-minute experiment was over. When asked to estimate how many calories they had consumed, both groups thought they had eaten about the same amount, and 113 fewer calories on average than they actually had." (Source: New York Times)
-
 .
 
 In another experiment reported in his book Mindless Eating, he checked if people ate more buffalo/chicken wings if the bones of the wings were cleared. The waitresses at a sports bar were instructed to serve an endless supply of these wings, but to only clear the bones at half the tables.
@@ -596,10 +629,13 @@ In another experiment reported in his book Mindless Eating, he checked if people
 Take a guess who ate more... (drum roll...)... Turns out that if people had their tables continuously cleared...
 
 "...they continually ate. Clean plate, clean table, eat more... They ate an average of seven chicken wings apiece.. The people at the bone-piles tables [on the other hand]... had eaten an average of two fewer chicken wings per person - 28 percent less than those whose tables were [cleared of bones]." (Source: Mindless Eating)
-
 .
 
 Professor Wansink concludes that visual cues - how much soup looks to be left, clean plates, piles of bones etc - influence how much we eat more so than how full our stomachs feel. As a result, we often overeat. This is bad news for those on a diet, but perhaps good news for those running an eatery. For the latter, the more readily you clear the customers' tables, the more likely they might be to order more!
+
+ 
+
+photos: in order - depositphotos/LisaA85; jirkaejc; digifun; antpkr; monkeybusiness
 
 ---
 
@@ -626,6 +662,10 @@ Moreover, using plastic materials also meant we could play with colors. The subs
 For all these reasons, it is no wonder then that in the book Deconstructing Product Design by William Lidwell and Gerry Manacsa, the scissors scored full marks on aesthetics, function, usability, sustainability and commercial success. It also earned a spot in the permanent collection at the Museum of Modern Art in New York. In kitchen tools design, the scissors are a cut above the rest.
 
 .
+
+ 
+
+photos: in order - depositphotos/belchonock; keerati; thepoo; lisovskaya; coprid; hskoken
 
 ---
 
@@ -656,10 +696,13 @@ Second Helpings
 Understanding the phenomena gives us an idea why we should add ice cream to soda and not the other way around:
 
 "If you add soda to your ice cream, you will get a much grander eruption than if you add ice cream to your soda. This is because if you pour the soda into the glass first, a lot of the carbon dioxide will have formed bubbles and popped by the time you add the ice cream. If you add the ice cream to the glass first, there will actually be more bubbles when you add the soda." (Source: Lucky Peach)
-
 .
 
 Try it the next time you make an ice cream float!
+
+ 
+
+photos: in order - depositphotos/kung_mangkorn; norgallery; bhofack2
 
 ---
 
@@ -676,6 +719,8 @@ Water (H2O) has the characteristics of a polar or ionic compound with positive a
 Covalent compounds mix with each other because the atoms slip in between each other and form covalent bonds. Conversely, polar compounds mix with each other because opposite charges on different ends of the atoms attract each other, forming ionic bonds. Because of these two different ways of bonding, oil and water do not mix.
 
 Soap interestingly has both a polar and a nonpolar end (because of something called sodium stearate). When we use soap with water on an oily plate, the polar end is attracted to the water while the nonpolar end slips into the oil. When we rinse off, the water that runs off pulls the soap molecules along which pull the oil along, giving us a clean plate.
+
+photos: in order - depositphotos/volgariver; iqoncept; yekophotostudio; zaschnaus
 
 ---
 
@@ -696,12 +741,13 @@ These triglycerides of stearic acid are then reacted with the alkali, sodium hyd
 (C18H35O2)3C3H5 + 3NaOH → C3H5(OH)3 + 3C18H35NaO2 
 
 in words:
-
 triglyceride of stearic acid + sodium hydroxide → glycerol/gylcerin + sodium stearate
 
 From the reaction, we can see that the stearic acid triglyceride we start with is important. While both animal fats and vegetable oils can be the source of such triglycerides, it has been found that the fats from cows are ideal because it contains one of the highest stearic acid content.
 
 To get the triglycerides for the reaction, the fat from the cows (or any animal for that matter) is boiled and strained to form a hard fatty substance called tallow. The sodium stearate that results from the reaction is white, which explains why so many of the soaps you see are white.
+
+photos: in order - istockphoto/LuckyNastia; depositphotos/electropower; Utiwamoj; SailanaLNT
 
 ---
 
@@ -728,7 +774,6 @@ The result is a very smooth ice cream that is also fluffily yummy (see the video
 Moreover, as the video shows clearly, liquid nitrogen has the following additional advantages...
 
 "...it is relatively easy to store as a liquid and pour over food or into a bowl. Because its viscosity is about one-fifth that of water and it has relatively low surface tension, liquid nitrogen flows rapidly into nooks and crannies..." (Source: Scientific American)
-
 .
 
 It is not just ice cream that takes advantage of this flash freezing advantages of liquid nitrogen. Fast freezing also prevents damage to the cellular structure of the foods being frozen, and hence is used on delicate foods like foie gras.
@@ -736,6 +781,10 @@ It is not just ice cream that takes advantage of this flash freezing advantages 
 Freezing foie gras and other delicate foods instantly prevents further enzyme action on the food. Equally importantly, just like ice cream, if freezing is not done fast enough, the size of the crystals will grow. At some point, these crystals will pierce holes in the foie gras and break the cells. When it is defrosted and cooked, juices flow out and are lost (read all about it in the 1-Minute NomNom "You crack meat up").
 
 The use of liquid nitrogen is considered fairly new in the culinary world, and it is predicted that many new applications will be discovered. In the meantime, maybe we can just use liquid nitrogen to do some very fun things (see video above)!
+
+ 
+
+photos: in order - depositphotos/Kesu01; TeriVirbickis; Serreitor; Valentyn_Volkov
 
 ---
 
@@ -750,16 +799,18 @@ How do you like your potato chips? Crunchy and crispy, if you are like me! To ke
 Oxidation happens because fats and oils have very reactive atoms or groups of atoms with lone electrons called free radicals that react with oxygen. But where do these free radicals come from in the first place? They are...
 
 "...initially formed by the loss of a hydrogen atom from a... fatty acid*... induced by ultraviolet light and heat." (Source: Handbook of Food Science, Technology, and Engineering, Vol 2) *fatty acids are "building blocks of fats"
-
 .
 
-Once released, these reactive free radicals will set off a chain reaction, generating more free radicals and reacting with oxygen (if present).This is where the potato chips packaging comes in. They are opaque and blown up with nitrogen to reduce exposure to oxygen, and to block out ultraviolet light. The nitrogen also acts as an insulator against temperature changes that might induce free radical formation (read the details in the 1-Minute NomNom "Blowing up the bags of potato chips was no oxidant"). 
-
+Once released, these reactive free radicals will set off a chain reaction, generating more free radicals and reacting with oxygen (if present).This is where the potato chips packaging comes in. They are opaque and blown up with nitrogen to reduce exposure to oxygen, and to block out ultraviolet light. The nitrogen also acts as an insulator against temperature changes that might induce free radical formation (read the details in the 1-Minute NomNom "Blowing up the bags of potato chips was no oxidant").
 The only way to stop the free radical reaction is to use antioxidants which work "sacrificially by donating a hydrogen atom to the reactive free radical and regenerating the original molecule", thus terminating the chain reaction. Otherwise the chain reaction will be endless, and that is bad news for the storing of our food. 
 
 Understanding the science behind potato chips packaging design offers tips on we can prevent our foods with oils and fats such as peanut butter from going bad.
 
 Firstly, we can "flush the headspace on peanut butter jars" with nitrogen gas. Secondly, we can keep them airtight to minimize exposure to oxygen. Thirdly, store them in dark containers and away from light. Lastly, do not wait too long to consume them; they are so yummi-licious anyway, what are you waiting for?
+
+photos: in order - depositphotos/belchonock; rozelt; urbanbuzz; belchonock
+
+ORIGINAL ====
 
 How do you like your potato chips? Crunchy and crispy, if you are like me! To keep them that way, the puffy bags they are in have been designed to prevent the chips from becoming rancid from oxidation.
 
@@ -772,7 +823,6 @@ To understand the science behind why the design works, we start with an easy way
 Fats and oils have very reactive atoms or groups of atoms with lone electrons called free radicals. When exposed to oxygen, their...
 
 "... unsaturated components are converted into hydroperoxides, which break down into volatile aldehydes, esters, alcohols, ketones, and hydrocarbons, some of which have disagreeable odours." (Source: Encycolopaedia Britannica) 
-
 .
 
 This is where filling the bags of potato chips with nitrogen is useful. There is not only no exposure to oxygen, nitrogen is also an inert gas (i.e. chemically inactive) that does not react with the free radicals.
@@ -780,11 +830,9 @@ This is where filling the bags of potato chips with nitrogen is useful. There is
 .
 
 Reducing Oxygen Exposure
-
 But where do these free radicals come from in the first place? They are...
 
 "...initially formed by the loss of a hydrogen atom from a... fatty acid*... induced by ultraviolet light and heat." (Source: Handbook of Food Science, Technology, and Engineering, Vol 2) *fatty acids are "building blocks of fats"
-
 Once released, these reactive free radicals will set off a chain reaction, generating more free radicals and reacting with oxygen (if present). This is where the opaque packaging helps to block out ultraviolet light. The nitrogen in the bags also acts as an insulator against temperature changes that might induce free radical formation.
 
 Antioxidants
@@ -792,6 +840,8 @@ Antioxidants
 The only way to stop the free radical reaction is to use antioxidants which work "sacrificially by donating a hydrogen atom to the reactive free radical and regenerating the original molecule", thus terminating the chain reaction. Otherwise the chain reaction will be endless, and that is bad news for the storing of our food. 
 
 Understanding the science behind potato chips packaging design offers tips on we can prevent our foods with oils and fats such as peanut butter and other types of crisps from going bad. Firstly, we can "flush the headspace on peanut butter jars" with nitrogen gas. Secondly, we can keep them airtight to minimize exposure to oxygen. Thirdly, store them in dark containers and away from light. Lastly, do not wait too long to consume them; they are so yummi-licious anyway, what are you waiting for?
+
+photos: in order - depositphotos/belchonock;winterling ;rozelt/urbanbuzz; belchonock
 
 ---
 
@@ -845,6 +895,8 @@ That is not all. When the weather turns hot, they reverse the process: the ice i
 
 As a result, the system is both energy efficient system and renewable as it is just really repeating the cycles of freezing and melting over the four seasons. And it's all thanks to latent heat.
 
+photos: in order - depositphotos/Valentyn_Volkov; doomu; jag_cz; By Community College Consortium for Bioscience Credentials (Own work) [CC BY 3.0 (http://creativecommons.org/licenses/by/3.0)], via Wikimedia Commons; alexraths; Huf Haus; depositphotos/sborisov
+
 ---
 
 # Single but unavailable.
@@ -864,6 +916,15 @@ Why is PTFE such a great material for non-stick pans? It has to do with single b
 Look at the chemical diagram above again and you can see PTFE has only carbon-carbon single bonds, and carbon-fluorine single bonds. These single bonds are very strong and must first be broken before they become available for food to form new and sticky chemical bonds (such as covalent bonds) with the pan.
 
 In fact, the carbon-carbon bond is known to be an unusually strong bond. And the bonds that fluorine form are known to be very stable. This is because fluorine is one of the most reactive elements - it "reacts with almost anything instantly" - and when it bonds with other elements,
+
+"... a large amount of energy is released... The resulting compounds are very stable because the same large quantity of energy must be put back in if you want to tear them apart. This energy must be supplied by some yet-more-reactive substance, of which... there are precious few." (Source: The Elements)
+
+.
+Most cooking conditions also do not have enough energy to do that. However cooking at at very high temperatures does. This is usually beyond 260°C/500°F. The polymer begins to break down into toxic fumes. If you do need to cook safely at those temperatures, why not use a wok (see the 1-Minute NomNom "Hei, wok’s up?") and enjoy some wok hei while at it!
+
+.
+
+photos: in order - depositphotos/eelnosiva;weyo; logos2012; blueringmedia; boule1301
 
 ---
 
@@ -894,10 +955,10 @@ How did the soy sauce bottle come to have such qualities? The bottle's designer,
 He summed up his design:
 
 "Design to me has always meant making people happy. Happy in the sense of creating items that provide comfort, convenience, function, aesthetics and ethics. I used to do a lot of research, fieldwork, wanting to understand the psychology of human needs and response.”
-
 .
-
 With design sensibilities like these, it is no coincidence that the soy sauce bottle became what it is: a thoughtful blending of shapes, angles, materials, colors, function, human psychology and beauty.
+
+photos: in order - depositphotos/sushi GekaSkr;baibaz; personal; depositphotos/kung_mangkorn; jukai5; ra2studio
 
 ---
 
@@ -924,6 +985,8 @@ Unstuck!
 
 .
 
+photos: in order- depositphotos/belchonock; missisya; Chinese_elements
+
 ---
 
 # "He's hot and sweet, but a little dense."
@@ -947,7 +1010,6 @@ Turning up the temperature on water molecules increases their thermal energy and
 At the same time, turning up the heat on sucrose molecules makes them vibrate more vigorously. Together with the higher thermal energy of the water molecules, this increases the mutual attraction between the sucrose and water molecules because...
 
 "... [w]hen faster-moving water molecules attach to sucrose molecules, a higher proportion of these sucrose-water interactions have enough energy to pull sucrose molecules away from other sucrose molecules, so the rate of dissolving increases." (Source: American Chemical Society)
-
 .
 
 To give a sense of how big a difference it can be, at 0°C, about 180 grams of sucrose can dissolve in 100 ml of water. At 20°C, it is close to 200 grams. At 100°C, it more than doubles to 490 grams.
@@ -955,6 +1017,8 @@ To give a sense of how big a difference it can be, at 0°C, about 180 grams of s
 The more sugar that is dissolved in the water, the denser the sugar solution will be. Density is simply mass divided by volume. When we add more sucrose, we are adding more mass. But the volume does not change by the same amount because the sucrose molecules "fill in" the spaces between the water molecules.
 
 When we are drinking our tea or coffee (or making sugar syrup), and we are adding more and more sugar, we may not see and feel it (other than the sweeter taste), but there is definitely an increase in mass and density!
+
+photo: depositphotos/sommaill;sciencepics; logos2012; bernjuer; antos777; vvoennyy; klenova
 
 ---
 
@@ -973,7 +1037,6 @@ This sensation is trigged by the combination of foods rich in glutamates and nuc
 According to Cook's Illustrated, Life Hacker and Wikihow, foods rich in glutamates and nucleotides include ...
 
 "... [glutamates] parmesan and cheddar cheese, fish sauce, soy sauce, tomato paste, cured ham, bacon, anchovies, beef, green peas and Worscestershire sauce...
-
 .
 
 [nucleotides] anchovies, dried shiitake mushrooms, pork, beef, dried porcini mushrooms."
@@ -985,6 +1048,8 @@ No wonder then our bacon cheeseburgers are so umami! It has beef which is rich i
 In fact, anchovies are used in many parts of the world to give the umami boost. In parts of Southeast Asia for example, they are called ikan bilis (Malay for "fish small"). They are used as flavorful toppings (see photo above of Malay nasi lemak), put into soups, and even fried with other foods into snacks.
 
 So you see, it isn't Dad but umami who can make our food super yummy. And different cultures and cuisines around the world have all found their own ways of doing so, from soy sauce to bacon to anchovies!
+
+photos: in order - depositphotos/bhofack2; lunamarina; designer491; kubais; AntonioGravante; akulamatiau
 
 ---
 
@@ -1001,12 +1066,13 @@ Citric acid has the formula C6H8O7. More importantly it contains O-H bonds. O-H 
 Water is also a polar molecule, where the hydrogen atoms are partially positively charged (∂+) while the oxygen atoms are partially negatively charged (∂-). As a result ...
 
 "... the positive ends of water molecules are attracted to the negative areas of the citric acid molecules. The negative ends of water molecules are attracted to the positive areas of the citric acid molecules. These mutual attractions will overcome the attractions citric acid molecules have for other citric acid molecules, causing them to mix thoroughly in the water and dissolve." (Source: American Chemical Society)
-
 .
 
 With such thorough mixing and dissolving, the citric acid gives our water a zing and makes for a great refreshing drink. And if we not only want a refreshing drink, but a sweet one as well, we can add sugar. Sugar and water also mix very well (partly because of O-H bonds too - read all about the science in the 1-Minute NomNom "Sucrose yet so far").
 
 Citric acid, water and sugar. If you have not already noticed (did you see what we did there?), that is simply the recipe for delicious homemade lemonade and limeade!
+
+photo: depositphotos/utima; radub85; logos2012; yellow2j; resnick_joshua1
 
 ---
 
@@ -1027,14 +1093,14 @@ But the real kick comes from soy sauce's umami flavors. Umami is the fifth prima
 This sensation is trigged by umami taste receptors on our tongue when they detect the glutamates found in soy sauce. Glutamates are amino acids, and on their own, they have...
 
 "a relatively weak umami taste. But when tasted in combination with... nucleotides... the sensation of umami is greatly magnified... When glutamates and nucleotides are present at equal levels in food the strength of umami taste is as much as 20 to 30 times greater than glutamates alone." (Source: Cook's Illustrated - The Science of Good Cooking)
-
 .
 
 Where do these amazing nucleotides come from? Nucleotides are "chemical compounds, [and] the building blocks of the nucleic acids RNA and DNA". Because they "make up the genetic material (DNA and RNA) of all living things", they are found in the foods we eat. Such as a piece of meat.
-
 Nucleotides play an important stabilization role. Without them, even though the umami taste receptors are turned "on" by the glutamates, this "on" state is not a stable state. This could result in a relatively weak umami sensation.When nucleotides are present however, they stabilize the "on" state, thus magnifying the umami taste. According to Cook's Illustrated, nucleotides do this by "altering the shape of the glutamate receptors" so that they have a better fit with the glutamates. This is what gives us a stronger umami sensation.
 
 And so soy sauce goes soy well with meat because the meat's nucleotides keep the umami taste receptors for soy sauce's glutamates turned "on". I was not kidding, right?
+
+photos: in order - depositphotos/Kesu01; karandaev; ramirezom; designer491; Grounder; akulamatiau
 
 ---
 
@@ -1111,8 +1177,9 @@ They could thus sail past the dangerous Cape of Good Hope and into Asia, eventua
 And the rest, as they say, is history.
 
 (video: Monument to the Discoveries in Lisbon, honoring Portuguese's amazing
-
 achievements in sailing; how about one for the egg tart too?)
+
+photos: in order - istockphoto/duncan1890; depositiphotos/leungchopan;jianghongyan; digidream; By KVDP (Own work) [Public domain], via Wikimedia Commons
 
 ---
 
@@ -1157,13 +1224,11 @@ When we place meat like chicken or turkey into the brine, the water in the meat 
 The meat proteins, which have a mix of positive and negative charges, will...
 
 "...readjust their shape to accommodate the [Na+ and Cl- ions]. This re-arrangement of the protein molecules creates gaps that fill up with water." (Source: Cook's Illustrated - The Science of Good Cooking)
-
 .
 
 At the same time, the brine dissolves...
 
 "... some of the muscle proteins (mainly myosin). The muscle fibers loosen up, allowing them to absorb more moisture." (Source: Serious Eats)
-
 .
 
 The combined effect? Thanks to brining, there is more water in the meat and the meat is juicier. Even when we cook the meat and some of the water evaporates, the extra water ensures the meat will not dry out.
@@ -1171,6 +1236,8 @@ The combined effect? Thanks to brining, there is more water in the meat and the 
 Second Helpings
 
 Besides the ions, you will also have noticed that diffusion and osmosis play a big part. Read more about their science and how they make meat crispy and juicy (another irony?) in the 1-Minute NomNom "The wizard of osmosis (and diffusion)"!
+
+photos: in order - depositphotos/lenyvavsha; kastarisentra; logos2012; rob3000; popov26
 
 ---
 
@@ -1195,6 +1262,8 @@ When you then steam the dumplings, the gelatin will melt, releasing the soup. Wh
 Beside being a delicious dish, the exquisite preparation and flavors of the xiao long bao have also been used as a diplomatic tool. In 2008, British politicians were invited by the Taiwan's diplomats to make xiao long bao in London. According to the Financial Times, it was an "unusual mix of politics and gastonomy". It was in fact part of a larger European tour, which arose from suggestions by France's cultural attache in Taipei that Taiwan's foreign ministry should bring to Paris, the top xiao long bao makers from the restaurant Din Tai Fung.
 
 I guess that makes the xiao long bao a soup-erb diplomatic move!
+
+photos: in order - depositphotos/asimojet; Maridav; bratova; Marifa; tiverylucky
 
 ---
 
@@ -1264,6 +1333,20 @@ Hail scissors! Like knives, scissors have become an important part of the kitche
 
 Force/Effort is applied via the handles. The little rivet-like knob in the middle where the handles and blades join acts as the fulcrum. A force is then produced at the blades for cutting and shearing foods.Such an arrangement of force applied fulcrum and force produced at the load makes the scissors a class-1 lever. In fact because the scissors comprises two handles and two blades, a pair of scissors is actually two class-1 levers. Class-1 levers multiplies effort because they...
 
+"... provide mechanical advantage. This means that they allow you to move a large output load with a small effort." (Source: BBC)
+
+.
+Like any lever, the scissors’ class-1 lever is governed by the equation:
+
+(Force applied at handle) x (distance from fulcrum) =
+(Force produced at blades) x (distance from fulcrum) 
+
+This means if we place a piece of food at a point along the blades that is closer to the fulcrum than the distance of the handles (where we apply the force) to the fulcrum, the greater the force that will be produced on the food.Like knives, this force at the blades first makes a split in the food surface through friction. As more force is applied, the blades slice through the food fairly easily (find out more about how blades and knives slice through food in the 1-Minute NomNom "Slice slice baby!")
+
+If the blades are thin -- especially when they are sharp -- the force we apply is concentrated into a much smaller area. The pressure that results is greater (since Pressure = Force ÷ Area), translating into a greater cutting force at the blades.
+
+So there you have it. The scissors is a big part of the kitchen, not through brute force alone, but also through the science of levers, pressure and friction.
+
 photos: in order - depositiphotos/grzymkiewicz; keerati; fiamoli; sibiryanka; grzymkiewicz
 
 ---
@@ -1286,9 +1369,9 @@ The Portuguese egg tart - which has a 200 year history - is a variation of this.
 
 The higher temperature causes non-enzymatic browning due to both the sugars and proteins used in the custard. In that respect, the effect is what we are seeing with:
 
- crème brûlée with its layer of burnt sugar on top of an egg custard (see photoe below) i.e. caramelization (see the 1-Minute NomNom "Burn (sugar) baby burn")
+crème brûlée with its layer of burnt sugar on top of an egg custard (see photoe below) i.e. caramelization (see the 1-Minute NomNom "Burn (sugar) baby burn")
 
- caramel with its reaction between the sugars and the proteins i.e. Maillard reactions (see the 1-Minute NomNom ("Butter me up baby, I'll be your sweet caramel")
+caramel with its reaction between the sugars and the proteins i.e. Maillard reactions (see the 1-Minute NomNom ("Butter me up baby, I'll be your sweet caramel")
 
 Put the same ingredients and the same science into different cultures, and we get different but equally delicious foods. It is all quite remarkable, not just for our stomachs, but also of human creativity, as we see from the world travels of the yummylicious egg custard and tart!
 
@@ -1349,11 +1432,9 @@ The oils and fats in the potato chips can however become rancid from oxidation. 
 If the bags of potato chips were filled with air - which has about 20% oxygen - the oil and fats'...
 
 "... unsaturated components are converted into hydroperoxides, which break down into volatile aldehydes, esters, alcohols, ketones, and hydrocarbons, some of which have disagreeable odours." (Source: Encycolopaedia Britannica) 
-
 .
 
 Which we know as food gone rancid. This is why nitrogen is used. It is not only an inert gas (i.e. chemically inactive) that does not react with the fats and oils, it is also abundant.
-
 Besides exposure to oxygen, how fast oxidation happens also depends on other "factors such as temperature, light... and the presence of moisture". Filling up the bags of potato chips with nitrogen reduces the amount of moisture and insulates them against rapid temperature changes. The bags are also designed to be opaque to block out ultraviolet light.
 
 Moreover, the puffed up bags of potato chips are like bubble wrap. They protect the chips from being crushed accidentally, either from the jiggling and wobbling during transportation, or from the pokey pokey fingers of prying customers in the supermarket aisles.
@@ -1361,6 +1442,8 @@ Moreover, the puffed up bags of potato chips are like bubble wrap. They protect 
 Hence blowing up the bags of potato chips with the inert gas nitrogen is all about reducing oxidants and accidents, and keeping our potato chips fresh and yummy.
 
 The
+
+photos: in order - depositphotos/pakhay; mr_Brightside; imagedb_seller; xxxPATRIK
 
 ---
 
@@ -1383,7 +1466,6 @@ The use of gamma radiation in the food and medical industries may cause concern 
 That field is space science. Besides sterilizing the meat astronauts eat in space, gamma radiation can also be used to explore the composition of planets. For example, they..
 
 "... can measure gamma rays emitted by the nuclei of atoms on [a planet's] surface that are struck by cosmic rays. When struck by cosmic rays, chemical elements in soils and rocks emit uniquely identifiable signatures of energy in the form of gamma rays. These data can help scientists look for geologically important elements such as hydrogen, magnesium, silicon, oxygen, iron, titanium, sodium, and calcium." (Source: NASA)
-
 .
 
 "The gamma-ray spectrometer on NASA's Mars Odyssey Orbiter detects and maps... signatures [of energy... such as this map (below) showing hydrogen concentrations of Martian surface soils (source: NASA)
@@ -1463,10 +1545,11 @@ Recent innovations in architecture and engineering have however made it possible
 Because of the curves of the building, strong winds rush around the curves instead of slamming straight into the facade, thus reducing the impact at the street level. According to Maths in the City,
 
 "The designers of the Gherkin were able to experiment with the curved shapes and test them in computer simulations of wind movement to find a shape that reduced the turbulence on the ground."
-
 Makes one wonder: if we could use computer models to build the ideal pan or wok, what would they look like?
 
 (P.S. And the answer to the pop quiz above - A wok, especially when it comes to curves! Did you get it right? :))
+
+photos: in order - depositphotos/belchonock; print2d; -Marcus-; lenyvavsha; quixoticsnd; ksena32
 
 ---
 
@@ -1485,6 +1568,7 @@ What are enantiomers? When two chemical compounds have the same chemical formula
 When this difference in structure is in 3D-space , they are called stereoisomers i.e. same formula, different 3D arrangement. When two stereoisomers are a mirror image of each other, they are called enantiomers.
 
 Dr Levin wanted to use the property that while...
+
 “...two enantiomers of a sugar molecule will respond identically in a chemical reaction, they will not have the same reaction in biological [environments]” (Source: NASA)
 .
 
@@ -1495,6 +1579,8 @@ The experiment unfortunately did not work as planned but Dr Levin used the innov
 The sweeteners worked by taking advantage of the phenomenon that our body's enzymes cannot react with the chemically-created enantiomer of naturally occurring glucose (remember the bit about how enantiomers have different reactions in a biological environment?).
 
 Our body will thus flush it out (chomp into the isomer science in the 1-Minute NomNom "Mirror, mirror van der Waals, who is the sweetest of them all?").
+
+photos: in order - istockphoto/Joel Sorrell; celafon; depositphotos/radub85; Helen_F; OtnaYdur; FreerLaw
 
 ---
 
@@ -1542,6 +1628,8 @@ Chlorophyllin is a bright green pigment, thus turning your cooked vegetables int
 
 Adding sodium bicarbonate to water however makes it alkaline. Many vitamins are not stable in an alkaline solution. Hence the trick is to use just a little – literally to take all this with a pinch of salt (of sodium bicarbonate); after all, salting the greens does not mean we assault them with lots of salt!
 
+photos: in order - istockphoto/showcake; depositphotos/thiroil; roxanabalint; Photon; jordache; gnohz
+
 ---
 
 # Are we stew talking about science?
@@ -1586,6 +1674,8 @@ In comparison, food is held together by intermolecular forces such as van dar Wa
 
 .
 
+photos: in order - depositphotos/tommasolizzul; mrhighsky; olhaafanasieva
+
 ---
 
 # Come by and sashimi sometime before I go under the knife?
@@ -1626,6 +1716,8 @@ At the same time, alcohol reduces the level of activity in the prefrontal cortex
 
 As a result, people do things they normally would not do. They might drunk dial an an ex, or call someone they dislike (to give them a piece of their less than sober mind). We have even seen people go on all fours in the middle of the street and start barking!
 
+photos: in order - depositphotos/yuriyzhuravov; meletver; Zerbor; istockphoto/James Kopp; despositphotos/Artzzz
+
 ---
 
 # Making the cut.
@@ -1644,6 +1736,8 @@ Cutting our onions up into larger slices will damage less cell walls, less enzym
 
 What is true of onions is also true of most other foods (except they less likely to such tear jerkers). That is why cooking sites and books often emphasize knife skills (also see above video), so that we get our food flavors just right from the point we start slicing and chopping. Understanding the science behind it all raises those knife skills even further. This understanding will also guide us in choosing the right knives and appliances to turn our recipes into great dishes.
 
+photos: in order - depositphotos/pressmaster; blueringmedia; robynmac;asimojet
+
 ---
 
 # The spatula flipped when it was told it had a big head.
@@ -1659,7 +1753,6 @@ Thin Edge, Big Head, Slots
 According to The America's Test Kitchen Cooking School,
 
 "A thin front edge will glide under food without tearing it, while a large head.. will hold even big items... [while] long vertical slots let excess grease drip away."
-
 .
 
 Materials
@@ -1671,10 +1764,11 @@ The head of the spatula could be made of metal or plastic. These can be used on 
 Such spatulas are thus typically made of silicone, which are...
 
 "... polymers that include any inert, synthetic compound made up of repeating units of siloxane, which is a chain of alternating silicon atoms and oxygen atoms... [and] is becoming an important product in the cookware industry, particularly bakeware and kitchen utensils." (Source: Wikipedia)
-
 .
 
 Materials, thickness, size, and shape, these are common considerations in the design of any product. The spatula provides a simple example of how these can be combined to create a very useful tool that cooks delicious dishes. That's flipping cool!
+
+photos: in order - depositphotos/belchonock; dlpn; arvebettum; Kuzmichtudio; By Sei [CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0) or GFDL (http://www.gnu.org/copyleft/fdl.html)], via Wikimedia Commons; belchonock
 
 ---
 
@@ -1693,6 +1787,10 @@ The fat in chocolate, called cocoa butter, can crystallize into six forms, each 
 The easiest way to temper chocolate is called seeding. Melt chocolate to 122°F/ 50°C, let it cool to 90°F/ 32°C, then stir in well-tempered unmelted chocolate. The stable crystals in the solid chocolate will provide a base for the disorganized ones in the molten chocolate to build on, and the whole mixture will eventually set up properly.
 
 If there’s a whitish, dust-like covering on your chocolate, it has fallen out of temper and is said to have bloomed. The fat or sugar has risen to the surface and recrystallized due to exposure to heat or moisture. It’s still safe to eat; it’s just not very pretty.
+
+ 
+
+photos: in order - depositphotos/gosphotodesign; flas100; NatashaPhoto; mblach
 
 ---
 
@@ -1766,6 +1864,8 @@ She does that because "she knows in just one mouthful, if a chef has the potenti
 
 Of course, getting fat is just the start of making a great omelette. We have to get many other things right too. Makes it both eggs-tra challenging and eggs-citing at the same time!
 
+photos: in order - depositphotos/Rawlik; rob3000; ajafoto
+
 ---
 
 # Burnt bottoms.
@@ -1786,25 +1886,27 @@ Or the meat used for making paella contains amino acids that react with sugars t
 
 Turning burnt rice into a delicious dish relished for its crunchy and sweet taste seems to cut across cultures. According to Bon Appetit, other cultures and dishes who do so include:
 
- Azerbajian's balık plov
+Azerbajian's balık plov
 
- Dominicans con con
+Dominicans con con
 
- Indonesian intip
+Indonesian intip
 
- Iranian shirin polow
+Iranian shirin polow
 
- Korean nurungji
+Korean nurungji
 
- Senegalese xoon
+Senegalese xoon
 
- Thailand’s khao taen
+Thailand’s khao taen
 
- Vietnamese cơm cháy
+Vietnamese cơm cháy
 
 The burnt rice is in fact something some cultures missed when they switched to using the modern rice cooker. With the rice cooker, the rice would always be cooked right and there would be no burnt rice (compare old and new ways of cooking rice in the 1-Minute NomNom "Okama sutra").
 
 As a result, some rice cookers include menu settings such as "okoge" (the Japanese word for the burnt crust at the bottom of the pot) or a "built-in tahdig function" (tahdig is the Iranian word for the golden burnt rice crust)!
+
+photos: in order - depositphotos/heinteh; shalamov; electropower; xx; fanfon; keerati
 
 ---
 
@@ -1822,19 +1924,20 @@ What about vegetable-based dishes? If vegetables and fruits - as plants - alread
 
 That was precisely what the Cornell University scientists who did the above research decided to study. They found that this was indeed true. Their research looked across 36 countries, 41 spices, over 2000 vegetable-only recipes, and 100 plus traditional cookbooks, and discovered that:
 
- there were fewer spices used per recipe compared to meat dishes
+there were fewer spices used per recipe compared to meat dishes
 
- there were fewer recipes that used more than one spice
+there were fewer recipes that used more than one spice
 
- there were fewer recipes that used one "extremely potent anti-microbial spice"
+there were fewer recipes that used one "extremely potent anti-microbial spice"
 
 They also found that 38 of the 41 spices were used less often. Spice use in vegetable recipes did increase in the countries with higher temperatures. But it was not to the same extent as what was observed for meat recipes.
 
 The scientists concluded that:
 
 "... because cells of dead plants are better protected physically and chemically against bacteria and fungi than cells of dead animals (whose immune system ceased functioning at death), so fewer spices would be necessary to make vegetables safe for consumption."
-
 So what is true in spicy meat recipes - that we can keep calm and curry on eating - is even more so for spicy vegetable recipes. In fact, we might not even need to spice things up. Just bring on the kale and carrot on!
+
+photos: in order - depositphotos/Boyrcr420; neillangan; elenathewise; dianaduda; eaglesky
 
 ---
 
@@ -1859,6 +1962,8 @@ As a result, it did not alter the way people prepared or ate rice. The book Cons
 In fact the modern rice cooker made it even more convenient. With the okama, one had to watch over it constantly to make sure the rice was not overcooked or burnt. The modern rice cooker was designed with a thermostat to do that automatically.
 
 Strengthening cultures and making lives easier are certainly good karma for the rice cooker. They should be part of a "sutra" for good design. And it all started with the okama.
+
+photos: in order - depositphotos/szefei; PixelsAway; pixtastock/beach-l; depositphotos; keerati and mayakova; xuanhuongho
 
 ---
 
@@ -1909,6 +2014,8 @@ This gives the squid dish a very different texture and flavor. If we tried to do
 You can read more about how fish cooks quickly in the 1-Minute NomNom "Fast food". You can also find out more about how cooking meats with lots of collagen for a lot time makes them yummy in the 1-Minute NomNom "Power of braise".
 
 Once you understand the science behind all of these, you can really score with your cooking. And we are not just talking about fish and squid.
+
+photos: in order - depositphotos/aaa187; istockphoto/a-poselenov; despositphotos/ nblxer; paulbrighton
 
 ---
 
@@ -1970,6 +2077,8 @@ The third zone is between the conduction and convection zones. It is the condens
 
 And that's how the wok, the chef, and the food withstand the high temperatures to give us delicious dishes!
 
+photos: in order - istockphoto/Chinese_elements; depositphotos/belchonock; -Marcus-; anquiam; boule1301
+
 ---
 
 # “And I can't wait to see, what my buddies all think of me. Just imagine how much cooler I'll be in simmer!”
@@ -2026,6 +2135,8 @@ In the same video from Learn Engineering they describe this clearly too (watch f
 
 This effectively re-uses the refrigerant in a continuous cycle. The benefits of this ingenuous re-use of the refrigerant are obvious. It also outweighs the trade-off of raising the temperature of the refrigerant when it is pressurized (the reverse of the earlier bit about how a lower pressure lowers the temperature too). That's pretty cool, yes?
 
+photos: in order - depositphotos/chiociolla; mrhighsky; belchonock
+
 ---
 
 # "You smell heavenly, but I can't be with you."
@@ -2046,6 +2157,8 @@ The ALDH enzyme "functions as the liver's main weapon against the toxic byproduc
 
 So enjoy all the durians you want, but do be mindful that there might be some scientific truth to the age-old advice!
 
+photos: in order - depositphotos/Valentyn_Volkov; antpkr; antpkr; maya2008
+
 ---
 
 # You feel so good inside.
@@ -2057,7 +2170,6 @@ So enjoy all the durians you want, but do be mindful that there might be some sc
 Enzymes are everywhere! According to Scientific American, there are 4000 reactions that are "known to involve enzymes". These enzymes speed up chemical reactions, including many in food and cooking, making it possible for us to cook and digest all sorts of delicious foods. These include the enzymes that age beef (see the 1-Minute NomNom "Oh say can jui-cy, how much I’ve aged for you?"); those in yeast that break down the sugars found in starch when we bake breads and doughnuts (see "You’re pretty, but can you be fluffy? Yeast we can!"); and proteases, which are enzymes that digest collagen, such as the bromelain found in pineapples (see "Love meat tender, love meat sweet").The way enzymes work is an instructive illustration of how shape plays an important role in science. Enzymes work when they bind to other molecules (known as substrates).
 
 "The basic mechanism by which enzymes catalyze [i.e. speed up] chemical reactions begins with the binding of the substrate (or substrates) to the active site on the enzyme. The active site is the specific region of the enzyme which combines with the substrate... The active site has a unique geometric shape that is complementary to the geometric shape of a substrate molecule, similar to the fit of puzzle pieces." (Source: Elmhurst College)
-
 . There are two ways this fit can take place. The first is the lock and key model. This is where the enzyme active site and the substrate molecule shape fit exactly inside each other, very much like how specific keys fit into specific locks (and hence the name of the model), thus "unlocking" and speeding up the reaction.
 
 The second model is the induced fit model. This is where the enzyme does not fit the substrate exactly, at least when they first meet. But the enzyme recognises the substrate and thus adjusts or modifies its shape to fit the substrate molecule's shape.
@@ -2067,10 +2179,11 @@ Very much like two lovers holding hands, and their fingers and hands curl and in
 Interestingly, the lock and key model was first conceptualised because of beer and entrepreneurship. The scientist who first thought of it was Emil Fischer. He developed this theory in the 1890s as he was deeply involved in researching the science of yeasts and fermentation of beer. Why? His father wanted to
 
 "instill in his son a thorough understanding of fermenation... to capitalize on his involvement in the newly founded, and highly profitable, beer industry in Dortmund (Germany)." (Source: Molecules That Changed the World).
-
 .
 
 And that's how our understanding of enzymes all began. Amazing what beer can do!
+
+photos: in order - depositphotos/kpatyhka; yekophotostudio; sciencepics; newlight; GekaSkr; Xarlyxa
 
 ---
 
@@ -2096,6 +2209,8 @@ Which is not to say that is a bad thing. It's good in fact, because we get food 
 
 .
 
+photos: in order - depositphotos/lenyvavsha; MSPhotographic; beyondasnapshot; jabiru; sarymsakov
+
 ---
 
 # Love meat tender, love meat sweet.
@@ -2117,6 +2232,8 @@ Because it is so good at digesting proteins, if we leave it to sit in the pineap
 It is thus recommended that we use the pineapple juice just before we are ready to cook the meat. Then when we cook the meat, the meat is of the right tenderness because the bromelain is destroyed by the heat at around 70°C/158°F, and does not digest the meat further.
 
 According to the University of Melbourne, pineapples are the only known natural source of bromelain. This is extracted into powder form that can be used for marinating and tenderizing meat.
+
+photos: in order - depositphotos/Sasajo; electropower; oilslo; aremafoto; sergwsq
 
 ---
 
@@ -2164,6 +2281,8 @@ The now-liquid refrigerant re-enters the evaporator coils. It captures heat as i
 
 The change of a liquid into a gas, and vice-versa, is known as a phase transition. During a phase transition, be it from gas to liquid or liquid to gas, the heat is absorbed and lost without a change in temperature (this is called latent heat).
 
+(photos: in order - depositphotos/pitrs10; edesignua; belchonock
+
 ---
 
 # Too spicy? Keep calm and curry on.
@@ -2190,19 +2309,21 @@ Garlic, onion, allspice and oregano, for example, were found to be the best all-
 
 Recipes often use these spices in combination. Curries, for example (and depending on which part of the world we are in), often include the spices:
 
- garlic (kills 100% of bacteria)
+garlic (kills 100% of bacteria)
 
- onion (100%)
+onion (100%)
 
- cumin (~85%)
+cumin (~85%)
 
- lemon grass (between ~85%)
+lemon grass (between ~85%)
 
- chilies (~80%)
+chilies (~80%)
 
- ginger (~35%)
+ginger (~35%)
 
 You can see the full list of the top 30 spices ranked by anti-bacteria properties at the Cornell website. While you look at that, I will curry on eating my spicy curry. Yums.
+
+photos: in order - depositphotos/Blinztree; sommaill; belchonock; egal; Stocksolutions
 
 ---
 
@@ -2224,6 +2345,8 @@ When these spices are used in cooking, the phytochemicals are not destroyed beca
 
 Food is a big part of any culture around the world. When we dive into the science, it turns out that it comes down to the phytochemicals that are found in plants. Sounds like plant culture has just taken on a whole new meaning!
 
+photos: in order - depositphotos/smuayc; belchonock; belchonock; lisovskaya
+
 ---
 
 # Physics culture.
@@ -2243,7 +2366,6 @@ Another reason could be the types of food and rice eaten by the cultures who use
 In addition,
 
 "... in Asia, the majority of rice is either a short or medium grain variety often with starches that are particularly gummy or clumpy. As such, it sticks together and is quite easily picked up by chopsticks. In comparison, many Westerners eat long grain rice... [which] is much fluffier and the individual grains are more distinct and for the unpracticed hand, difficult to eat with chopsticks." (Source: Today I Found Out)
-
 (find out more about the science behind different grains of rice in the 1-Minute NomNoms "Be rice to me!" and "Su-shi told us we should stick together.")
 
 Besides its simple design, a pair of chopsticks' versatility also comes from it being a class-3 lever. Like all class-3 levers, the force on the food we pick up is lower than the force/effort we apply on the chopsticks. This ensures we can grip, but not crush, the food we pick up (read all about the science of a pair of chopsticks in the 1-Minute NomNom "Pick up artist").
@@ -2269,7 +2391,6 @@ The durian is thus an interesting case study in cultural differences and acquire
 That may be why Smithsonian magazine calls the durian a scientific marvel. A major reason is that scientists at the German Research Center for Food Chemistry have made some amazing discoveries about the fruit. Using a mass spectrometer and gas chromatograph, they
 
 "...pinpointed 50 discrete compounds in the fruit responsible for its uncommon aroma. Those compounds included eight that hadn’t been detected in durians before — and four compounds that had been completely unknown to science. Their analysis suggests that it is not any single compound but instead the mixture of different chemicals that produces the fruit’s powerful stench."
-
 .
 
 What is intriguing is many of the individual compounds actually smell like other foods we know. These include honey, roasted onion, caramel and rotten eggs. When they combine to give us the characteristic smell of durian though, it is a completely new aroma/stench (pick the one that applies to you).
@@ -2277,6 +2398,8 @@ What is intriguing is many of the individual compounds actually smell like other
 How and why this happens continues to be a scientific marvel and mystery. What it does demonstrate is how complex our sense of smell is (it can detect tiny amounts of millions of volatile compounds -- see the details in the 1-Minute NomNom "Nose job").
 
 It makes us wonder too. If our sense of smell was the result of an evolutionary response to keep us safe (see the same 1-Minute NomNom), what do different cultures' responses to the durian suggest about how we evolved biologically (or perhaps culturally too)?
+
+photos: in order - depositphotos/antpkr; istockphoto/bm4221; depositphotos/smuayc; kiankhoon; Deerphoto
 
 ---
 
@@ -2301,6 +2424,10 @@ Denaturation is a very common phenomenon in cooking. It happens with crispy baco
 Proteins and eggs may fear denaturation because it breaks them down, but for the rest of us, we love the tastes and flavors that it can create.
 
 .
+
+ 
+
+photos: in order - depositphotos/mazzzur; electropower; shawn_hempel; coolfonk; Asiorek; si
 
 ---
 
@@ -2396,6 +2523,8 @@ At the same time, when the protein denatures, some of it is dissolved by the sal
 
 All these phenomena give us a juicier, softer and more tender piece of roast chicken (or turkey). Yums.
 
+photos: in order - depositphotos/ramirezom; aboikis; Dr.PAS; Leonid_Andronov; Paul_Cowan
+
 ---
 
 # Water you mean I’m fat too?
@@ -2410,13 +2539,15 @@ It does so largely because ethanol is unique: It is both fat and water soluble. 
 
 The result? Ethanol mixes well with both fat and water soluble compounds in sauces, juices and marinades, which according to Fine Cooking:
 
- fat-soluble compounds are usually “the flavor compounds in aromatics like garlic, herbs, or other seasonings”, and
+fat-soluble compounds are usually “the flavor compounds in aromatics like garlic, herbs, or other seasonings”, and
 
- “water-soluble flavor compounds… include sweet, sour, salty, and bitter”. 
+“water-soluble flavor compounds… include sweet, sour, salty, and bitter”. 
 
 The alcohol then carries these compounds into our food, giving the food a greater aroma and flavor.
 
 But don't overdo the alcohol. All we need is a small amount of it; if we use too much, it will overpower the aroma and flavor of the food.
+
+photos: in order - depositphotos/Molishka88; Albo73; olla.davies; Kasza; AGphoto
 
 ---
 
@@ -2437,6 +2568,17 @@ Just as importantly, ethanol is lighter than water. Its carbon and hydrogen atom
 Second Helping
 
 Different types of alcohol seems to have different effects on different meats:
+
+"...the sharpness of hard liquor works best with pork and least well with beef; I suspect this is because hard alcohol emphasizes beef's mineral-like flavors. Chicken takes well to tequila and rum, as does pork, which also pairs nicely with bourbon and even Scotch. Lamb does well with Scotch and Irish whiskey. Brandy seems to work with almost everything if thoughtfully used." (Source: NPR)
+
+.
+Feed Me!
+
+Cooking with alcohol is not just for meats. What is true of meat is also true of other foods such as vegetables, fruits, sauces and marinades. Do you like the smell of food prepared with alcohol? Is it very different from not using alcohol? Share your thoughts, photos, diagrams and links with me in the comments section!
+
+.
+
+photos: in order - depositphotos/Molishka88; Albo73;Greatstock; olla.davies; fanfon; monkeybusiness
 
 ---
 
@@ -2461,8 +2603,9 @@ Heat them to higher temperatures, and the vibration frequencies increase further
 These amazing properties found in the kitchen are also how astronomers determined the temperature of the stars and the Sun. The NASA Hubble website explains that:
 
 Stars hotter than the Sun (over 6,000 degrees C) put out most of their light in the blue and ultraviolet regions of the spectrum. Stars cooler than the Sun (below 5,000 degrees C) put out most of their light in the red and infrared regions of the spectrum. Solid objects heated to 1,000 degrees C appear red but are putting out far more (invisible) infrared light than red light.
-
 I bet you will never look an electric heating coil or element in the same way again. Or maybe when you now look at the stars and the Sun, you will see an entire astronomical kitchen! Which is strangely beautiful, methinks.
+
+photos: in order - depositphotos/maximka87;THPStock; Furian; yuriyzhuravov; Stocksolutions
 
 ---
 
@@ -2511,6 +2654,8 @@ In both reactions, the brown of the bean turns progressively darker, and a wide 
 We can influence this range of flavors and aromas. In parts of Southeast Asia for example, butter and sugar are added to the roasting coffee beans. The additional proteins, amino acids and sugars give a boost to the Maillard reactions and caramelization.
 
 In Singapore and Malaysia, butter or margarine is added, thus lending an "especially rich, dark character", giving us a drink that has a "subtle creaminess" (see the first photo). And in Vietnam, the beans are coated with butter and a small amount of sugar to produce a "butter roast" that gives Vietnamese coffee (see below) its distinctive character.
+
+photos: in order - istockphoto/WS_Low; depositphotos/laengauer; nioloxs; istockpoto/fpdress; depositphotos/nuchylee
 
 ---
 
@@ -2568,11 +2713,11 @@ Chlorophyll ... when there are air pockets
 
 The chlorophyll most commonly found in plants, chlorophyll a,
 
- absorbs blue light (which has wavelengths around 465 nanometers)
+absorbs blue light (which has wavelengths around 465 nanometers)
 
- absorbs red light (which has wavelengths around 665 nanometers)
+absorbs red light (which has wavelengths around 665 nanometers)
 
- reflects green light (which has wavelengths around 510 nanometers)
+reflects green light (which has wavelengths around 510 nanometers)
 
 Thus our eyes perceive the vegetables and plants as green.
 
@@ -2618,6 +2763,8 @@ As the science is still not fully understood, and there are side effects, lithiu
 
 It also has not stopped us from marveling at how something as simple as the number of electrons in an outer shell could help to cure disorders and save lives.
 
+photos: in order - depositphotos/scukrov; peuceta; blueringmedia; blueringmedia; meletver; luknaja
+
 ---
 
 # Release the cracking!
@@ -2641,6 +2788,8 @@ Subsequently, this combination of endothermic and exothermic reactions repeats i
 It then becomes exothermic at 225°C/437°F: The bean structure collapses, and other gases like carbon dioxide and nitrogen dioxide are released, giving us the second crack. At this stage, the beans also start to look shinier, as the oils from inside the beans are also released, coating the beans.
 
 This second exothermic stage is very brief. Hence once we have released the second cracking, we should stop roasting and start cooling the beans (either with air or water). If we do not, the beans might burn and carbonize (i.e. convert into carbon).
+
+photos: in order - depositphotos/Shaiith79; JohanSwanepoel; belchonock; sumners
 
 ---
 
@@ -2670,6 +2819,8 @@ The second comes from the gases such as carbon monoxide (CO), carbon dioxide (CO
 
 Amazingly, in roasting coffee, science and nature have given us two sound cues to help us get the coffee roasted right.
 
+photos: in order - depositphotos/rixipix; belchonock
+
 ---
 
 # You're so hot, I would heat to lose you.
@@ -2690,6 +2841,8 @@ Obviously, cooking appliances and methods that have greater efficiency waste les
 
 Using less energy to do the same task is part of the larger umbrella of energy efficiency. According to Lockheed Martin, “[e]nergy saved is as good as new energy made”. Hence energy efficiency is also called the Fifth Fuel because it is an energy resource like the other four of oil, coal, nuclear energy and alternative energy.The difference, of course, is that we don't have to drill, mine, or build new infrastructure to take advantage of this resource. Instead, just like in cooking, we use innovative technology and processes to reduce the amount of energy used (or wasted). And in doing so, we help to save the environment.
 
+photos: in order - depositphotos/Stocksolutions; vvoennyy;ekostsov; Baloncici; mmaxer
+
 ---
 
 # Saving the earth one cup at a time.
@@ -2705,7 +2858,6 @@ Chances are, you made that delicious cuppa with boiling water from a kettle. The
 And chances are, the boiling water was used for only one or two cups of tea. The rest of the boiling water was left to cool. Sustainability strategist Leyla Acaroglu has shared on TED that:
 
 In the UK, 97 percent of households have an electric tea kettle, and 65 percent of tea drinkers admit to overfilling their kettles, boiling way more water than they need for a cuppa. One day of extra energy use from these kettles is enough to light all the streetlights in London for a night.
-
 .
 
 Inspired by these words, a pair of designers created their Miito prototype design, which recently won a James Dyson award. They hope to change the way we boil water, and thus waste less energy that way.
@@ -2714,13 +2866,13 @@ With their design, we take the exact amount of water needed, put it into the cup
 
 Their design ingeniously uses the same science as induction cooking. You can read all about the science of induction cooking in the 1-Minute Marvel "Saying goodbye to the old flame". Here's a simplified verison:
 
- An alternating current runs in the base
+An alternating current runs in the base
 
- This creates magnetic fields that induces currents in the rod
+This creates magnetic fields that induces currents in the rod
 
- A substantial amount of heat is generated as a result of these currents, which are called eddy currents (you can read all about eddy currents in the 1-Minute NomNom "Roller coaster cooking science (in-depth)")
+A substantial amount of heat is generated as a result of these currents, which are called eddy currents (you can read all about eddy currents in the 1-Minute NomNom "Roller coaster cooking science (in-depth)")
 
- These in turn heat and boil the water
+These in turn heat and boil the water
 
 The boiling water can be put directly in the ceramic or glass mug that we intend to drink from, because induction technology does not heat the ceramic or glass directly. For anything to be heated, it needs to be ferromagnetic, i.e. it can be magnetized, such as iron (read why in the 1-Minute Marvel "It's iron, man!"). The heating rod in the prototype, for example, is made with iron.
 
@@ -2769,6 +2921,16 @@ photos: in order - personal; depositphotos/lorakss; ZernLiew; personal; yuran78
 *Lamination. Melting point. Emulsion. And why European butter is fat and proud of it.*
 
 2015-10-16 07:51:57 — tags: baking, butter, croissants, dough, emulsion, fat, French pastry, lamination, melting, steam
+
+A little bit of fat makes a world of difference. It has that special je ne sais quoi.American butter has an average of 81% fat, while European butter can contain up to 85% fat. Four percentage points doesn't sound like much, you say? Well, whatever isn't fat is water, which can be detrimental to fine pastries like croissants. 
+
+European-style, or "dry" butter, is prized for its creamy, rich taste. Its fat content also works behind the scenes by staying cold longer than American butter. When you make croissants, you need to laminate the dough (see video below about lamination's effect on how dough rises). This consists of encasing a thin sheet of cold butter in the dough, then rolling it out and folding it repeatedly to achieve multiple layers of fat and dough.
+
+If the butter melts prematurely and seeps into the dough, you'll end up with a tough pastry. With a higher melting point, European butter is better equipped to act as a barrier between the many dough layers. 
+
+Butter is a water-in-oil emulsion, meaning it's tiny water droplets dispersed in fat. In the oven, the heat makes the butter melt and the water in the butter turn into steam. The steam pushes up and separates the layers as the dough bakes and hardens, leaving the croissant's famous flaky layers.
+
+The science behind all of this is why you should keep your butter in the fridge until the moment you need to use it, then work the dough quickly to make sure the butter doesn’t melt.
 
 photos: in order - depositiphotos/baibaz; khumthongonline@gmail.com; magraphics; martiapunts
 
@@ -3080,6 +3242,8 @@ Popcorn kernels have this unique pop and hop because they have just the right hu
 
 The Daily Mail has some pretty awesome still photos of this pop and hop. If you are not corn-tented with the corn-tent here and want to read more, pop and hop over to check them out.
 
+photos: in order - depositphotos/tpzijl; megija; ildi_papp
+
 ---
 
 # Science friction.
@@ -3101,6 +3265,8 @@ This is in fact one of the reasons cold-pressed juice manufacturers give as to w
 Friction does not just generate heat, but it can also cause wear and tear of the surfaces being pushed together. The heat generated by the friction of a knife cutting a piece of vegetable might be negligible, as pointed out earlier, but the effects of friction do build up over time. This is what causes the sharp edge of the knife to become blunt. You can see some cool microscope images of blunted knives at this website by Midwood High School in Brooklyn.
 
 Happily, what caused the problem in the first place can be used to solve the problem. We can use friction to sharpen our knives. When we set our knives' edges against a whetstone or another knife, the friction of two hard surfaces removes the jagged bits that have damaged the blade. What we get in the end is a sharpened knife, almost as good as new!
+
+photos: in order - depositphotos/ivonnewierink; Ammentorp; gregorylee; Madllen; norgallery
 
 ---
 
@@ -3149,7 +3315,6 @@ With continued cooking, the starch granules eventually burst, leaking amylose an
 Think of the entangled amylose chains as a fishing net. Harold McGee dsecribes it as:
 
 "long amylose molecules form a... three-dimensional fishnet that ... entraps pockets of water, but blocks the movement of the... water-swollen starch granules."
-
 .
 
 As a rough analogy, imagine a fishnet of small and large balloons, and the different balloons are filled with either water or gels (because of the starch gelatinization described earlier). The mix of water and gels gives roux and sauces made from it its viscous and paste-like texture.
@@ -3157,6 +3322,8 @@ As a rough analogy, imagine a fishnet of small and large balloons, and the diffe
 While Béchamel is made with roux and milk, Espagnole is made with veal stock, Velouté with chicken or fish stock, and Tomato with tomatoes (though some chefs choose not to use roux). You might also have noticed that the colors of each of these sauces take after the stock that is used.
 
 Roux rules!
+
+photos: in order - depositphotos/jacklondon; Xalanx; ajafoto; Maryna_Melnyk;logos2012; coolfonk zkruger; zkruger
 
 ---
 
@@ -3184,13 +3351,15 @@ We can identify food that has been irradiated by the "Radura" symbol. The symbol
 
 On the other hand, according to the University of Wisconsin, food irradiation has been studied for more than 40 years. The researchers conclude that:
 
- Disease-causing microorganisms are reduced or eliminated
+Disease-causing microorganisms are reduced or eliminated
 
- The nutritional value is essentially unchanged
+The nutritional value is essentially unchanged
 
- The food does not become radioactive
+The food does not become radioactive
 
 The US Food and Drug Administration (FDA) also points out that "National Aeronautics and Space Administration (NASA) astronauts eat meat that has been sterilized by irradiation to avoid getting foodborne illnesses when they fly in space".
+
+photos: in order - depositphotos/speedfighter17; yasonya; mpavlov; generalfmv; Furian
 
 ---
 
@@ -3444,11 +3613,11 @@ The starch granules start to swell with water, and some will break down. When th
 
 Amylose reduces the ability of water to penetrate the starch, swell and break down for the release of the goo-ey stuff.
 
- Long grain rice, which has a higher amylose level, is fluffy and separate.
+Long grain rice, which has a higher amylose level, is fluffy and separate.
 
- Medium grain rice, which has a lower amount of amylose, is moist and slightly sticky.
+Medium grain rice, which has a lower amount of amylose, is moist and slightly sticky.
 
- Short grain rice, which has the lowest amylose content, is soft and moist, and the stickiest of all.
+Short grain rice, which has the lowest amylose content, is soft and moist, and the stickiest of all.
 
 The last is what we usually call the "sticky rice" used in making sushi.
 
@@ -3491,6 +3660,7 @@ photos: in order - depositphotos/Valentyn_Volkov; gbh007; asimojet; lisovskaya
 Light passes through glass easily and thus a glass bottle, for example, looks transparent (read why in this 1-Minute Marvels "The glass light-hows"). But this is not always the case for other forms of electromagnetic radiation along the electromagnetic spectrum.One such electromagnetic radiation is UV light, which has wavelengths between 10nm and 400nm. UV wavelengths of 300nm and below are stopped by glass, but wavelengths above that can react with the wine’s dimethyl sulfide (see right). The reaction produces sulphurous compounds that affect the taste of the wine, making it taste like a wet sweater.
 
 This is called “lightstrike” (excessive exposure to UV in the 325-450nm range), which the French call “goût de lumière” i.e. taste of light.
+
 Colored glass bottles mitigate this. Different colors permit different wavelengths to pass through. Green glass, for example, blocks 30% of UV wavelengths around 370nm; amber glass, on the other hand, shields the glass across the entire UV spectrum (up to 450nm). Using colored glass bottles plays a part in maintaining the quality of the wine inside (and you can find out how the glass bottle became colored in this 1-Minute Marvels "Colors of the vino").
 
 In addition, when buying wines that you don’t intend to consume soon, consider getting those in colored bottles. Also avoid buying bottles that have been exposed to more than their fair share of UV light e.g. the top of the shelves facing a light source.
@@ -3514,7 +3684,6 @@ Now let's talk about the winged corkscrew – also called the angel or butterfly
 In the case of the winged corkscrew, the rotational movement also turns the gears at the shoulders of the corkscrew. These gears then lift the two levers on the side. When we are ready to pull out the cork, we simply press down on the levers and the embedded worm pulls out the cork smoothly. These levers are class-1 levers. Class-1 levers have the fulcrum in the middle, the force produced at one end and the force applied at the other end (see above). In this case, the distance between the force applied and the fulcrum is much longer than the distance between the force produced and the fulcrum, and the science goes by this equation:
 
 (force applied) x (distance from fulcrum) =
-
 (force produced) x (distance from fulcrum)
 
 This means the force produced is much larger than the force applied. The winged corkscrew thus helps us use even less force than conventional corkscrews.
@@ -3556,6 +3725,8 @@ Colored glass wine bottles help to prevent the wine inside from being broken dow
 Glass is mostly (60-80%) made up of silicon dioxide, which is made primarily from sand. The purer the sand, the more colorless the glass will be; if there are impurities, the glass will become colored. Adding impurities such as metals and metal oxides during glass production makes it possible to control both the colors and their intensity.
 
 Adding iron (II) oxide makes the bluish-green beer bottles. Using iron (II) oxide and chromium produces the intense green of many wine bottles. Wine bottles are also often amber, the result of a combination of sulphur, iron and carbon. Cobalt oxide is used when we want blue bottles or decorative glass pieces. The possibilities for colored bottles are limited only by the elements in the periodic table!
+
+photos: in order - depositphotos/goccedicolore; TeriVirbickis
 
 ---
 
@@ -3695,6 +3866,8 @@ Second Helpings
 
 Incidentally, melanin is also the same brown compound we see on bananas after they have ripened for a while; melanin is also what causes your skin to tan with sun exposure. Does that make us all apples and bananas (to some degree)?
 
+photos: in order - depositphotos/Dpullman; roxanabalint; slavapolo; elvinstar; Digifuture
+
 ---
 
 # Not to toot their horn, but beans really are ‘musical fruit’.
@@ -3788,6 +3961,7 @@ This is where a corkscrew comes in handy. The secret lies in the curly-wurly met
 3) The curly-wurly shape results in more surface area in contact with the cork; this adds to the friction when we pull the corkscrew out, making it easier for the cork to be pulled out.
 
 This is one instance where being called a worm is a compliment!
+
 photo: depositphotos/milosluz
 
 ---
@@ -3837,6 +4011,8 @@ The combination of these phenomena is usually why aficionados and connoisseurs w
 Second Helpings
 
 The meat we get in supermarkets is usually wet-aged. The beef that top restaurants serve is typically dry-aged. If you want to try dry-aged beef, the next time you pop into a butcher or a high-end restaurant, ask how their beef is aged. Or if you prefer, explore doing your own dry-aged beef at home!
+
+photos: in order - asimojet/depositphotos; neiljlangan/istockphoto
 
 ---
 
@@ -3892,6 +4068,8 @@ Second Helpings
 
 Why is it necessary to build a toaster that pops out the bread? It is to keep us safe. The insides of a toaster are dangerously hot. Reaching in with our hands or any tool can easily become an accident. Bread that pops up makes it easier for us to take out our toast. It is an example of how an accident has been designed out of an appliance.
 
+photos: in order - depositphotos/Sandralise; lightkeeper
+
 ---
 
 # Fast food.
@@ -3907,6 +4085,7 @@ In this “big fish eats small fish” world, they are able to escape from their
 In addition, they live in water, where the effects of gravity are less pronounced. Hence, unlike land-based animals, they do not require as much connective tissues to support themselves against gravity. Thus they have less fibrous tissues, ligaments, tendons, cartilage or collagen (according to Wikipedia, collagen is the "main structural protein of the various connective tissues in animals [and] is the most abundant protein in mammals, making up from 25% to 35% of the whole-body protein content").
 
 This combination makes fish fast to cook and tender to eat. Fast-twitch fibers are short and thin and break down quickly when cooked. They are also easier to chew. And with less connective tissue and collagen, they are extremely tender compared to most other meats.
+
 Hence, if you are in a rush and want to cook a healthy meal, fish may be your best bet! Gives a new meaning to "fast food"!
 
 photos: in order - istockphoto/zorabcde; depositphotos/mike_kiev; karelnoppe
@@ -4043,6 +4222,8 @@ It is also red in color. This is why crabs, lobsters, shrimps and crayfish turn 
 
 While crustaceans are mostly dark green when raw, many of us might have seen brown or even blue lobsters and crabs. When these are cooked, they turn red too, which indicates the same astaxanthin phenomenon is at work.
 
+photos: in order - oocoskun/depositphotos; panos33/depositphotos
+
 ---
 
 # It became clear that the ice cube thought it was cool to let off some gas.
@@ -4080,6 +4261,8 @@ Morsels of Marvels - References and Credits
 4. Yeast makes donuts fluffier through fermentation. Yeast as single cell micro-organisms can teach us about asexual reproduction through mitosis.
 
 5. No one can confirm how the hole in the donut came about. I guess you could say we simply do-nut know. Holes in history are quite common and hence it shouldn't stop us from learning about the world.
+
+photos: in order - depositphotos/jirkaejc; knorre; zig88; bhofack2; belchonock; nipitphand
 
 ---
 
@@ -4144,6 +4327,8 @@ Morsels of Marvels - References and Credits
 4. The crust plays an important role. It forms a layer that prevents oil from being absorbed into the donuts.
 
 5. The right temperature is key. If it is too low, the crust does not form fast enough, oil is absorbed and the insides become oily. If too high, the donuts are burnt.
+
+photos: in order - depositphotos: yekophotostudio; jirkaejc; nipitphand; ksena32
 
 ---
 
@@ -4268,17 +4453,13 @@ New research suggests that might also have determined our psychology. Whether we
 According to The Economist:
 
 "Many psychological studies conducted over the past two decades suggest Westerners have a more individualistic, analytic and abstract mental life than do East Asians.
-
 .
-
 Thomas Talhelm of the University of Virginia and his colleagues... look into [why]... the crucial difference [could be] agricultural.
 
 .
-
 The West’s staple is wheat; the East’s, rice. Before the mechanisation of agriculture a farmer who grew rice had to expend twice as many hours doing so as one who grew wheat... [Thus] rice-growing societies as far apart as India, Malaysia and Japan all developed co-operative labour exchanges which let neighbours stagger their farms’ schedules in order to assist each other during these crucial periods."
 
 .
-
 This influenced how we thought and behaved. It could also very well continue to shape our culture and beliefs in the industrial and post-industrial age. After all, many societies made the transition from agriculture to industry only recently. The same research has found that despite modernisation, "we" cultures (i.e. collectivist) seem to continue to be so. We are indeed what we eat! Or as the article puts it, we are what we grow to eat!
 
 photos: in order - istockphoto/Varaporn_Chaisin; Jevtic; flySnow/istockphoto; Kris; personal
@@ -4364,7 +4545,6 @@ Mr Ferrero saw it as his responsibility to create such “special treats”: he 
 Food is often about science, but it is also about something very human: love. Especially the kind that mothers shower on their children. So as we approach Mother’s Day weekend, don’t forget to find some time and some way to say thank you to your mother!
 
 10 fun food puns for Mother’s Day!
-
 You can start by using any (or all!) of these 10 fun food puns to tell your mother she is your "mom chérie"!
 
 1. You make my life butter just by being in it! (link)
@@ -4448,6 +4628,10 @@ Fish decomposes more rapidly than other meats. A major reason this happens is be
 One way to get rid of the smell is to use lemon. Its acids help to neutralize the TMA. Another way is to do what fishermen and fish suppliers often do: put it in ice. This slows down the bacteria’s decomposition.
 
 Even better than lemons and ice is to eat fish fresh. Fish that were killed only a few hours ago do not have the “fishy” smell yet. No wonder Chinese restaurants keep their fish swimming around in tanks (see photo - click to enlarge), and catch and cook it only when we order.
+
+TMAO can also be found in other types of seafood such as molluscs and crustaceans. Hence the lemon wedges and lemon sauces often served with them. Putting them in ice or keeping them alive till they are ready to be cooked -- which is what you see in the tanks in the photo above -- works well too.
+
+photos: in order - depositphotos/Taden1; silvae; leungchopan
 
 ---
 
@@ -4556,6 +4740,7 @@ photos: in order - depositphotos/rosipro; gosphotodesign; goldliu; RobStark
 Peking duck is one of the most famous dishes in Chinese cuisine and is considered a "must try" for visitors to Beijing. A very distinctive feature is the crispy skin that melts in our mouths. How do chefs and cooks create such an amazingly crispy skin?
 
 Peking duck takes advantage of one peculiar characteristic of ducks: most of the fats are found beneath the skin and not in the muscles. All we need to do is cook the duck in a way where the fats act as a barrier between the meat and the skin, so that the latter stays crispy.
+
 Ducks have lots of fats under their skin because they used to be migratory waterfowl. Migratory waterfowl evolved to have readily accessible energy for long migratory flights, as flying takes a lot more energy than simply waddling around.
 
 Storing fats is a good way to ensure such a supply because they have double the energy of proteins or carbohydrates. Fat provides 9 calories per gram while carbohydrates and proteins have 4 calories per gram, so fats are a compact source of energy.
@@ -4653,7 +4838,6 @@ When cooking over hot fires in the kitchen or at BBQs, tongs also protect your h
 To have even better control over your tongs, vary the position at which you apply your force. If you use the equation:
 
 (force applied at handle) x (distance from fulcrum) =
-
 (force produced at blades) x (distance from fulcrum)
 
 where would you put your force to get the gentlest touch? Share your answers!
@@ -4669,6 +4853,7 @@ photos: in order - depositphotos/instinia; ribeiroantonio; PhanuwatNandee
 2015-03-29 21:40:56 — tags: avocado, cheese, mushroom, parmesan, poaching, toast
 
 Yummy for the Tummy
+
 There are few satisfying meals simpler than toast slathered with your favorite spread. But don't limit it to peanut butter and jelly. When it comes to topping a blank canvas, the only limit is your imagination.
 
 And it all starts with the humble toast. Try these recipes with perfectly toasted bread!
@@ -4784,7 +4969,6 @@ At the same time, the shell is formed mostly of calcium carbonate (CaCO3) crysta
 These two phenomena keep the chick in the egg alive before it hatches. According to Scientific American:
 
 “As the developing chick grows it uses the oxygen from the air sack and replaces it with carbon dioxide. The tiny pores in the shell allow the carbon dioxide to escape and fresh air to get in.”
-
 It is no wonder then that chicks, especially those still in their shells, love their air supply.
 
 Isn’t it amazing that a simple shell structure can have so many properties that can be used in so many ways? It not only keeps unhatched chicks alive, but it can also be used to help determine if an egg is fresh (read all about it in the 1-Minute NomNom "Get fresh"). You'll also want to find out the best way to peel eggshells perfectly.

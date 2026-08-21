@@ -17,10 +17,11 @@ heroAlt: "ethanol cooking with alcohol"
 <figure class="wp-caption"><img src="/images/wp/2015/11/ethanol-cooking-with-alcohol-clams-Depositphotos_66928591_original-1024x683.jpg" class="wp-image-5446 size-large" alt="ethanol - Fresh Cockle clams (Venus, Meretrix) with wine sauce. Portuguese dish." width="900" height="600" loading="lazy" decoding="async"><figcaption>Clams cooked and served in a wine sauce</figcaption></figure>
 <p class="p1"><span class="s1">The result? Ethanol mixes well with both fat and water soluble compounds in sauces, juices and marinades, which according to <a href="http://www.finecooking.com/item/13810/alcohols-role-in-cooking">Fine Cooking</a>:</span></p>
 <ul>
-	<li class="p1"><span class="s1">fat-soluble compounds are usually “the flavor compounds in aromatics like garlic, herbs, or other seasonings”, and</span></li>
-	<li class="p1"><span class="s1">“water-soluble flavor compounds… include sweet, sour, salty, and bitter”.<span class="Apple-converted-space">  </span></span></li>
+<p><li class="p1"><span class="s1">fat-soluble compounds are usually “the flavor compounds in aromatics like garlic, herbs, or other seasonings”, and</span></li><br>
+<li class="p1"><span class="s1">“water-soluble flavor compounds… include sweet, sour, salty, and bitter”.<span class="Apple-converted-space">  </span></span></li></p>
 </ul>
-<span class="s1">The alcohol then carries these compounds into our food, giving the food a greater aroma and flavor.</span>
+<p><span class="s1">The alcohol then carries these compounds into our food, giving the food a greater aroma and flavor.</span></p>
 <figure class="wp-caption"><img src="/images/wp/2015/11/ethanol-poached-pear-mango-Depositphotos_5355558_original.jpg" class="wp-image-5447" alt="ethanol cooking with alcohol" width="900" height="1200" loading="lazy" decoding="async"><figcaption>Poached pear in red wine with mango</figcaption></figure>
 <p class="p1"><span class="s1">But don't overdo the alcohol. All we need is a small amount of it; if we use too much, it will overpower the aroma and flavor of the food.</span></p>
 <p class="p1"><span class="s1">
+<p class="post-credits"><em><span>photos: in order - depositphotos/<a class="blue-link" href="http://depositphotos.com/portfolio-2630737.html">Molishka88</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1009863.html">Albo73</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1711722.html">olla.davies</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1808134.html">Kasza</a>; <a class="blue-link" href="http://depositphotos.com/portfolio-1000185.html">AGphoto</a></span></em></p>

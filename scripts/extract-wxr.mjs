@@ -56,7 +56,15 @@ function taxonomies(item) {
   const tags = [];
   const cats = [];
   for (const m of item.matchAll(/<category domain="(post_tag|category)" nicename="([^"]*)"><!\[CDATA\[([\s\S]*?)\]\]><\/category>/g)) {
-    const entry = { slug: m[2], name: decodeEntities(m[3]) };
+    // WordPress percent-encodes non-ASCII nicenames (e.g. CJK tags); decode so
+    // routes are built from the real characters and links resolve on any host.
+    let slug = m[2];
+    if (slug.includes('%')) {
+      try {
+        slug = decodeURIComponent(slug);
+      } catch {}
+    }
+    const entry = { slug, name: decodeEntities(m[3]) };
     (m[1] === 'post_tag' ? tags : cats).push(entry);
   }
   return { tags, cats };
@@ -139,7 +147,7 @@ function youtubeEmbed(url) {
   if (!idMatch) return null;
   const id = idMatch[1];
   let start = 0;
-  const t = url.match(/[?&#]t=([\dhms]+)/);
+  const t = url.match(/[?&#](?:t|start)=([\dhms]+)/);
   if (t) {
     const v = t[1];
     if (/^\d+s?$/.test(v)) start = parseInt(v, 10);
@@ -152,9 +160,26 @@ function youtubeEmbed(url) {
   return `<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${id}${startQ}" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
 }
 
+// Old WordPress permalinks that no longer match a published slug: date-prefixed
+// URLs are handled generically; these are renamed (or ellipsis-mangled) slugs.
+const LINK_ALIASES = {
+  'are-we-stew-talking-about-science': 'stew-talking-science',
+  'yes-its-true-yes-its-true-im-so-happy-to-be-stuck-with-you': 'yes-true-yes-true-im-happy-stuck',
+  'once-you-meat-me-you-will-be-soy-turned-on': 'meat-will-soy-turned',
+  'all-set-for-a-jelly-good-time': 'set-jelly-good-time',
+  'how-the-west-came-from-behind-to-ketchup-with-the-east': 'west-came-behind-ketchup-east',
+  'its-ironic-that-nacl-makes-meat-juicier': 'ironic-nacl-makes-meat-juicier',
+  'i-have-a-sweet-tooth-but-i-prefer-something-nasa-sweet': 'sweet-tooth-prefer-something-nasa-sweet',
+  'caramelization-b…-sugar-baby-burn': 'caramelization-burn-sugar-baby-burn',
+  'okama-sutra-desi…lture-technology': 'okama-sutra-design-culture-technology',
+  'maillard-reactio…ow-now-brown-cow': 'maillard-reaction-how-now-brown-cow',
+  'slice-slice-baby…molecular-forces': 'slice-slice-baby-cutting-covalent-bond-intermolecular-forces',
+  'about-nomnomenon': 'about',
+};
+
 const BLOCK_RE = /^<(h[1-6]|figure|blockquote|ul|ol|div|iframe|table|hr|pre)[\s>]/i;
 
-function cleanContent(raw, slugSet) {
+function cleanContent(raw, slugSet, tagSlugSet = new Set()) {
   let c = raw.replace(/\r\n/g, '\n');
 
   // Kill scripts and ad markup outright.
@@ -166,12 +191,26 @@ function cleanContent(raw, slugSet) {
   // Normalize hosts before any matching.
   c = c.replace(/(src|href)="([^"]+)"/g, (all, attr, url) => `${attr}="${normalizeHost(url)}"`);
 
+  // The old theme hardcoded low-contrast gray (#999999) on credits and small
+  // print. Our stylesheet styles those properly — drop the inline gray.
+  c = c.replace(/\s*style="[^"]*#999(?:999)?[^"]*"/gi, '');
+
   // Remove the old promo closers. Every variant ("Like this? …", "Two-time us…",
   // "Be my air supply and like us…") links to facebook.com/wearenomnomenon and
   // usually carries a tiny logo image — drop any paragraph-chunk containing that link.
   c = c
     .split(/\n\s*\n/)
-    .filter((chunk) => !/facebook\.com\/wearenomnomenon/i.test(chunk))
+    .map((chunk) => {
+      if (!/facebook\.com\/wearenomnomenon/i.test(chunk)) return chunk;
+      // Short chunks are pure promo — drop whole. In long mixed chunks (promo
+      // glued to real prose) cut only the physical promo line(s).
+      if (chunk.length < 600) return '';
+      return chunk
+        .split('\n')
+        .filter((line) => !/facebook\.com\/wearenomnomenon/i.test(line))
+        .join('\n');
+    })
+    .filter((chunk) => chunk.trim())
     .join('\n\n');
   c = c.replace(new RegExp(`<em>\\s*(?:<a[^>]*>)?<img[^>]*${OLD_LOGO_RE.source}[^>]*>(?:</a>)?[\\s\\S]{0,900}?</em>`, 'g'), '');
   c = c.replace(new RegExp(`(?:<a[^>]*>)?<img[^>]*${OLD_LOGO_RE.source}[^>]*>(?:</a>)?`, 'g'), '');
@@ -200,7 +239,19 @@ function cleanContent(raw, slugSet) {
   c = c.replace(/^\s*(https?:\/\/(?:www\.)?vimeo\.com\/(\d+)[^\s<]*)\s*$/gm, (_, url, id) =>
     `<div class="video-embed"><iframe loading="lazy" src="https://player.vimeo.com/video/${id}" title="Vimeo video" allowfullscreen></iframe></div>`);
 
-  // Existing iframes: force lazy loading and wrap for responsive sizing.
+  // Existing YouTube/Vimeo iframes: rebuild them into the standard embed
+  // (privacy-enhanced host, title attribute, lazy loading, responsive wrapper).
+  c = c.replace(/<iframe[^>]*src="([^"]*(?:youtube(?:-nocookie)?\.com|player\.vimeo\.com)[^"]*)"[^>]*>[\s\S]*?<\/iframe>/gi, (all, src) => {
+    const abs = src.startsWith('//') ? 'https:' + src : src;
+    if (/vimeo/.test(abs)) {
+      const id = abs.match(/video\/(\d+)/);
+      return id
+        ? `<div class="video-embed"><iframe loading="lazy" src="https://player.vimeo.com/video/${id[1]}" title="Vimeo video" allowfullscreen></iframe></div>`
+        : all;
+    }
+    return youtubeEmbed(abs) ?? all;
+  });
+  // Anything else iframe-shaped: at least lazy-load and wrap it.
   c = c.replace(/<iframe(?![^>]*loading=)/g, '<iframe loading="lazy"');
   c = c.replace(/(?<!<div class="video-embed">)(<iframe[^>]*(?:youtube|vimeo)[^>]*>[\s\S]*?<\/iframe>)/g, '<div class="video-embed">$1</div>');
 
@@ -211,7 +262,10 @@ function cleanContent(raw, slugSet) {
     const text = decodeEntities(h4[1].replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
     if (text && text.length < 400) {
       subtitle = text;
-      c = c.replace(h4[0], '');
+      // Many early posts put their title-card image INSIDE the subtitle <h4> —
+      // keep any image markup, drop only the text.
+      const keptImages = (h4[0].match(/<a[^>]*>\s*<img[^>]*>\s*<\/a>|<img[^>]*>/g) ?? []).join('\n');
+      c = c.replace(h4[0], keptImages ? `${keptImages}\n\n` : '');
     }
   }
   if (!subtitle) {
@@ -228,10 +282,43 @@ function cleanContent(raw, slugSet) {
   c = c.replace(/(?:<strong>|<b>)\s*1-Minute[\s ]*(?:NomNom|Marvels?)\s*(?:<\/strong>|<\/b>)\s*/gi, '');
   c = c.replace(/(?:^|\n)\s*(?:<strong>|<b>)\s*Second Helpings\s*(?:<\/strong>|<\/b>)\s*/gi, '\n\n<h2>Second Helpings</h2>\n\n');
 
-  // "Feed Me!" closer -> tryThis callout. The label appears as a standalone
-  // <strong> or glued to the end of a <strong> that also wraps an image, so
-  // normalize every variant to a marker first, then capture from the marker up
-  // to the photo-credits (<h6>) or the end of the post.
+  // Internal links -> relative paths for published slugs; uploads links -> local images.
+  c = c.replace(/href="https:\/\/www\.nomnomenon\.com\/([^"]*)"/g, (all, path) => {
+    const clean = path.replace(/\/$/, '').split(/[?#]/)[0];
+    if (/^wp-content\/uploads\//.test(clean)) {
+      return `href="${resolveImageSrc('https://www.nomnomenon.com/' + clean)}"`;
+    }
+    // Tag archive links (decode WordPress-percent-encoded CJK slugs).
+    const tagMatch = clean.match(/^tag\/(.+)$/);
+    if (tagMatch) {
+      let t = tagMatch[1];
+      try {
+        if (t.includes('%')) t = decodeURIComponent(t);
+      } catch {}
+      if (tagSlugSet.has(t)) return `href="/tag/${t}/"`;
+      return all;
+    }
+    // Old date-based permalinks (/2015/02/slug/) and renamed slugs.
+    const dateless = clean.replace(/^20\d\d\/\d\d(?:\/\d\d)?\//, '');
+    const target = slugSet.has(dateless) ? dateless : LINK_ALIASES[dateless];
+    if (target) return `href="/${target}/"`;
+    return all; // keep absolute for anything else (old pages, feeds, etc.)
+  });
+
+  // Images: register + point at the local mirror.
+  c = c.replace(/<img([^>]*?)src="([^"]+)"([^>]*?)\/?>/g, (_, pre, src, post) => {
+    const finalSrc = resolveImageSrc(src);
+    let attrs = (pre + ' ' + post).replace(/\s+/g, ' ').replace(/\/\s*$/, '').trim();
+    if (!/loading=/.test(attrs)) attrs += ' loading="lazy"';
+    if (!/decoding=/.test(attrs)) attrs += ' decoding="async"';
+    return `<img src="${finalSrc}" ${attrs}>`;
+  });
+
+  // "Feed Me!" closer -> tryThis callout. Runs AFTER link/image localization so
+  // the callout's own images and links are local too. The label appears as a
+  // standalone <strong> or glued to the end of a <strong> that also wraps an
+  // image, so normalize every variant to a marker first, then capture from the
+  // marker up to the photo-credits (<h6>) or the end of the post.
   let tryThis = null;
   c = c.replace(/(?:<strong>|<b>)\s*Feed\s*[Mm]e!?\s*(?:<\/strong>|<\/b>)/g, '@@FEEDME@@');
   c = c.replace(/Feed\s*[Mm]e!?\s*(<\/strong>|<\/b>)/g, '$1@@FEEDME@@');
@@ -251,25 +338,6 @@ function cleanContent(raw, slugSet) {
     c = c.replace(/@@FEEDME@@/g, ''); // safety: strip any further markers
   }
 
-  // Internal links -> relative paths for published slugs; uploads links -> local images.
-  c = c.replace(/href="https:\/\/www\.nomnomenon\.com\/([^"]*)"/g, (all, path) => {
-    const clean = path.replace(/\/$/, '').split(/[?#]/)[0];
-    if (/^wp-content\/uploads\//.test(clean)) {
-      return `href="${resolveImageSrc('https://www.nomnomenon.com/' + clean)}"`;
-    }
-    if (slugSet.has(clean)) return `href="/${clean}/"`;
-    return all; // keep absolute for anything else (old pages, feeds, etc.)
-  });
-
-  // Images: register + point at the local mirror.
-  c = c.replace(/<img([^>]*?)src="([^"]+)"([^>]*?)\/?>/g, (_, pre, src, post) => {
-    const finalSrc = resolveImageSrc(src);
-    let attrs = (pre + ' ' + post).replace(/\s+/g, ' ').replace(/\/\s*$/, '').trim();
-    if (!/loading=/.test(attrs)) attrs += ' loading="lazy"';
-    if (!/decoding=/.test(attrs)) attrs += ' decoding="async"';
-    return `<img src="${finalSrc}" ${attrs}>`;
-  });
-
   // Drop &nbsp;-only lines, empty headings/paragraphs, stray whitespace.
   c = c
     .replace(/^[\s ]*(?:&nbsp;| )[\s ]*$/gm, '')
@@ -283,13 +351,31 @@ function cleanContent(raw, slugSet) {
     return t ? `<p class="post-credits">${t}</p>` : '';
   });
 
-  // wpautop: wrap loose text chunks in <p>, single newlines -> <br>.
+  // wpautop: wrap loose text in <p>, single newlines -> <br>. Works line-by-line
+  // within each blank-line-separated chunk so block elements (video embeds,
+  // figures, headings) sitting mid-chunk are never nested inside a <p>.
   const chunks = c.split(/\n\s*\n/);
   const htmlChunks = chunks.map((chunk) => {
-    const t = chunk.trim();
-    if (!t) return '';
-    if (BLOCK_RE.test(t) || /^<p[\s>]/i.test(t) || /^<figure/i.test(t)) return t;
-    return `<p>${t.replace(/\n/g, '<br>\n')}</p>`;
+    const out = [];
+    let buf = [];
+    const flush = () => {
+      if (buf.length) {
+        out.push(`<p>${buf.join('<br>\n')}</p>`);
+        buf = [];
+      }
+    };
+    for (const line of chunk.split('\n')) {
+      const l = line.trim();
+      if (!l) continue;
+      if (BLOCK_RE.test(l) || /^<p[\s>]/i.test(l) || /^<\//.test(l)) {
+        flush();
+        out.push(l);
+      } else {
+        buf.push(l);
+      }
+    }
+    flush();
+    return out.join('\n');
   });
   let html = htmlChunks.filter(Boolean).join('\n');
 
@@ -319,13 +405,14 @@ const postItems = items.filter(
   (it) => field(it, 'wp:post_type') === 'post' && field(it, 'wp:status') === 'publish'
 );
 const slugSet = new Set(postItems.map((it) => field(it, 'wp:post_name')));
+const tagSlugSet = new Set(postItems.flatMap((it) => taxonomies(it).tags.map((t) => t.slug)));
 
 const posts = [];
 for (const it of postItems) {
   const slug = field(it, 'wp:post_name');
   const { tags, cats } = taxonomies(it);
   const raw = contentOf(it);
-  const { html, subtitle, tryThis } = cleanContent(raw, slugSet);
+  const { html, subtitle, tryThis } = cleanContent(raw, slugSet, tagSlugSet);
   const plain = toPlainText(html);
   const tryThisText = tryThis ? toPlainText(tryThis) : null;
 
@@ -373,7 +460,7 @@ const pages = items
   .map((it) => ({
     slug: field(it, 'wp:post_name'),
     title: decodeEntities(field(it, 'title')).trim(),
-    contentHtml: cleanContent(contentOf(it), slugSet).html,
+    contentHtml: cleanContent(contentOf(it), slugSet, tagSlugSet).html,
   }));
 
 /* ---------------- outputs ---------------- */

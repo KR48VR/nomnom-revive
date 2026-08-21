@@ -109,6 +109,14 @@ The site works fully without the API key — the engine page just serves a frien
   `functions/api/generate.js` when the time comes.
 - **RSS?** `/feed.xml`. **Sitemap?** `/sitemap-index.xml` (with `/sitemap.xml` redirecting).
 
+## Known gap: the 2 engine-created drafts
+
+The brief counts 196 posts: the 194 published WordPress posts **plus 2 engine-created
+drafts co-written recently**. Those 2 drafts were never in WordPress, so they are not in
+the WXR export this site was built from — the site currently carries the 194 published
+posts. When the owner supplies the 2 drafts, add them as Markdown files per
+"How do I add a new post?" above (with a Sources & further reading block).
+
 ## What's deliberately not here (yet)
 
 - Hero images for old posts beyond what the original posts contained (each post keeps its
