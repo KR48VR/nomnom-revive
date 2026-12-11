@@ -63,6 +63,7 @@ archive/                  the canonical WordPress archive (source of truth)
   search-index.json       compact index for search + related posts
 scripts/
   prepare-brand.mjs       recovers the original fingerprint-explorer mascot art
+  prepare-eyes.mjs        paints out the mascots' pupils for the googly eyes (npm run eyes)
   extract-wxr.mjs         WXR export -> archive JSON (run twice: before/after mirror)
   mirror-images.mjs       downloads post images from the original site
   optimize-images.mjs     resizes + recompresses the mirrored images
@@ -71,7 +72,7 @@ scripts/
 src/
   content/posts/          one Markdown file per post — this is the site's content
   pages/                  home, [slug], tag/, category/, archive/, engine, search, about
-  components/             PostCard, TagChip, TryThis, RelatedPosts, …
+  components/             PostCard, TagChip, TryThis, RelatedPosts, Mascot (googly eyes), …
   lib/matcher.js          the word-boundary scorer shared by search/related/engine
 functions/api/generate.js the Phenomenon Engine's Cloudflare Pages Function
 public/images/brand/      the mascots: masthead, lockup, trio, peeking singles, favicon

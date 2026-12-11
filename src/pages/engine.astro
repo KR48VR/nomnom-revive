@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Mascot from '../components/Mascot.astro';
 
 const presets = [
   { food: 'popcorn', concept: 'sound' },
@@ -15,19 +16,17 @@ const presets = [
   title="The Phenomenon Engine — NomNomenon"
   description="Type any food and any idea — the Phenomenon Engine cooks up a fresh NomNomenon-style mini-post connecting the two."
 >
-  <h1 class="text-[26px] font-bold mb-1">The Phenomenon Engine</h1>
+  <h1 class="text-[30px] mb-1">The Phenomenon Engine</h1>
   <p class="text-muted italic">
     A decade of NomNomenon taught this machine the house voice. Feed it any food and any idea, and
     it cooks up a brand-new nom-nomenon. You pick the pun — authorship stays with you.
   </p>
 
   <form id="engine-form" class="relative bg-card border border-line rounded-lg p-5 mt-16">
-    <img
-      src="/images/brand/peek-grin.png"
-      alt=""
-      width="100"
-      height="60"
-      aria-hidden="true"
+    <Mascot
+      name="peek-grin"
+      width={100}
+      loading="eager"
       class="absolute right-6 bottom-full -mb-[3px] pointer-events-none select-none mascot-bob"
     />
     <div class="grid sm:grid-cols-2 gap-4">
@@ -83,7 +82,7 @@ const presets = [
       <button
         type="submit"
         id="generate"
-        class="bg-brand text-white px-5 py-2.5 rounded-lg hover:bg-brand-dark transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-wait"
+        class="btn-sticker cursor-pointer disabled:opacity-50 disabled:cursor-wait"
       >
         Cook it up
       </button>

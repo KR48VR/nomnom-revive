@@ -1,0 +1,54 @@
+---
+/**
+ * A fingerprint explorer with googly eyes. Draws the eye-less art from
+ * scripts/prepare-eyes.mjs, then live pupils on top at their original
+ * positions — so without JavaScript it looks exactly like the old art, and
+ * with it (src/scripts/googly.js) the pupils follow the reader around.
+ */
+import eyes from '../data/eyes.json';
+import { pupilStyle } from '../lib/googly.js';
+
+interface Props {
+  name: 'masthead' | 'lockup' | 'trio' | 'peek-smiley' | 'peek-oh' | 'peek-grin';
+  width: number; // display width in px (or max width when fluid)
+  fluid?: boolean; // shrink to fit narrow screens
+  alt?: string;
+  class?: string;
+  style?: string;
+  loading?: 'lazy' | 'eager';
+}
+
+const { name, width, fluid = false, alt = '', class: cls = '', style = '', loading = 'lazy' } = Astro.props;
+const spec = (eyes as Record<string, any>)[name];
+const height = Math.round((width * spec.height) / spec.width);
+const sizing = fluid ? `width:100%;max-width:${width}px;` : `width:${width}px;`;
+
+---
+
+<span
+  class:list={['googly', cls]}
+  style={sizing + style}
+  aria-hidden={alt ? undefined : 'true'}
+>
+  <img
+    src={`/images/brand/${name}-blank.png`}
+    alt={alt}
+    width={width}
+    height={height}
+    loading={loading}
+    decoding="async"
+  />
+  {
+    spec.eyes.map((e: any) => (
+      <span
+        class="pupil"
+        data-face={e.face}
+        data-ex={e.eyeX}
+        data-ey={e.eyeY}
+        data-pw={e.pupilW}
+        data-travel={e.travel}
+        style={pupilStyle(e)}
+      />
+    ))
+  }
+</span>

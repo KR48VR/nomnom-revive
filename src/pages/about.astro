@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import Mascot from '../components/Mascot.astro';
 ---
 
 <Base title="About — NomNomenon" description="What NomNomenon is, who writes it, and why food is the best classroom.">
   <article class="post-content">
-    <h1 class="text-[26px] font-bold !mt-0">HellllooOooOoooooooOOOooo there!</h1>
+    <h1 class="text-[28px] !mt-0">HellllooOooOoooooooOOOooo there!</h1>
     <p>Thank you for dropping by!</p>
     <p>
       I am NomNomenon, and welcome to my personal pizza slice of the world. This is where I share
@@ -38,13 +39,12 @@ import Base from '../layouts/Base.astro';
     <p>Nom Appetit!</p>
     <p><em>NomNomenon — est. 2012, re-plated 2026</em></p>
     <figure class="!mt-10 text-center">
-      <img
-        src="/images/brand/trio.png"
-        alt="The three NomNomenon mascots: fingerprint explorers in safari hats, trowels in hand"
-        width="520"
-        height="325"
-        loading="lazy"
-        class="mx-auto w-full max-w-[520px] h-auto !border-0 !rounded-none"
+      <Mascot
+        name="trio"
+        width={520}
+        fluid
+        alt="The three NomNomenon mascots: fingerprint explorers in safari hats, forks in hand"
+        class="mx-auto"
       />
       <figcaption>The expedition team — three fingerprints in safari hats, digging since 2012.</figcaption>
     </figure>

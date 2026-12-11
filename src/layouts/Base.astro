@@ -1,5 +1,9 @@
 ---
 import '../styles/global.css';
+import Masthead from '../components/Masthead.astro';
+import Mascot from '../components/Mascot.astro';
+// fetched first thing so headlines don't reflow when the slab font arrives
+import alfaSlab from '@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2?url';
 
 interface Props {
   title: string;
@@ -36,6 +40,7 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="preload" href={alfaSlab} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="alternate" type="application/rss+xml" title="NomNomenon" href="/feed.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -58,21 +63,11 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
       <div class="mx-auto max-w-[760px] px-5 pt-7 pb-0 text-center">
         <LogoTag class="font-normal">
           <a href="/" class="block mx-auto max-w-[680px]">
-            <picture>
-              <source media="(max-width: 600px)" srcset="/images/brand/lockup.png" />
-              <img
-                src="/images/brand/masthead.png"
-                alt="NomNomenon — phenomenal food-nomenon explorer!"
-                width="1150"
-                height="120"
-                class="w-full h-auto"
-                fetchpriority="high"
-              />
-            </picture>
+            <Masthead />
           </a>
         </LogoTag>
         <nav aria-label="Main" class="mt-4 pb-4">
-          <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-[15px]">
+          <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 text-[15px] font-slab">
             {
               nav.map((item) => (
                 <li>
@@ -80,7 +75,7 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
                     href={item.href}
                     class:list={[
                       'no-underline hover:underline underline-offset-4',
-                      Astro.url.pathname.startsWith(item.href) ? 'font-bold' : '',
+                      Astro.url.pathname.startsWith(item.href) ? 'swipe' : '',
                     ]}
                   >
                     {item.label}
@@ -97,18 +92,18 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
       <slot />
     </main>
 
-    <footer class="relative mt-24" style="border-top: 2px dashed var(--color-brand)">
-      <!-- the explorers, peeking over the footer line -->
+    <footer class="relative mt-24 footer-sunny" style="border-top: 2px dashed var(--color-brand)">
+      <!-- the explorers, peeking over the footer line (their eyes follow you) -->
       <div
         class="absolute left-1/2 -translate-x-1/2 bottom-full flex items-end pointer-events-none select-none"
         aria-hidden="true"
       >
-        <img src="/images/brand/peek-smiley.png" alt="" width="93" height="60" loading="lazy" class="mascot-bob" style="margin-bottom:-4px" />
-        <img src="/images/brand/peek-oh.png" alt="" width="93" height="60" loading="lazy" class="mascot-bob -ml-3" style="margin-bottom:-2px; animation-delay: 0.4s" />
-        <img src="/images/brand/peek-grin.png" alt="" width="100" height="60" loading="lazy" class="mascot-bob -ml-3" style="margin-bottom:-5px; animation-delay: 0.8s" />
+        <Mascot name="peek-smiley" width={93} class="mascot-bob" style="margin-bottom:-4px" />
+        <Mascot name="peek-oh" width={93} class="mascot-bob -ml-3" style="margin-bottom:-2px; animation-delay: 0.4s" />
+        <Mascot name="peek-grin" width={100} class="mascot-bob -ml-3" style="margin-bottom:-5px; animation-delay: 0.8s" />
       </div>
-      <div class="mx-auto max-w-[760px] px-5 py-8 text-sm text-muted text-center space-y-2">
-        <p class="logo-script text-[26px] text-brand" aria-hidden="true">NomNomenon</p>
+      <div class="mx-auto max-w-[760px] px-5 py-8 text-sm text-chip-ink text-center space-y-2">
+        <p class="font-slab text-[24px] text-brand" aria-hidden="true">NomNomenon</p>
         <p>
           Exploring the world’s marvels through the phenomenon of food — a minute a day.
         </p>
@@ -119,6 +114,9 @@ const LogoTag = Astro.url.pathname === '/' ? 'h1' : 'p';
         <p>© 2012–{new Date().getFullYear()} NomNomenon. All puns intended.</p>
       </div>
     </footer>
-    <script data-goatcounter="https://kr48vr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>
+      import '../scripts/googly.js';
+    </script>
+    <script data-goatcounter="https://kr48vr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </body>
 </html>

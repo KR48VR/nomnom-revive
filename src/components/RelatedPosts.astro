@@ -13,7 +13,7 @@ const { items } = Astro.props;
 {
   items.length > 0 && (
     <section class="mt-10" aria-label="Related posts">
-      <h2 class="text-[1.1rem] font-bold border-t border-line pt-6">More nom-nomena to explore</h2>
+      <h2 class="font-slab text-[1.15rem] border-t border-line pt-6"><span class="swipe">More nom-nomena to explore</span></h2>
       <ul class="mt-3 space-y-3">
         {items.map((item) => (
           <li>

@@ -7,6 +7,7 @@ import TryThis from '../components/TryThis.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import relatedData from '../data/related.json';
 import { readingTime } from '../lib/format';
+import { splitSubtitle } from '../lib/subtitle.js';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
@@ -18,15 +19,29 @@ const { Content } = await render(post);
 const related = (relatedData as Record<string, any[]>)[post.id] ?? [];
 const minutes = readingTime(post.body ?? '');
 const description = post.data.subtitle || post.data.excerpt || post.data.title;
+const recipe = splitSubtitle(post.data.subtitle);
 ---
 
 <Base title={`${post.data.title} — NomNomenon`} description={description} ogImage={post.data.heroImage} ogType="article">
   <article>
     <header>
-      <h1 class="text-[26px] sm:text-[30px] leading-tight font-bold">{post.data.title}</h1>
+      <h1 class="text-[27px] sm:text-[34px] leading-[1.15]">{post.data.title}</h1>
       {
-        post.data.subtitle && (
-          <p class="text-muted italic text-[1.05rem] mt-2 leading-normal">{post.data.subtitle}</p>
+        recipe ? (
+          <div class="mt-4">
+            {/* screen readers get the subtitle as written; eyes get the stickers */}
+            <p class="sr-only">{post.data.subtitle}</p>
+            <div class="ingredients" aria-hidden="true">
+              {recipe.stickers.map((s: string) => (
+                <span class="ingredient">{s}</span>
+              ))}
+            </div>
+            <p class="promise mt-3" aria-hidden="true">{recipe.promise}</p>
+          </div>
+        ) : (
+          post.data.subtitle && (
+            <p class="promise mt-2">{post.data.subtitle}</p>
+          )
         )
       }
       <div class="mt-3">
@@ -52,11 +67,9 @@ const description = post.data.subtitle || post.data.excerpt || post.data.title;
 
     <RelatedPosts items={related} />
 
-    <aside class="bg-callout border border-callout-line rounded-lg px-5 py-4 mt-10 text-center">
-      <p class="text-[0.95rem]">
-        Got a food and an idea you’d like to see connected?
-        <a href="/engine/" class="font-bold">Cook one up in the Phenomenon Engine &rarr;</a>
-      </p>
+    <aside class="bg-callout border-2 border-dashed border-callout-line rounded-lg px-5 py-5 mt-10 text-center">
+      <p class="text-[0.95rem] mb-3">Got a food and an idea you’d like to see connected?</p>
+      <a href="/engine/" class="btn-sticker">Cook one up in the Phenomenon Engine &rarr;</a>
     </aside>
   </article>
 </Base>

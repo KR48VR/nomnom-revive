@@ -1,0 +1,35 @@
+---
+/**
+ * The original NomNomenon masthead, googly-eyed. Wide screens get the long
+ * strip, narrow screens the stacked lockup; each has its own set of pupils,
+ * switched by the same media query as the <picture>.
+ */
+import eyes from '../data/eyes.json';
+import { pupilStyle } from '../lib/googly.js';
+
+const wide = (eyes as any).masthead.eyes;
+const narrow = (eyes as any).lockup.eyes;
+---
+
+<span class="googly masthead-googly">
+  <picture>
+    <source media="(max-width: 600px)" srcset="/images/brand/lockup-blank.png" width="1000" height="336" />
+    <img
+      src="/images/brand/masthead-blank.png"
+      alt="NomNomenon — phenomenal food-nomenon explorer!"
+      width="1150"
+      height="120"
+      fetchpriority="high"
+    />
+  </picture>
+  {
+    wide.map((e: any) => (
+      <span class="pupil for-wide" data-face={e.face} data-ex={e.eyeX} data-ey={e.eyeY} data-pw={e.pupilW} data-travel={e.travel} style={pupilStyle(e)} />
+    ))
+  }
+  {
+    narrow.map((e: any) => (
+      <span class="pupil for-narrow" data-face={e.face} data-ex={e.eyeX} data-ey={e.eyeY} data-pw={e.pupilW} data-travel={e.travel} style={pupilStyle(e)} />
+    ))
+  }
+</span>

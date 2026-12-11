@@ -31,7 +31,7 @@ const { page, name } = Astro.props;
   title={`${name}${page.currentPage > 1 ? ` — page ${page.currentPage}` : ''} — NomNomenon`}
   description={`NomNomenon posts in the “${name}” category.`}
 >
-  <h1 class="text-[26px] font-bold mb-1">{name}</h1>
+  <h1 class="text-[28px] mb-1">{name}</h1>
   <p class="text-muted italic mb-7">{page.total} {page.total === 1 ? 'post' : 'posts'}</p>
   <div class="space-y-5">
     {

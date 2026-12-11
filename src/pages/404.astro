@@ -1,18 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
+import Mascot from '../components/Mascot.astro';
 ---
 
 <Base title="Page not found — NomNomenon">
   <div class="text-center py-10">
-    <img
-      src="/images/brand/trio.png"
-      alt="The three NomNomenon fingerprint explorers looking around, surprised"
-      width="380"
-      height="237"
-      class="mx-auto w-full max-w-[380px] h-auto"
+    <Mascot
+      name="trio"
+      width={380}
+      fluid
+      loading="eager"
+      alt="The three NomNomenon fingerprint explorers looking around for the missing page"
+      class="mx-auto"
     />
     <p class="logo-script text-5xl text-brand mt-4">Nom nom… no.</p>
-    <h1 class="text-[22px] font-bold mt-6">This page seems to have been eaten.</h1>
+    <h1 class="text-[24px] mt-6">This page seems to have been eaten.</h1>
     <p class="text-muted mt-2">
       The link may be stale — but the pantry is fully stocked, and the explorers are already digging.
     </p>

@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @import '@fontsource/yellowtail';
+@import '@fontsource/alfa-slab-one/latin-400.css';
 
 @theme {
   --color-cream: #fdf8f0;
@@ -22,6 +23,11 @@
 
   --font-serif: Georgia, 'Times New Roman', 'Noto Serif', serif;
   --font-script: 'Yellowtail', 'Brush Script MT', 'Segoe Script', cursive;
+  /* chunky slab, matching the original masthead lettering */
+  --font-slab: 'Alfa Slab One', 'Rockwell Extra Bold', 'Rockwell', Georgia, serif;
+
+  --color-coral-soft: #fde1dc;
+  --color-khaki-soft: #f3e6c8;
 }
 
 /* ---------- base ---------- */
@@ -216,4 +222,247 @@ a:hover {
   content: '';
   display: block;
   clear: both;
+}
+
+
+/* =====================================================================
+   THE FUN LAYER — googly eyes, slab type, wonky taped cards, stickers.
+   The silliness lives around the edges; post bodies stay calm to read.
+   ===================================================================== */
+
+/* ---------- slab headlines ---------- */
+
+.font-slab,
+.slab {
+  font-family: var(--font-slab);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+}
+
+main h1 {
+  font-family: var(--font-slab);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+
+/* a yellow highlighter swipe behind section headings */
+.swipe {
+  display: inline;
+  background: linear-gradient(transparent 58%, var(--color-sun-soft) 58%, var(--color-sun-soft) 92%, transparent 92%);
+  padding: 0 0.15em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* ---------- googly eyes (see components/Mascot.astro) ---------- */
+
+@layer components {
+  .googly {
+    position: relative;
+    display: inline-block;
+    line-height: 0;
+    vertical-align: bottom;
+  }
+  .googly img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .masthead-googly {
+    display: block;
+    width: 100%;
+  }
+}
+
+.post-content .googly img {
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.googly .pupil {
+  position: absolute;
+  border-radius: 50%;
+  background: #15110e;
+  pointer-events: none;
+  transform: translate(calc(var(--x, var(--rx)) * 100%), calc(var(--y, var(--ry)) * 100%))
+    scaleY(var(--lid, 1));
+  transition: transform 0.14s ease-out;
+}
+.googly .pupil.shut {
+  --lid: 0.12;
+}
+@media (max-width: 600px) {
+  .googly .pupil.for-wide {
+    display: none;
+  }
+}
+@media (min-width: 601px) {
+  .googly .pupil.for-narrow {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .googly .pupil {
+    transition: none;
+  }
+}
+
+/* ---------- sticker button ---------- */
+
+.btn-sticker {
+  display: inline-block;
+  font-family: var(--font-slab);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  background: var(--color-brand);
+  color: #fff;
+  border: 2px solid var(--color-ink);
+  border-radius: 12px;
+  padding: 0.55em 1.2em;
+  box-shadow: 3px 3px 0 var(--color-ink);
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-sticker:hover {
+  color: #fff;
+  background: var(--color-brand-dark);
+  transform: translate(-1px, -1px) rotate(-1deg);
+  box-shadow: 4px 4px 0 var(--color-ink);
+}
+.btn-sticker:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+/* ---------- wonky taped post cards ---------- */
+
+.card-wonky {
+  position: relative;
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.card-wonky:hover,
+.card-wonky:focus-within {
+  transform: rotate(0deg) translateY(-3px);
+  box-shadow: 5px 5px 0 var(--card-pop, var(--color-sun));
+}
+/* a strip of masking tape holding the picture down */
+.card-wonky .tape {
+  position: absolute;
+  z-index: 2;
+  top: -9px;
+  left: 18px;
+  width: 74px;
+  height: 22px;
+  background: rgba(217, 185, 120, 0.62);
+  transform: rotate(-7deg);
+  clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 4% 96%, 0 52%);
+  pointer-events: none;
+}
+.card-wonky .tape.right {
+  left: auto;
+  right: 22px;
+  transform: rotate(6deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-wonky {
+    transition: none;
+  }
+}
+
+/* ---------- ingredient stickers (the "X. Y. Z." subtitle) ---------- */
+
+.ingredients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.6rem;
+  align-items: center;
+}
+.ingredient {
+  display: inline-block;
+  font-family: var(--font-slab);
+  font-weight: 400;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  color: var(--color-ink);
+  padding: 0.35em 0.75em;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--color-ink);
+  transform: rotate(var(--r, 0deg));
+}
+.ingredient:nth-child(3n + 1) {
+  background: var(--color-sun);
+  --r: -2.5deg;
+}
+.ingredient:nth-child(3n + 2) {
+  background: var(--color-coral-soft);
+  --r: 1.8deg;
+}
+.ingredient:nth-child(3n + 3) {
+  background: var(--color-khaki-soft);
+  --r: -1deg;
+}
+.promise {
+  font-style: italic;
+  color: var(--color-muted);
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+
+/* ---------- tag chips in the explorers' colours ---------- */
+
+.tag-chip {
+  background: var(--color-chip);
+}
+.tag-chip:nth-child(3n + 1) {
+  background: var(--color-sun-soft);
+}
+.tag-chip:nth-child(3n + 2) {
+  background: var(--color-coral-soft);
+}
+.tag-chip:hover {
+  background: var(--color-sun);
+}
+
+/* ---------- the "Feed Me!" sticky note ---------- */
+
+.sticky-note {
+  position: relative;
+  background: var(--color-sun-soft);
+  border: 1px solid #ecd77a;
+  border-radius: 3px;
+  padding: 1.35rem 1.4rem 1.2rem;
+  transform: rotate(-0.8deg);
+  box-shadow: 3px 4px 0 rgba(42, 37, 32, 0.12);
+}
+.sticky-note::before {
+  /* tape at the top of the note */
+  content: '';
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  width: 92px;
+  height: 22px;
+  margin-left: -46px;
+  background: rgba(255, 255, 255, 0.6);
+  transform: rotate(2deg);
+  clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 4% 96%, 0 52%);
+}
+.sticky-note .peeker {
+  position: absolute;
+  right: 18px;
+  bottom: 100%;
+  margin-bottom: -3px;
+}
+
+/* ---------- sunny footer ---------- */
+
+.footer-sunny {
+  background: var(--color-sun-soft);
+}
+.footer-sunny a {
+  color: var(--color-brand-dark);
 }

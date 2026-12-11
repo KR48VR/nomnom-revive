@@ -1,13 +1,16 @@
 ---
 /** The "Feed Me!" closer — the reader-participation prompt many posts end with. */
+import Mascot from './Mascot.astro';
+
 interface Props {
   html: string;
 }
 const { html } = Astro.props;
 ---
 
-<aside class="bg-callout border border-callout-line rounded-lg px-5 py-4 mt-8" aria-label="Feed Me — try this">
-  <p class="font-bold text-brand mb-1">Feed Me!</p>
+<aside class="sticky-note mt-16" aria-label="Feed Me — try this">
+  <Mascot name="peek-oh" width={80} class="peeker" />
+  <p class="font-slab text-brand text-[1.15rem] mb-1">Feed Me!</p>
   <div class="try-this-body text-[0.98rem]" set:html={html} />
 </aside>
 

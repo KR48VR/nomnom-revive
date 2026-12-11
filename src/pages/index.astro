@@ -17,11 +17,7 @@ const latest = posts.slice(0, 10);
       phenomenon of food.
     </p>
     <p class="mt-4">
-      <a
-        href="/engine/"
-        class="inline-block bg-brand !text-white no-underline px-5 py-2.5 rounded-lg hover:bg-brand-dark transition-colors"
-        >Try the Phenomenon Engine</a
-      >
+      <a href="/engine/" class="btn-sticker text-[1.05rem]">Try the Phenomenon Engine</a>
       <span class="block text-muted text-[0.85rem] mt-2 italic"
         >Type any food + any idea, get a fresh nom-nomenon in the house voice.</span
       >
@@ -29,8 +25,8 @@ const latest = posts.slice(0, 10);
   </section>
 
   <section aria-label="Latest posts">
-    <h2 class="text-[1.1rem] font-bold border-b border-line pb-2 mb-5">Fresh out of the oven</h2>
-    <div class="space-y-5">
+    <h2 class="font-slab text-[1.4rem] mb-6"><span class="swipe">Fresh out of the oven</span></h2>
+    <div class="space-y-7">
       {
         latest.map((post, i) => (
           <PostCard

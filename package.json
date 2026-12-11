@@ -1,7 +1,7 @@
 {
   "name": "nomnomenon",
   "version": "1.0.0",
-  "description": "NomNomenon — Phenomenal Food-nomenon Explorer. Modern rebuild of nomnomenon.com.",
+  "description": "NomNomenon \u2014 Phenomenal Food-nomenon Explorer. Modern rebuild of nomnomenon.com.",
   "type": "module",
   "scripts": {
     "dev": "astro dev",
@@ -11,13 +11,15 @@
     "mirror": "node scripts/mirror-images.mjs",
     "optimize": "node scripts/optimize-images.mjs",
     "import": "node scripts/import-posts.mjs",
-    "pipeline": "npm run extract && npm run mirror && npm run extract && npm run optimize && npm run import && npm run build"
+    "pipeline": "npm run extract && npm run mirror && npm run extract && npm run optimize && npm run import && npm run build",
+    "eyes": "node scripts/prepare-eyes.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.70.0",
     "@astrojs/mdx": "^4.3.0",
     "@astrojs/rss": "^4.0.12",
     "@astrojs/sitemap": "^3.4.0",
+    "@fontsource/alfa-slab-one": "^5.3.1",
     "@fontsource/yellowtail": "^5.2.5",
     "@tailwindcss/vite": "^4.1.0",
     "astro": "^5.12.0",
